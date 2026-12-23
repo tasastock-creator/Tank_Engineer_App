@@ -17,7 +17,7 @@ const doc={getElementById:id=>ids.get(id)||null,querySelector:()=>null,querySele
 let mem={};const localStorage={setItem:(k,v)=>mem[k]=v,getItem:k=>mem[k]||null};
 const ctx={document:doc,localStorage,console,structuredClone,Blob,URL,TextEncoder,TextDecoder,crypto:require('node:crypto').webcrypto,setTimeout:()=>0,clearTimeout(){},setInterval:()=>0,clearInterval(){},addEventListener(){},scrollTo(){},navigator:{},location:{protocol:'http:',origin:'http://127.0.0.1'},confirm:()=>true,prompt:(_,d)=>d,alert(){},fetch:async()=>{throw Error('offline')},module:undefined};
 ctx.window=ctx;ctx.globalThis=ctx;vm.createContext(ctx);
-for(const f of ['engineering','studio','storage','advanced-core','advanced-ui','pro-core','pro-ui','ai38-core','ai38-ui','ultimate-core','ultimate-ui','free51-core','free51-ui','home52-core','home52-ui','freecad53-core','freecad53-ui','legacy']){let code=fs.readFileSync('js/'+f+'.js','utf8');if(f==='legacy')code=code.replace('init26();','globalThis.testApp={go:go26,state:()=>state,studio,nav:NAV,render};render();');vm.runInContext(code,ctx,{filename:f+'.js'});}
+for(const f of ['engineering','studio','storage','advanced-core','advanced-ui','pro-core','pro-ui','ai38-core','ai38-ui','ultimate-core','ultimate-ui','free51-core','free51-ui','home52-core','home52-ui','freecad53-core','freecad53-ui','project59-core','project59-ui','legacy']){let code=fs.readFileSync('js/'+f+'.js','utf8');if(f==='legacy')code=code.replace('init26();','globalThis.testApp={go:go26,state:()=>state,studio,nav:NAV,render};render();');vm.runInContext(code,ctx,{filename:f+'.js'});}
 let app=ctx.testApp;
 for(const n of app.nav){app.go(n);let c=ids.get('content');assert(c.innerHTML.length>20,'Empty view: '+n);console.log('Rendered:',n);}
 const el=id=>ids.get(id);
