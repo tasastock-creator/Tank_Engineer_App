@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "Tank_Engineer App",
+  "name": "Tank Engineer Pro \u2014 Build 53",
   "short_name": "Tank Engineer",
   "start_url": "./index.html",
   "scope": "./",
@@ -20,5 +20,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "Offline-first preliminary tank engineering and inspection workspace."
 }
