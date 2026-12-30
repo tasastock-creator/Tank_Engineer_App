@@ -1,0 +1,91 @@
+TANK ENGINEER PRO     /     BUILD 160     /     REVISION 073
+Personal installation • Engineering preview
+
+1   Before starting
+Export a backup of saved work. Keep your existing installation until you
+have opened your jobs in this one. Save first, then close all previous Tank Engineer
+tabs. On Mac, the installer can stop a recognised Build 159 background
+service after asking you. Enter y and press Return when ready. On Windows,
+quit Build 159 from the notification area first. If the old version uses
+a visible server terminal, stop that server with Control+C after saving.
+Keep your browser data. Choose Update on Android and keep the existing app.
+
+2   Extract the ZIP in full
+Keep App, WindowsSetup.cs and the signed APK together until setup finishes.
+Both installers use the verified APK as their offline web and standards
+payload. No previous release is required. Use your usual computer account.
+Choose one installer for your operating system.
+
+Mac
+Double-click INSTALL_MAC.command and follow the five steps. The setup
+Terminal can be closed when installation finishes. Apple may require you
+to confirm the source of this downloaded script. This is a locally built
+launcher, without Apple Developer ID signing or notarization.
+If no compatible Node.js or Python is installed, setup offers a checked
+Node download on macOS 11+ or a signed Python installer on Catalina.
+Complete any requested Python setup before pressing Return.
+On subsequent launches double-click Tank Engineer Pro on the Desktop
+or in your home Applications folder. The server starts in the background.
+To stop it after saving, open Finder > Go > Go to Folder and paste
+~/Library/Application Support/Tank Engineer Pro/Build160/
+Open Stop Tank Engineer Pro.app there. The service also ends at logout.
+
+Windows 10 or 11
+Run INSTALL_WINDOWS.cmd. The built-in .NET Framework compiler creates
+the setup program and a local Windows app. These are unsigned. Choose
+the installation and runtime options in the wizard, then open the new
+Desktop or Start menu shortcut. The built-in offline server can run
+without Node or Python, with no native CAD or external solver services.
+Right-click the notification-area icon to see status or quit after saving.
+A managed PC may restrict local compilation or shortcut creation.
+
+Android 8 or later
+Copy only Tank_Engineer_Pro_REV_073_ANDROID.apk to your phone, or use
+the separate identical Tank_Engineer_Pro_160.apk download. Tap the file
+and choose Install or Update. Confirm the trusted source if prompted.
+Keep your Android System WebView current. If a signature conflict appears,
+keep the existing app and your data. The APK uses the same signing
+certificate and application ID as Build 159. Open Tank Engineer Pro from
+your app list. Android requires no local server, desktop or extra content pack.
+
+3   Check your installation
+Look for Build 160 and Revision 073. On desktop the shortcut opens the
+local app in the default browser. Open http://127.0.0.1:8751/index.html?rev=073
+in your previous browser profile if your jobs appear missing. Each browser
+profile and device stores its own work. Local jobs and new standards you
+import are not automatically copied to other devices.
+
+Open Calculation Centre > Standards > Verify offline library. The original
+six indexes and 1,731 page previews are stored on the device. Use the
+edition selector, a search phrase or #20 to open a page. Check OCR against
+the licensed original. Imported standards are outside this integrity check.
+Web research and online AI need a connection and any provider credentials.
+The APK has no private service keys. Native FreeCAD and external CalculiX
+are separate desktop programs. Existing project and API libraries stay private.
+
+4   Delete one or more saved sessions
+Open Saved Work. Tick the job names or Select all, then click Delete
+selected. Review the named sessions and choose Delete or Cancel. The
+Delete work button inside a card affects just that card, regardless of
+the other tick boxes. Wait for the success message before leaving.
+This permanently removes selected sessions, design histories and
+job-specific source and measurement links on this device. Dashboard
+assets and downloaded files remain. Close other tabs before deleting.
+If another copy changed, reload and check the list before trying again.
+
+5   Engineering changes
+In Calculation Centre > Inputs select the applicable edition and method.
+Enter measured or reviewed data for the relevant study. New fields cover
+API 650 Annex F, API 653 local and edge settlement and API 2000 inert gas.
+Select the reference links on the checks to inspect the source pages.
+Read prerequisites and limitations. Estimates require engineering review.
+
+In Assembly study, choose Shell panels and Green strain for an unframed
+cone roof. Open Post-buckling and select finite rotation. Compare both
+shear methods on one mesh. Next compare step sizes at a fixed mesh, then
+refine the mesh using a fixed step. Review first crossings and the ordered
+paths through reversals. Inspect warnings and save CSVs after every study.
+Long runs are best done on desktop. A 1% roof bias is a separate test case.
+
+Read TESTS_AND_LIMITS.txt and open Engineering/Study160.html in a browser.
+Do not use these results to approve fabrication, loading or continued service.

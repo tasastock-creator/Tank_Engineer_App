@@ -1,0 +1,85 @@
+TANK ENGINEER PRO   /   BUILD 160   /   REVISION 073
+Personal installation • Technical review • 31 December 2026
+
+Saved Work
+Test profiles used four generated projects. Cancel left all four intact.
+Deleting the second and fourth left the first and third, including after
+reload. We tested single delete, all selected, an empty list, rejected
+storage writes and a stale tab. Dashboard assets stayed in place.
+In a separate test we created two sessions in Build 159, switched to 160
+on the same local origin, deleted the latest, reloaded and reopened the
+earlier job. These tests did not touch real user data.
+
+Numerical findings
+The wall model now distributes changing hydrostatic pressure by integrating
+each panel's nodal shape functions. Split wall studies keep floor mesh
+density fixed. The finite-rotation formulation offers an area average
+of in-plane shear with a consistent tangent, plus full shear integration
+for comparison. Check sensitivity to the formulation and mesh separately.
+
+For one isothermal elastic test, changing 28 to 36 sectors at factor 1
+changed the most negative roof Z by 0.70% with area averaging and 9.85%
+with full integration. Even with averaging the four-mesh spread was 8.36%.
+The first sampled negative pivot changed from 0.4712 to 0.3937 between
+the two finest averaged runs. This indicator is mesh-sensitive and is
+insufficient to locate a critical point. The separate browser transient
+study also showed 20.69% change in travel on its final mesh pair.
+
+A spherical arc-length constraint, adaptive step reduction and direction
+checks apply to finite rotation. We compared both first load crossings
+and ordered paths in the app. The latter uses 49 vertical probes and a
+10 mm RMS scale. The 5% warning is a diagnostic only. A small field gap
+cannot establish a common physical branch. Check all stopping conditions.
+Open Engineering/Study160.html for 14 synthetic runs and numerical data.
+The three symmetric plastic runs stopped around 3.996 before the requested
+factor of 4. A 1% roof-weight bias led to significantly different endpoints.
+With this bias, steps 0.1 and 0.05 stopped at 2.9821 and 2.0535 on failed
+corrections. The 0.025 run reached a sampled peak of 3.2325. It reversed
+and ended at 1.5134 after 3,200 accepted stations, the station limit.
+Treat the path beyond the reversals as unresolved. The reported peak is
+a numerical sample only. Mesh effects and path divergence remain open.
+
+Finite rotation is for an unframed cone. J2 affects membrane response with
+isotropic hardening and elastic bending. Through-thickness yielding, weld
+failure, as-built imperfections, connection failure, contact and a validated
+collapse load are outside these demonstrations. An independent engineering
+review of the inputs, material data, model and boundary conditions is needed.
+Do not rely on the results for fabrication, pressure limits or continued use.
+
+Added calculation scope
+• API 650 14th edition Annex F. Selected pressure uplift, one-foot
+  course, self-anchored pressure limit, junction area, cone plate and
+  frangible junction checks. Confirm material, geometry, joint details,
+  load combinations and frangibility. The pressurised variable design
+  point method, combined pressure test and full F.8 anchor sizing are open.
+• API 653 5th edition A4, Annex B.3.3 and B.3.4. Selected internal
+  bottom and edge settlement checks. Review applicability and supply
+  appropriate B.11 and B.12 chart readings. Further examination and
+  repair decisions require a qualified reviewer.
+• API 2000 7th edition Annex F.2 and F.3. Selected inert gas supply,
+  reserve and common supply assessments. Verify the venting basis,
+  protective instrumentation and system performance separately.
+The offline reader covers more clauses than the implemented calculations.
+Verify every applicable requirement against the licensed project edition.
+This build does not perform an all-clause check or certify compliance.
+
+Release verification
+• 404 app tests, 3 CAD bridge tests and 7 worker tests passed on Linux,
+  including a FreeCAD assembly export. Checked the changed hydrostatic
+  buckling regression with a separate dense eigenvalue solution.
+• Playwright Chromium tests used desktop and touch-sized layouts, including
+  a simulated Android storage bridge, calculations, reference links, 3D,
+  history, path comparisons and CSV exports. Node and Python servers checked.
+• APK signature schemes v2 and v3 verified. Same signer and package ID as
+  Build 159. 19 Java URL checks. All 1,814 shared assets compared bytewise.
+  Checked six indexes and 1,731 offline page previews from the signed APK.
+  Deliberately corrupted preview detected in a temporary test copy.
+• Mac shell syntax, simulated setup and upgrade, refusal, recovery, runtime
+  selection, app reopen and checksum rejection. Windows setup payload,
+  hash and server checks. The release was assembled on Linux. Mac Finder
+  and launchd, Windows compiler, wizard and tray, live dependency downloads,
+  Android installation, actual WebView and physical upgrades remain untested.
+  Desktop installers are unsigned. Back up before upgrading.
+
+Keep licensed content and the install files private. The source branch
+excludes the licensed pages, packaged installers and signing credentials.
