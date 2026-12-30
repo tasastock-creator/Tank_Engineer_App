@@ -1,0 +1,77 @@
+TANK ENGINEER PRO     /     BUILD 159     /     REVISION 072
+Personal installation • Engineering preview
+
+1   Before starting
+Export a backup of saved work. Keep your existing installation until you
+have opened your jobs in this one. If Build 158 is running, save your work,
+then press Control+C once in its old Terminal or command window to release
+port 8751. Close old app tabs. Do not clear browser data or uninstall Android.
+
+2   Extract the ZIP in full
+Keep App, WindowsSetup.cs and the signed APK together until setup finishes.
+Both installers use the verified APK as their offline web and standards
+payload. No previous release is required. Use your usual computer account.
+Choose one installer for your operating system.
+
+Mac
+Double-click INSTALL_MAC.command and follow the five steps. The setup
+Terminal can be closed when installation finishes. Apple may require you
+to confirm the source of this downloaded script. This is a locally built
+launcher, without Apple Developer ID signing or notarization.
+If no compatible Node.js or Python is installed, setup offers a checked
+Node download on macOS 11+ or a signed Python installer on Catalina.
+Complete any requested Python setup before pressing Return.
+On subsequent launches double-click Tank Engineer Pro on the Desktop
+or in your home Applications folder. The server starts in the background.
+To stop it after saving, open Finder > Go > Go to Folder and paste
+~/Library/Application Support/Tank Engineer Pro/Build159/
+Open Stop Tank Engineer Pro.app there. The service also ends at logout.
+
+Windows 10 or 11
+Run INSTALL_WINDOWS.cmd. The built-in .NET Framework compiler creates
+the setup program and a local Windows app. These are unsigned. Choose
+the installation and runtime options in the wizard, then open the new
+Desktop or Start menu shortcut. The built-in offline server can run
+without Node or Python, with no native CAD or external solver services.
+Right-click the notification-area icon to see status or quit after saving.
+A managed PC may restrict local compilation or shortcut creation.
+
+Android 8 or later
+Copy only Tank_Engineer_Pro_REV_072_ANDROID.apk to your phone, or use
+the separate identical Tank_Engineer_Pro_159.apk download. Tap the file
+and choose Install or Update. Confirm the trusted source if prompted.
+Keep your Android System WebView current. If a signature conflict appears,
+keep the existing app and your data. The APK uses the same signing
+certificate and application ID as Build 158. Open Tank Engineer Pro from
+your app list. Android requires no local server, desktop or extra content pack.
+
+3   Check your installation
+Look for Build 159 and Revision 072. On desktop the shortcut opens the
+local app in the default browser. Open http://127.0.0.1:8751/index.html?rev=072
+in your previous browser profile if your jobs appear missing. Each browser
+profile and device stores its own work. Local jobs and new standards you
+import are not automatically copied to other devices.
+
+Open Calculation Centre > Standards > Verify offline library. The original
+six indexes and 1,731 page previews are stored on the device. Use the
+edition selector, a search phrase or #20 to open a page. Check OCR against
+the licensed original. Imported standards are outside this integrity check.
+Web research and online AI need a connection and any provider credentials.
+The APK has no private service keys. Native FreeCAD and external CalculiX
+are separate desktop programs. Existing project and API libraries stay private.
+
+4   Engineering changes
+Under Calculation Centre > Inputs, look for API 650 hydrotest planning,
+matched shell settlement readings and API 2000 air tests. Read the
+associated source pages from Checks. Missing prerequisites withhold results.
+
+Under Assembly study, select Shell panels, Green strain and a fixed cone
+without framing. Open Post-buckling and select finite rotation. Begin with
+one mesh. Compare increments at constant mesh, then split wall intervals
+and vary the roof divisions or sector count. Save both CSV exports.
+Leave roof weight bias at zero for the original loading. Use a non-zero
+value only as an additional sensitivity test and record the wind azimuth.
+Large runs can be slow on a phone. Use desktop for longer studies.
+
+Read TESTS_AND_LIMITS.txt and Engineering/Study159.html before interpreting
+any values. Do not use this build to approve fabrication or continued service.

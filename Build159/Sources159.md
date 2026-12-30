@@ -1,0 +1,23 @@
+# Build 159 technical reading
+
+## Nonlinear response
+
+- [Abaqus, Unstable collapse and postbuckling analysis](https://docs.software.vt.edu/abaqusv2026/English/SIMACAEANLRefMap/simaanl-c-postbuckling.htm) discusses arc length, load proportionality, cutbacks, bifurcations and triggering loads. This informed the comparison of the nominal response with an optional asymmetric roof load. The present solver uses its own tangent-plane scheme.
+- [Abaqus, Buckling of an imperfection-sensitive cylindrical shell](https://docs.software.vt.edu/abaqusv2025/English/SIMACAEEXARefMap/simaexa-c-bucklecylshell.htm) explains why geometric imperfections and mode selection matter. A load bias alone does not cover these effects.
+- [OpenSees, ASDShellQ4](https://opensees.github.io/OpenSeesDocumentation/user/manual/model/elements/ASDShellQ4.html) describes an alternative quadrilateral formulation and drilling stabilisation. This implementation has no numerical equivalence claim.
+
+## Application references
+
+- [TankFusion](https://boa.bricscad.octave.com/applications/a/?tankfusion%3A-api-650-storage-tank-design-a1775-al2918=), [RiloTank](https://rilotank.com/software/), [COMPRESS](https://www.codeware.com/products/compress/api-650-storage-tanks/) and [Aspect Tank](https://www.octave.com/products/engineering-analysis/aspect/tank) provided context on keeping code checks, geometry and reports together.
+- [Onshape Simulation](https://cad.onshape.com/help/Content/Assembly/simulation.htm) describes linear static and modal studies. [SOLIDWORKS Simulation](https://help.solidworks.com/2022/english/SolidWorks/cworks/IDH_HELP_NONLINEAR_ADVANCE.htm) is an additional reference for nonlinear study settings. Vendor product listings do not validate the numerical results in this release.
+
+## Installation
+
+- [Apple launchd](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatingLaunchdJobs.html)
+- [Microsoft C# compiler options](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/)
+- [Android local WebView content](https://developer.android.com/develop/ui/views/layout/webapps/load-local-content)
+- [Mac Node release](https://nodejs.org/en/blog/release/v22.23.2), [Windows Node release](https://nodejs.org/en/blog/release/v22.24.0/) and [Python](https://www.python.org/downloads/release/python-3147/)
+
+## Standards
+
+Check the installed licensed sources using Calculation Centre > Standards. Select the edition required by the project and verify all values against the original. The API 650, 653 and 2000 text and page images stay in the private installation. External links require network access.

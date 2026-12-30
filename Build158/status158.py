@@ -4,7 +4,7 @@ edit('const first=rows.find(r=>r[5]>0),last=rows.at(-1),match=match153(rows);',"
 edit("first?first[1].toFixed(4):'None sampled',last?","onset,last?")
 edit("'First indefinite λ','Last λ'","'First indefinite interval λ','Last λ'")
 edit("const study=get('series').value;","""const study=get('series').value;
-    const selection=[finite?1:0,Number(get('ds').value),get('extend156').checked?Number(get('target').value):1];
+    const selection=[finite?1:0,get('ds').value,get('extend156').checked?Number(get('target').value):1];
     labels.push('Finite mode 1=yes','Requested step','Target factor');""")
 edit("...(x.mat150==='j2'?[100*data.plastic157[i]]:[])]","...(x.mat150==='j2'?[100*data.plastic157[i]]:[]),...selection]")
 edit("b.at(-1).toFixed(5)+'%'","b.at(-4).toFixed(5)+'%'")

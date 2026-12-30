@@ -1,0 +1,48 @@
+BUILD 159   /   ENGINEERING AND INSTALLATION LIMITS
+
+Synthetic stress test
+For a 20 m × 12 m cone, the original 12-sector no-bias load steps of
+0.100, 0.050 and 0.025 now stop near 3.8052, 3.8061 and 3.8065.
+These are the last computed multipliers. None reached 4. They are not
+a collapse load, a safe working load or a claim of path uniqueness.
+The measured response still changes with sector count and with a small
+asymmetric load. See Engineering/Study159.html for the actual cases.
+An exceeded path-curvature or displacement increment triggers a cutback
+before accepting a new material state. A stopped or indefinite solution
+requires review. No synthetic result is an approved design.
+
+The finite-rotation option is for unframed cone studies. J2 is applied to
+membrane strains with isotropic hardening. Bending remains elastic. This
+does not resolve weld fracture, full through-thickness yielding, measured
+imperfections, connection failure or general post-collapse contact.
+The 49 vertical probes and 5% warning compare sampled first crossings.
+Different branches after a reversal cannot be equated by load alone.
+Use verified geometry, materials, load combinations, imperfections and
+boundary conditions and independent engineering review.
+
+Selected new checks, subject to their stated applicability
+API 650 14th §7.3.7 covers staged hydrotest planning and survey limits.
+API 653 5th Addendum 4 Annex B covers matched readings, cosine fit
+and bounded settlement checks. Confirm the foundation conditions.
+API 2000 7th §5.3.2.2 covers selected air test routes, including
+four-valve fit and full-lift manhole estimates within stated limits.
+The stored library is broader than the implemented calculation set.
+No automated all-clause verification or independent certification.
+
+Verification environment
+• Linux. 388 app tests, 3 CAD bridge tests and 7 worker tests.
+• Java URL and allowlist checks. Android v2/v3 signature check and signer
+  match to 158. All 1,814 web assets match across the three packages.
+• Offline Android-origin browser simulation with APK bytes and the app CSP.
+  Tank generation, six editions, original library and deliberate corruption.
+• Chromium with Python and Node services. Desktop and narrow home layout,
+  design, studies, history, elastic modes, study downloads and links.
+• Mac command syntax and simulated Apple-specific commands with real Python
+  and Node services, re-open, reinstall, altered package and runtime checks.
+• Windows payload and runtime checks on Linux. No Windows C# compilation,
+  Windows wizard/tray test, native Mac Finder/launchd execution, live runtime
+  download, Android OS installation, real WebView or device upgrade test.
+  Native platform behaviour remains unverified. Back up before upgrading.
+
+Keep the application, licensed standards and data private. GitHub contains
+the release source changes and reproducibility instructions only.
