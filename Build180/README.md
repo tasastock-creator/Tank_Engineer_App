@@ -19,6 +19,20 @@ real project data.
   studies. Dated surveys, corrosion and flaw records, path diagnostics
   and imperfection sweeps. Read TESTS180.txt before using the software.
 
+## Mac installer correction
+
+The replacement package supports direct upgrades from Builds 159 and 160.
+Setup verifies the installed owner and the compiled launcher before moving
+any existing launcher to a backup. Unknown launchers keep their paths and
+Desktop links. Setup creates a separate versioned launcher in that case.
+The app payload, APK and Windows installer stay the same.
+
+The optional migration suite runs with `python3 mac180/test/legacy_paths.py`
+in a private workspace containing mac159, mac160 and mac180 setup sources,
+desktop159/common, desktop160/common and desktop180/common, and the three
+original signed APKs under delivery159, delivery160 and delivery180.
+Apple commands are simulated on Linux. Use a non-root account.
+
 ## Reproduce locally
 
 Use a clean checkout of this branch with Python 3. From Build180 run

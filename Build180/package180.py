@@ -4,7 +4,7 @@ import os,sys,zipfile as z,hashlib,subprocess,shutil
 d=Path('delivery180')
 out=Path(sys.argv[1] if len(sys.argv)>1 else 'release180')
 out.mkdir(exist_ok=True,parents=True)
-artifact=out/'Tank_Engineer_Pro_180.zip'
+artifact=out/'Tank_Engineer_Pro_180_Mac_Fix.zip'
 android=d/'Tank_Engineer_Pro_REV_074_ANDROID.apk'
 digest=hashlib.sha256(android.read_bytes()).hexdigest()
 subprocess.run(['bash','winsrc180/build.sh',str(android)],check=True)
@@ -27,7 +27,7 @@ with z.ZipFile(android) as apk:
      files[name]=data
    assert shared==len(web)
    print(src.name,shared)
-root='Tank_Engineer_Pro_180/'
+root=artifact.stem+'/'
 with z.ZipFile(artifact,'w',compression=z.ZIP_DEFLATED,compresslevel=6) as dst:
  dst.write('READ_FIRST180.txt',root+'READ_FIRST.txt')
  dst.write('TESTS180.txt',root+'TESTS_AND_LIMITS.txt')

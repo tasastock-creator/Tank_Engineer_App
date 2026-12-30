@@ -23,8 +23,12 @@ Application and installation
 • Two synthetic Build 160 jobs survived an upgrade at the same local origin.
   The newest was removed by checkbox, followed by reload and opening the
   earlier job. These tests never opened the owner's production database.
-• Mac installer simulation covered fresh launch, re-use, running Build 160
-  migration, cancellation, corrupt payload and runtime provisioning. Windows
+• Mac setup correction for step 1. Linux simulations used real desktop
+  servers, signed APK payloads and substitutes for Apple-specific commands.
+  Cases covered fresh setup, moving from idle and running Builds 159 and
+  160, cancellation, backup, settings, existing Desktop links, alternate
+  launcher names, rollback after a failed move, reinstall, damaged payloads
+  and runtime provisioning. Physical Mac testing remains outstanding. Windows
   checks covered paths, hashes, server markers and settings. The Python and
   Node servers were run locally. These were Linux-hosted tests.
 • Android application com.tasa.tankengineer, version code 180, version

@@ -1,11 +1,11 @@
 TANK ENGINEER PRO     /     BUILD 180     /     REVISION 074
-Personal installation • Engineering preview
+Personal installation • Engineering preview • Mac setup correction
 
 1   Before starting
 Export a backup of saved work. Keep your existing installation until you
 have opened your jobs in this one. Save first, then close all previous Tank Engineer
-tabs. On Mac, the installer can stop a recognised Build 160 background
-service after asking you. Enter y and press Return when ready. On Windows,
+tabs. Mac setup asks before stopping a recognised Build 159, 160 or 180
+background service. Enter y and press Return when ready. On Windows,
 quit Build 160 from the notification area first. If the old version uses
 a visible server terminal, stop that server with Control+C after saving.
 Keep your browser data. Choose Update on Android and keep the existing app.
@@ -17,15 +17,21 @@ payload. No previous release is required. Use your usual computer account.
 Choose one installer for your operating system.
 
 Mac
-Double-click INSTALL_MAC.command and follow the five steps. The setup
+Use the newly extracted Tank_Engineer_Pro_180_Mac_Fix folder. Leave the
+old app in place. Double-click INSTALL_MAC.command and follow the five steps.
+The installer recognises matching launchers from Builds 159, 160 and 180.
+It backs them up before replacement. If the launcher cannot be verified,
+setup leaves it and its shortcut in place and installs Tank Engineer Pro 180
+alongside it. If that name is taken, setup adds a number. Use the new app
+shown at the end of setup. Avoid starting both versions at once. The setup
 Terminal can be closed when installation finishes. Apple may require you
 to confirm the source of this downloaded script. This is a locally built
 launcher, without Apple Developer ID signing or notarization.
 If no compatible Node.js or Python is installed, setup offers a checked
 Node download on macOS 11+ or a signed Python installer on Catalina.
 Complete any requested Python setup before pressing Return.
-On subsequent launches double-click Tank Engineer Pro on the Desktop
-or in your home Applications folder. The server starts in the background.
+On subsequent launches double-click the app shown by setup, in your home
+Applications folder or on the Desktop. The server starts in the background.
 To stop it after saving, open Finder > Go > Go to Folder and paste
 ~/Library/Application Support/Tank Engineer Pro/Build180/
 Open Stop Tank Engineer Pro.app there. The service also ends at logout.
