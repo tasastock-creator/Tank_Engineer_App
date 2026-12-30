@@ -1,0 +1,75 @@
+TANK ENGINEER PRO  /  BUILD 180  /  REVISION 074
+31 December 2026   •   Private engineering preview
+
+Release scope
+The approved 161–180 programme is delivered together. Build numbers
+identify the software. They do not certify the methods. No project in
+this release has been checked or signed by an independent engineer.
+
+Application and installation
+• All 444 automated app cases passed under Node, none skipped. These cover
+  software logic, known inputs and numerical regressions. Individual cases
+  can exercise multiple controls. A test count is not a code coverage count.
+• On a Linux host, 3 desktop bridge tests and 7 FreeCAD worker tests passed.
+  In an extra round trip, a six-course unequal-height model made from the
+  20 m × 12 m diesel example reopened as 60 solids in FreeCAD and STEP.
+• Chromium tested Home at widths 320–1878 px. The signed web payload also
+  passed a 1440 and 375 px review journey. That included switching modes,
+  comparing sizes, running the batch, changing the shell schedule, exporting
+  report HTML and text, locking, duplicating and importing a design, opening
+  the design ZIP, reloading and reopening the new design.
+• A separate 3D test followed plate selection into the sheet and quantities
+  and back again. Section and CAD checks are geometry aids only.
+• Two synthetic Build 160 jobs survived an upgrade at the same local origin.
+  The newest was removed by checkbox, followed by reload and opening the
+  earlier job. These tests never opened the owner's production database.
+• Mac installer simulation covered fresh launch, re-use, running Build 160
+  migration, cancellation, corrupt payload and runtime provisioning. Windows
+  checks covered paths, hashes, server markers and settings. The Python and
+  Node servers were run locally. These were Linux-hosted tests.
+• Android application com.tasa.tankengineer, version code 180, version
+  180.074. Signature schemes v2 and v3 and alignment verified. The signer
+  matches Build 160. 19 native Java URL cases passed. A browser simulation
+  loaded the signed APK assets offline with the Android content policy.
+  All six indexes and 1,731 previews passed integrity checks. A deliberately
+  changed preview was detected. OCR text and licensed edition applicability
+  still need source verification.
+• No physical Mac, Windows PC or Android installation was exercised. Desktop
+  launchers are unsigned. The APK targets Android 8.0 or newer. Remote AI,
+  external services, enterprise policies and hardware performance were not
+  validated. Keep an independent backup and the last working installation.
+
+Engineering evidence and holds
+• Worked checks include selected API 650 14th edition Annex V vacuum and
+  P.2 nozzle cases. V.8.2.2.1 and the V.10 example use different length
+  bases for an intermediate stiffener. The worksheet exposes the chosen
+  basis and holds that interpretation for independent review.
+• The supplied 3,200 mm example with two 1,524 mm courses is blocked by
+  the 152 mm shortfall. Gauges, allowable stresses, temperature and material
+  eligibility require project evidence. Do not treat one-foot new-design
+  comparisons as a service assessment. Some older methods require a
+  uniform material or boundary assumptions. Check every method's scope.
+• Mixed grade and dimension records support schedule development. Some
+  mass summaries use a shared density. Plate costs use simplified geometry,
+  stock and allowances. Survey, settlement, vent and thermal results depend
+  on valid units, site data, certified curves and representative inputs.
+• API 650, 653 and 2000 coverage is selective. API 579 / ASME FFS-1 flaw
+  records support triage. API 620 and EN 14015 are separated draft bases
+  without validated design routes. No full fitness-for-service, weld,
+  connection, pressure vessel, vent-device or roof system certification.
+• Open Engineering/Study180.html in a browser. Eight elastic refinements
+  reproduced the earlier reference histories. The six synthetic 45 MPa J2
+  benchmarks reproduced the archived accepted stations. Five failed to
+  converge and one reached its 3,200-station limit. A 1% roof-weight
+  variation still gives divergent paths at matched travel. A separate
+  browser mesh study showed a 20.692% final-pair change in travel and
+  2.9778% in peak stress. The 5% flag is a diagnostic only.
+• The assembly path includes unframed cone studies, measured step cutbacks,
+  initial deviations, J2 membrane plasticity and elastic bending. A sampled
+  peak is not an ultimate load. Through-thickness plasticity, failure of
+  welds, contact and the full assembly collapse response remain unverified.
+• Three optional external-solver tests (hydrostatic, thermal and partial
+  fill) could not execute because CalculiX ccx was absent on the test host.
+  The built-in solver tests run separately. No independent FE validation
+  is claimed. Verify all input assumptions, methods and results with a
+  qualified engineer before any design, construction or operating decision.
