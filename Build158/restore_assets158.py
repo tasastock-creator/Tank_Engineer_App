@@ -2,7 +2,7 @@
 import sys,zipfile,hashlib
 from pathlib import Path
 apk=Path(sys.argv[1])
-if hashlib.sha256(apk.read_bytes()).hexdigest()!='cf0e184ccee2257aa26234fa28831679ba3dc32369bcdaf9c579875aa603721e':
+if hashlib.sha256(apk.read_bytes()).hexdigest()!='d00a79ea7a80cfd44957c507cfa3ec6875fa67404f955a4377fe169c75e821af':
     raise SystemExit('Expected the original Build 158 signed APK from the private release.')
 web=Path('build158/Tank_Engineer_App')
 with zipfile.ZipFile(apk) as src:
