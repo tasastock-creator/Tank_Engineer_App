@@ -1,0 +1,5 @@
+exec(open('guard157.py').read().split("edit('let events")[0])
+edit('limit=48,step=.05,target=1){','limit=48,step=.05,target=1,continueTangent=false){\n let previousTangent=null;')
+edit('try{base=evalAt(u,l)}','try{base=previousTangent||evalAt(u,l)}')
+edit('const obs=record(y);','const obs=record(y);\n      if(continueTangent)previousTangent=q;')
+edit('x.extend156?2:1);','x.extend156?2:1,plastic);')
