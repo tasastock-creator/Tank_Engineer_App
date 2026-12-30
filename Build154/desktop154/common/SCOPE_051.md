@@ -1,0 +1,17 @@
+# Tank Engineer Pro • cumulative development preview 110 / 051
+
+Revision 015 is the migration baseline. This is one preview covering selected work from the 75–110 programme. Phase acceptance remains open. The build number is a package identifier. No software certification or engineering sign-off is implied.
+
+| Work | Delivered in the preview | Outstanding approval or capability |
+|---|---|---|
+|75–78| Five calculation-input snapshots per design, stage and review, private additional PDF labels and SHA-256, evidence fields, audit archive and historical migration | Whole-system rollback on physical platforms, publisher change feed, independent clause trace and rights review. Export full backups separately. |
+|79–86| Prior historical sizing screens plus rafter, nozzle gross stress, entered area comparison, two-component seismic SRSS, freeboard and sliding estimates | Authorised 650 14th edition and other clauses, full material and temperature tables, complete load combinations, shell and roof checks, reinforcement, wind, site, seismic and foundation qualification. |
+|87–90| Floating deck displacement, simplified ponding and lost buoyancy, drainage, existing vent comparison and gross overfill headroom | Compartment stability, drains and seals, API 2000 sizing, low pressure and alloy annexes, welding, erection and testing requirements. |
+|91–96| UT history on linked inspections, entered UT uncertainty and interval screening, survey harmonics, repair and inspector evidence | API 653 disposition, qualified intervals, repair design, FFS and return-to-service decisions. No automatic acceptance. |
+|97–104| Standalone and desktop CalculiX heat and linear stress runs, Gmsh-readable wall mesh, matched result import, coloured viewer, thermal history and solver log export by manual run | Detailed CAD meshing, stepped walls, through-thickness refinement, joints, contact, anchors, buckling, dynamic, sloshing, fatigue, nonlinear, fire and independent thermal/structural qualification. |
+|105–108| 14 study sheets as SVG and DXF in a private audit ZIP, floor contours packed by bounding rectangles, stock and conversion estimates, paired survey fit, evidence and traceability fields | True-shape optimisation, CNC, DWG/IFC, full registration, enforced review roles, signed approval history and production costing. |
+|109–110| Automated numerical and software tests, desktop archives and signed Android package | Independent engineering benchmarks, physical Mac/Windows/Android install, performance and rollback acceptance, native desktop signing/notarisation. |
+
+The supplied historical books remain separate. Additional user-labelled files are reference records only. A hash identifies bytes and does not establish publication authenticity, applicability or permission. Review the governing edition, amendments and errata separately. Any imported or locally calculated file requires independent checks. Do not use this preview for construction, operation, inspection intervals or return to service.
+
+For source builds run python3 pack110.py in the source root. Native tests need FreeCADCmd and ccx. Java release builds need local SDK paths and your existing protected signing key. Browser tests use Playwright, CHROMIUM_PATH and the permitted historical PDFs under upload/. Migration tests require TANK_REV015_ROOT pointing at the earlier web app. No credentials, proprietary standards, SDK or external solver binaries are included.

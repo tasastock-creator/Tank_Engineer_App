@@ -1,0 +1,5 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),C=require('../js/home52-core.js'),M=require('../js/engineering.js');
+test('name validation and no empty name',()=>{a.equal(C.name('  Priya  '),'Priya');a.throws(()=>C.name(''));a.throws(()=>C.name('A\u0000B'))});
+test('planner selects only registered modules including exact workspace',()=>{let p=C.plan('Build a tank and inspection report',['Tank Creator','3D Workspace','Inspection Planner','Reports']);a.deepEqual(p.tools,['Tank Creator','3D Workspace','Inspection Planner','Reports']);a.equal(C.plan('Settlement',['Settlement']).tools[0],'Settlement');a.throws(()=>C.plan('',[]))});
+test('geometry and unknown liquid level do not imply operating volume',()=>{let d=C.draft('Draft',20,12,'','Unknown'),r=C.geometry(M,d,[]);a(Math.abs(r.grossM3-Math.PI*100*12)<1e-8);a.equal(r.liquidM3,null);a.throws(()=>C.geometry(M,C.draft('T',20,12,20),[]));a.throws(()=>C.draft('T','','',''))});
+test('session state validation',()=>{C.validate({name:'Engineer',sessions:[]});a.throws(()=>C.validate({name:'x',sessions:[{id:'a'}]}));a.throws(()=>C.validate({name:'x',sessions:[],token:'secret'}))});

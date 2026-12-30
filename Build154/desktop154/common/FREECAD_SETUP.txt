@@ -1,0 +1,80 @@
+TANK ENGINEER PRO   /   REVISION 051   /   LOCAL FREECAD
+
+Before you update
+Save a private backup of your projects. Stop the previous Tank Engineer
+server, extract the new folder in full and keep the same browser profile.
+
+1. Install a compatible desktop FreeCAD from https://www.freecad.org/download/
+   or use your existing trusted installation. Run it once to finish setup.
+   The app includes the connection and scripts. FreeCAD is installed separately.
+   No API key, subscription or internet connection is required to run the engine.
+
+2. Start Tank Engineer using the launcher beside this guide. Keep the window
+   open. Direct FreeCAD controls run on http://127.0.0.1:8751 with the
+   included Node.js or Python 3 server. On Windows the PowerShell-only
+   fallback serves the basic app. Use Node.js or Python 3 for direct CAD.
+
+3. In AI Home, open a saved design or try this request.
+   Design TK-0002, a 20 m diameter, 12 m high diesel tank.
+
+4. Select FreeCAD at the top of the design. The panel checks the installed
+   geometry engine. Test connection repeats that check. You can also open
+   the FreeCAD Engineering Centre from the Dashboard.
+
+5. Choose Download FCStd + STEP to create an archive. Extract the entire
+   ZIP. Tank.FCStd contains the named, grouped FreeCAD geometry and colour
+   settings. Tank.step is for exchange with other CAD applications.
+   report.json records dimensions and file checks. Exchange software may
+   display different colours or groupings.
+
+   Open in FreeCAD builds the current snapshot, saves a uniquely named
+   document under Documents/Tank Engineer/FreeCAD and asks your installed
+   application to open that document. A previous version stays untouched.
+   The app reports the saved path. If the FreeCAD window is behind your
+   browser, bring it forward or open that file from the File menu.
+
+6. To revise a design, use Design inputs or review the proposed changes in
+   Tank Engineer. Apply the approved changes, then open or download again.
+   Direct edits to a FreeCAD document stay in the separate CAD file.
+   Store copies of any manual refinements that you want to retain.
+
+Android and transfers
+The phone can generate a macro or export a CAD transfer JSON. Move that file
+to your computer. Choose Open CAD transfer in AI Home, select the JSON and
+check the preview, then open or download the native files there. This preview
+does not overwrite any projects. Transfer files contain geometry, tag,
+connections and material fields. Keep them private. They exclude photos,
+licensed excerpts, AI credentials, answers, field data and project history.
+FreeCAD itself runs on the desktop. You can also open FreeCAD-transfer.json
+from a new Project ZIP. Existing project backups remain separate.
+
+Setup needed
+- Confirm FreeCAD itself opens on the computer running Tank Engineer.
+- Use the desktop launcher. Opening index.html as a file gives no access to
+  the desktop engine. In Windows basic PowerShell mode, install a supported
+  Node.js or Python 3 runtime and restart the launcher.
+- If detection fails, create a plain text file named freecad-path.txt
+  beside the launcher. Put one absolute path on its own line. The following
+  are examples. Use the actual installation path on your computer.
+
+  Mac         /Applications/FreeCAD.app
+  Windows     C:\Program Files\FreeCAD 1.0\bin\FreeCADCmd.exe
+  Linux       /usr/bin/freecadcmd
+
+- Save as plain UTF-8, restart the launcher, then select Test connection.
+  For a nonstandard installation an administrator can set TEP_FREECAD_CMD
+  or TEP_FREECAD_GUI before launching. These must be paths to trusted
+  FreeCAD executables. Keep application security protections enabled.
+- If geometry checks fail, examine the reported issue and the saved
+  dimensions. Try recorded-only mode to exclude illustrative items. A
+  reviewed FreeCAD macro is available for installations where console
+  mode is unavailable. Only run macros from sources you trust.
+
+What the checks mean
+The local worker checks the geometry, saves and reopens the native file,
+then reads the STEP file back and compares its geometry. An error stops
+the package from being returned. This checks the CAD translation only.
+Illustrative fittings, access structures and site features are conceptual.
+Missing plate thickness remains an open surface. Shell openings, fabrication
+allowances, load cases, clearance checks, solver results and compliance
+require separate engineering work. The app does not provide design sign-off.
