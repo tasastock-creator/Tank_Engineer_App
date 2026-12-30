@@ -1,0 +1,66 @@
+/* Shared job navigation and project data, Revision 003 */
+#job62Picker{margin:0 0 12px;min-width:0}
+#job62Picker label{display:block;color:#c3d3da;font-size:11px;font-weight:700;margin:0 0 5px}
+#job62Switch{display:block;background:#1b333e;color:#fff;border:1px solid #47616a;font-size:13px;max-width:100%;text-overflow:ellipsis;height:41px;padding:7px 9px;width:100%;border-radius:9px}
+.sidebar .context{overflow-wrap:anywhere;margin-bottom:12px}
+.sidebar .context small{font-size:11px;letter-spacing:.05em;color:#8adfc9}
+.sidebar .context span{line-height:1.42}
+#job62Bar{min-width:0;max-width:100%;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+#job62Bar:empty{display:none}
+#job62Context,.j62latest{border:1px solid #cbdedb;border-radius:15px;background:white;overflow:hidden;margin:0 0 16px}
+.j62header,.j62latest,.j62line,.j62compact .j62text{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.j62header,.j62latest{padding:13px 17px;background:linear-gradient(110deg,#eff9f6,#f7fbfc)}
+.j62dash .j62header{padding:20px 22px;gap:24px}
+.j62latest{background:#fffbf1;border-color:#e7dbc1;flex-wrap:wrap}
+#job62Bar small{display:block;font-size:11px;letter-spacing:.09em;font-weight:800;color:#10715c;margin:0 0 3px}
+#job62Bar h2{line-height:1.2;margin:8px 0;font-size:clamp(21px,2vw,30px);color:#13313a}
+#job62Bar p{margin:6px 0;color:#44616c;font-size:14px;line-height:1.5}
+#job62Bar .j62warning{color:#825414;font-weight:600;font-size:13px}
+#job62Bar .j62preview{background:#e6eef2;position:relative;flex:0 0 min(31%,300px);min-width:210px;padding:0;border-radius:12px;border:1px solid #d3e1e5;overflow:hidden}
+#job62Bar canvas{display:block;width:100%;height:auto;max-width:100%;margin:0;border:0}
+#job62Bar .j62preview span{position:absolute;bottom:6px;right:7px;background:#12313ddd;color:#fff;padding:5px 9px;border-radius:6px;font-size:11px}
+.j62scope{color:#4c6873;font-size:12px}
+.j62text{flex:1;min-width:0}
+.j62actions{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0 0;align-items:center}
+.j62compact .j62actions{margin:0;flex-shrink:0}
+#job62Bar button:not(.j62preview){font-size:13px;min-height:38px;padding:8px 12px;line-height:1.3;max-width:100%}
+#job62Bar button:focus-visible,#job62Bar summary:focus-visible,#job62Switch:focus-visible{outline:3px solid #008f78;outline-offset:-3px}
+#job62Bar details{background:white;border:none;border-radius:0;margin:0;padding:0}
+#job62Bar details summary{display:list-item;cursor:pointer;color:#156656;padding:10px 17px;font-size:13px;font-weight:700;border-top:1px solid #dce9e7}
+#job62Bar details summary:hover{background:#f3faf8}
+.j62body{padding:0 17px 14px}
+.j62body>.j62actions{margin:8px 0 14px}
+#job62Bar .j62body .j62fold summary{padding:9px 0}
+.j62scroll{max-width:100%;max-height:43vh;overflow:auto}
+#job62Bar table{border-collapse:collapse;font-size:13px;width:100%;min-width:540px;text-align:left}
+#job62Bar td,#job62Bar th{font-size:13px;vertical-align:top;white-space:pre-wrap;padding:8px 10px;max-width:350px;border-bottom:1px solid #e1e9ec}
+#job62Bar th{position:sticky;top:0;color:#25464e;background:#edf5f6}
+.j62line,.j62extra>b{padding:9px 17px;font-size:13px}
+.j62line{border-top:1px solid #dae4e5;gap:6px;color:#4a6069}
+.j62line span{margin-right:auto}
+.j62extra>button{margin:8px 0}
+#content input[readonly][title="Edit in design inputs"]{cursor:pointer;background:#eef7f5;color:#146653}
+@media(max-width:1100px){
+ .j62compact .j62text{flex-wrap:wrap;gap:6px}
+ .j62dash .j62header{padding:15px;gap:12px}
+}
+@media(max-width:650px){
+ .j62header,.j62latest{padding:12px}
+ .j62dash .j62header{display:block}
+ .j62dash .j62preview{width:100%;display:block;margin:12px auto 0;max-width:340px}
+ .j62actions{gap:6px}
+ #job62Bar button:not(.j62preview){font-size:12px;padding:7px 9px;min-height:42px}
+ #job62Bar .j62compact .j62scope{display:block}
+ #job62Bar .j62line{flex-wrap:wrap}
+ #job62Bar .j62line span{flex:1 0 100%}
+ #job62Bar table{display:table!important}
+ #job62Bar table thead{display:table-header-group!important}
+ #job62Bar table tbody{display:table-row-group!important}
+ #job62Bar table tr{display:table-row!important}
+ #job62Bar table td,#job62Bar table th{display:table-cell!important}
+ #job62Bar table td::before{display:none}
+}
+@media print{#job62Picker,#job62Bar{display:none!important}}
+#job62Site{flex:1 1 220px;min-width:0;max-width:100%}
+#job62Details .j62body>.j62fold{margin-bottom:6px}
+#job62Details .j62line{padding-left:0;padding-right:0;flex-wrap:wrap}

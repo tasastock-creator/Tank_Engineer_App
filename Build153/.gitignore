@@ -1,0 +1,14 @@
+**/refs111/
+**/ocr/
+**/out/
+**/__pycache__/
+delivery153/
+*.p12
+*.keystore
+*.jks
+*.apk
+*.zip
+.env*
+*password*
+*.pem
+*.key
