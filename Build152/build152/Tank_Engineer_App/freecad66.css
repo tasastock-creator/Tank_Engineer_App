@@ -1,0 +1,43 @@
+/* Native CAD handoff. Confined to this component in Home and Dashboard. */
+section.fc66{box-sizing:border-box;display:block;width:100%;min-width:0;max-width:100%;color:#173a45;background:linear-gradient(125deg,#f2fbf8 0,#fff 76%);border:1px solid #bcdad4;border-radius:14px;padding:clamp(14px,1.5vw,22px);margin:14px 0;overflow-wrap:anywhere;font:14px/1.45 system-ui,sans-serif;text-align:left}
+.fc66 *{box-sizing:border-box}
+.fc66 [hidden]{display:none!important}
+.fc66 .fc66-title,.fc66 .fc66-actions,.fc66 .fc66-base{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.fc66 .fc66-identity{display:flex;align-items:center;gap:12px;min-width:0}
+.fc66 .fc66-identity svg{display:block;flex:none;color:#087863}
+.fc66 .fc66-identity strong{display:block;font-size:19px;line-height:1.15;letter-spacing:-.4px;color:#173542}
+.fc66 [data-fc66=job]{font-size:13px;line-height:1.45;color:#486670;margin-top:3px;font-variant-numeric:tabular-nums}
+.fc66 [data-fc66=status]{display:inline-flex;align-items:center;gap:7px;max-width:100%;border-radius:12px;background:#e6eff2;color:#304f5d;font-size:12px;font-weight:650;padding:5px 10px}
+.fc66 [data-fc66=status]::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;flex-shrink:0}
+.fc66[data-state=ready] [data-fc66=status]{background:#dbf5e9;color:#056350}
+.fc66:is([data-state=missing],[data-state=retry]) [data-fc66=status]{background:#fff1d5;color:#804c09}
+.fc66[data-state=busy] [data-fc66=status]::before{background:transparent;border:2px solid #bacdd2;border-top-color:currentColor;animation:fc66-busy 1s linear infinite}
+@keyframes fc66-busy{to{transform:rotate(1turn)}}
+.fc66 .fc66-description{margin:14px 0 12px;color:#435e69;font-size:14px}
+.fc66 .fc66-actions{justify-content:flex-start;gap:7px}
+:is(#home52,body) section.fc66 .fc66-actions button{min-width:0;max-width:100%;flex:none;width:auto;white-space:normal;background:#fff;color:#284953;border:1px solid #c4d5da;border-radius:8px;padding:9px 13px;min-height:39px;font:650 13px/1.3 system-ui,sans-serif;margin:0;cursor:pointer;box-shadow:none}
+:is(#home52,body) section.fc66 .fc66-actions button:is(:hover,:focus-visible):enabled{background:#e7f2f1;border-color:#8eb9b3}
+:is(#home52,body) section.fc66 .fc66-actions button[data-fc66=open]{background:#087963;color:#fff;border-color:#087963}
+:is(#home52,body) section.fc66 .fc66-actions button[data-fc66=open]:is(:hover,:focus-visible):enabled{background:#095c4e;color:#fff;border-color:#095c4e}
+:is(#home52,body) section.fc66 .fc66-actions button:disabled{opacity:.64;cursor:default}
+:is(#home52,body) section.fc66 .fc66-actions button:focus-visible,.fc66 summary:focus-visible{outline:2px solid #265f9b;outline-offset:2px}
+.fc66 .fc66-note{padding:10px 12px;background:#edf5f9;color:#253f4b;border-radius:8px;margin-top:12px;font-size:13px}
+.fc66 .fc66-note[data-kind=success]{color:#105442;background:#e4f6ef}
+.fc66 .fc66-note[data-kind=alert]{color:#754611;background:#fff3dc}
+.fc66 .fc66-base{margin-top:14px;padding-top:11px;border-top:1px solid #d8e7e6;color:#526b75;font-size:12px;align-items:start;gap:7px}
+.fc66 .fc66-base details{display:block;width:auto;max-width:100%;min-width:0;border:none;margin:0;padding:0;background:none;font-size:13px}
+.fc66 .fc66-base details[open]{flex:1 1 100%}
+.fc66 .fc66-base details summary{font-size:13px;cursor:pointer;color:#066653;font-weight:650;background:none;min-height:0;padding:0;margin:0}
+.fc66 .fc66-help{color:#435e69;display:grid;gap:6px;line-height:1.52;padding-top:10px}
+.fc66 .fc66-help b{color:#173a45}
+.fc66 .fc66-help code{white-space:normal;overflow-wrap:anywhere;font-size:12px;color:#25414c}
+@media(max-width:580px){
+ .fc66 .fc66-actions{display:grid;grid-template-columns:1fr}
+ :is(#home52,body) section.fc66 .fc66-actions button{width:100%;min-height:42px}
+ .fc66 .fc66-base details{flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){.fc66[data-state=busy] [data-fc66=status]::before{animation:none}}
+@media print{section.fc66{display:none}}
+#centre74{width:min(1080px,96vw);height:92vh;max-height:95dvh;padding:0;border:0;border-radius:16px;background:#f2f6fb;color:#18324b;margin:auto;font:15px/1.45 system-ui}#centre74[open]{display:flex;flex-direction:column}#centre74::backdrop{background:#071d33bb}#centre74 header,#centre74 nav,#centre74 footer{display:flex;align-items:center;gap:6px;position:static;padding:9px 14px;background:#143049;color:white;flex:none;overflow:auto}#centre74 nav{background:#dfe9f4}#centre74 nav button{white-space:nowrap;flex:none}#centre74 button{background:white;color:#13365b;border:1px solid #aac1d8;border-radius:8px;padding:8px 12px}#centre74 button.primary,#centre74 button:hover{background:#006666;color:white}#centre74 main{display:block;padding:14px;overflow:auto;flex:1;min-height:0;margin:0;width:auto;overflow-wrap:anywhere}#centre74 details,#centre74 section{padding:12px;background:white;border-radius:10px;margin-bottom:10px}#centre74 summary{cursor:pointer;font-weight:bold}#centre74 .grid74{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;padding:10px 0}#centre74 label{font-size:13px;color:#28496c}#centre74 input,#centre74 select{display:block;width:100%;background:white;color:#123456;border:1px solid #abc1d7;border-radius:6px;padding:8px}#centre74 input[type=checkbox]{display:inline;width:20px;height:20px}#centre74 .scroll{overflow:auto;max-width:100%}#centre74 table{font-size:13px;background:white;width:100%;min-width:450px;color:#19354e}#centre74 th{background:#224462;color:white}#centre74 td{padding:8px;white-space:normal;overflow-wrap:normal}#centre74 .bad,#centre74 output:not(:empty){background:#ffe9da;color:#942820;padding:8px}#centre74 footer{font-size:12px}
+
+#centre74 nav{flex-wrap:wrap;max-height:25vh;overflow:auto}#centre74 nav button{font-size:13px;padding:6px 9px}#centre74 #step110{width:100%}#centre74 #shape110{margin:10px 0}#centre74 #metric110{font-size:16px}@media(max-width:550px){#centre74 nav{gap:4px;padding:6px}#centre74 nav button{font-size:12px;padding:6px}#centre74 main{padding:9px}#centre74 header{padding:6px;font-size:13px}#centre74 footer{font-size:10px;padding:4px}}

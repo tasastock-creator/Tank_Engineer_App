@@ -1,0 +1,94 @@
+/* Saved and proposed presentation options */
+#home52 #wf65-card{padding:16px;background:#fbfffd;border-color:#bbdcd3;overflow-wrap:anywhere}
+#wf65-card .wf65-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
+#wf65-card .wf65-head small,:is(#wf65-modal,#rec65) small{font:700 11px/1.4 system-ui,sans-serif;text-transform:uppercase;color:#0b6959;letter-spacing:1.2px}
+#wf65-version{background:#dcf1e9;color:#165a4a;font-size:12px;font-weight:650;padding:3px 8px;border-radius:6px}
+#home52 #wf65-card h3{font-size:17px;line-height:1.27;margin:0}
+#home52 #wf65-card p{font-size:13px;line-height:1.45;color:#43605f;margin:9px 0 12px}
+#home52 #wf65-card #wf65-advice{margin:15px 0 9px;padding-top:12px;border-top:1px solid #d9e8e4}
+#wf65-card .wf65-action{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+#home52 #wf65-card button,:is(#wf65-modal,#rec65) button{box-sizing:border-box;white-space:normal;font:650 13px/1.35 system-ui,sans-serif;padding:8px 10px;min-width:0;min-height:39px;max-width:100%;border:1px solid #cedcdc;color:#143d47;background:white;border-radius:9px;cursor:pointer;box-shadow:none}
+#home52 #wf65-card button{width:100%}
+#home52 #wf65-card button:disabled,:is(#wf65-modal,#rec65) button:disabled{opacity:.6;cursor:default}
+#home52 #wf65-card .wf65-action button{flex:1;padding:6px 7px;font-size:12px}
+#home52 #wf65-card button:hover,:is(#wf65-modal,#rec65) button:hover{background:#e7f2ee}
+#home52 #wf65-card button.wf65-primary,:is(#wf65-modal,#rec65) button.wf65-primary,:is(#wf65-modal,#rec65) .wf65-tabs button[aria-pressed=true]{background:#0e7662;color:white;border-color:#0e7662}
+#home52 #wf65-card button.wf65-primary:hover,:is(#wf65-modal,#rec65) button.wf65-primary:hover{background:#085944}
+:is(#wf65-modal,#rec65) :is(button,select):focus-visible,#wf65-card button:focus-visible{outline:3px solid #219d8e;outline-offset:2px}
+body.wf65-lock{overflow:hidden}
+:is(#wf65-modal,#rec65){margin:auto;box-sizing:border-box;color:#13343e;background:#f1f6f6;font:14px/1.5 system-ui,sans-serif;width:min(1160px,96vw);max-width:100%;max-height:92vh;max-height:92dvh;padding:0;border:0;box-shadow:0 20px 90px #091e2a45;border-radius:18px;overflow:hidden;text-align:left}
+:is(#wf65-modal,#rec65)::backdrop{background:#081f2c99}
+:is(#wf65-modal,#rec65)[open]{display:flex;flex-direction:column}
+:is(#wf65-modal,#rec65) *{box-sizing:border-box;min-width:0}
+:is(#wf65-modal,#rec65) header,:is(#wf65-modal,#rec65) footer{display:flex;flex-flow:row nowrap;align-items:center;justify-content:space-between;flex-shrink:0;padding:14px 20px;gap:10px}
+:is(#wf65-modal,#rec65) header{background:#102e39;color:white}
+:is(#wf65-modal,#rec65) header h2{font-size:21px;line-height:1.3;color:inherit;margin:2px 0}
+:is(#wf65-modal,#rec65) header small{color:#83d9be;overflow-wrap:anywhere}
+:is(#wf65-modal,#rec65) p{font-size:13px;line-height:1.5;color:#445f67;margin:10px 0}
+:is(#wf65-modal,#rec65) footer{background:white;border-top:1px solid #dce6e8;flex-wrap:wrap}
+:is(#wf65-modal,#rec65) footer>div:last-child{display:flex;margin-left:auto;gap:8px}
+:is(#wf65-modal,#rec65) #wf65-error{color:#ab441b;overflow-wrap:anywhere}
+:is(#wf65-modal,#rec65) .wf65-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,30%);gap:18px;padding:20px;overflow-y:auto;overscroll-behavior:contain;align-items:start}
+:is(#wf65-modal,#rec65) .wf65-tabs{display:flex;gap:5px;margin-bottom:12px;flex-wrap:wrap}
+:is(#wf65-modal,#rec65) .wf65-fields{background:white;border-radius:12px;padding:16px;border:1px solid #d6e1e4}
+:is(#wf65-modal,#rec65) .wf65-fields label{display:block;padding:10px 0 4px;margin:0;font-size:13px;font-weight:650;color:#1f4249}
+:is(#wf65-modal,#rec65) .wf65-fields select{display:block;width:100%;font:inherit;padding:9px;border-radius:8px;border:1px solid #c8d6d9;background:white;color:inherit;min-height:40px}
+:is(#wf65-modal,#rec65) .wf65-fields select:disabled{background:#eaf1f1}
+:is(#wf65-modal,#rec65) .wf65-fields label.wf65-check{display:flex;flex-direction:row;align-items:center;gap:8px;padding:6px 0 0}
+:is(#wf65-modal,#rec65) input[type=checkbox]{width:18px;height:18px;flex-shrink:0;accent-color:#0e7662;margin:0}
+:is(#wf65-modal,#rec65) #wf65-stage{display:flex;aspect-ratio:420/297;background:#fff;overflow:hidden;border-radius:10px;border:1px solid #d6e1e4}
+:is(#wf65-modal,#rec65) #wf65-stage[aria-busy=true]{opacity:.6}
+:is(#wf65-modal,#rec65) #wf65-stage svg,:is(#wf65-modal,#rec65) #wf65-stage canvas{width:100%;height:auto;max-width:none;display:block;margin:0;align-self:center;border:0;border-radius:0}
+:is(#wf65-modal,#rec65) #wf65-caption{font-weight:650;text-align:center}
+:is(#wf65-modal,#rec65) .wf65-diff{background:#ecf7f4;border-left:3px solid #339981;color:#0b5e4f;font-size:13px;padding:9px 10px}
+:is(#wf65-modal,#rec65) #wf65-saved{margin:0 0 4px}
+:is(#wf65-modal,#rec65) .wf65-caution{margin-bottom:0;font-size:12px;color:#80521a}
+@media(max-width:780px){
+ :is(#wf65-modal,#rec65){width:100vw;max-height:100vh;max-height:100dvh;border-radius:0}
+ :is(#wf65-modal,#rec65) header,:is(#wf65-modal,#rec65) footer{padding:10px 12px}
+ :is(#wf65-modal,#rec65) footer{padding-bottom:max(env(safe-area-inset-bottom),10px);gap:3px}
+ :is(#wf65-modal,#rec65) header h2{font-size:18px}
+ :is(#wf65-modal,#rec65) .wf65-main{grid-template-columns:1fr;gap:6px;padding:12px}
+ :is(#wf65-modal,#rec65) button{padding:8px 10px;font-size:13px}
+ :is(#wf65-modal,#rec65) .wf65-tabs button{flex:auto;padding:7px 4px;font-size:12px}
+ :is(#wf65-modal,#rec65) .wf65-fields{padding:12px}
+ :is(#wf65-modal,#rec65) .wf65-fields select{font-size:16px}
+ :is(#wf65-modal,#rec65) #wf65-caption{margin:7px 0}
+ :is(#wf65-modal,#rec65) .wf65-tabs{margin-bottom:7px}
+}
+@media print{#wf65-card,:is(#wf65-modal,#rec65),#wf65-rebuild{display:none!important}}
+
+
+#home52 #wf65-card #wf65-import{margin-top:7px}
+#rec65{width:min(780px,96vw)}
+#rec65 #rec65-job{letter-spacing:.4px;text-transform:none;font-size:12px}
+#rec65 .rec65-body{background:white;padding:4px 22px 12px;overflow:auto;overscroll-behavior:contain}
+#rec65 label{display:block;font-weight:650;font-size:13px;padding:10px 0 5px;margin:0}
+#rec65 :is(input,textarea){display:block;color:inherit;background:#fff;font:inherit;border:1px solid #bacfd4;border-radius:8px;width:100%;padding:8px}
+#rec65 textarea{font:13px/1.45 monospace;tab-size:2;resize:vertical}
+#rec65 details{font-size:13px;background:#f3f7f8;border-radius:8px;margin:10px 0;padding:10px 12px}
+#rec65 summary{cursor:pointer;font-weight:600}
+#rec65 code{display:block;font:12px/1.4 monospace;padding:8px;background:#e3eded;margin:8px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+#rec65 :is(#rec65-list>div){display:flex;align-items:center;gap:8px;justify-content:space-between;border-bottom:1px solid #d5e0e1;padding:6px 0;overflow-wrap:anywhere}
+#rec65 #rec65-list button{color:#a13619}
+#rec65 #rec65-preview{white-space:pre-line;color:#075846;font-weight:650}
+#rec65 #rec65-save{background:#0e7662;color:white;border-color:#0e7662}
+#rec65 #rec65-error{color:#9a361a;overflow-wrap:anywhere;font-size:13px}
+@media(max-width:780px){
+ #rec65{width:100vw}
+ #rec65 .rec65-body{padding:4px 12px 12px}
+ #rec65 :is(input,textarea){font-size:16px}
+}
+#rec65 header button,#wf65-modal header button{flex:none}
+
+#transfer66{box-sizing:border-box;width:min(1080px,96vw);max-height:94vh;margin:auto;padding:clamp(10px,2vw,24px);border:1px solid #bed0d5;border-radius:16px;background:#f5f9fa;color:#153642;overflow:auto}
+#transfer66::backdrop{background:#08242fb0}
+#transfer66 .tr66-bar{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#transfer66 .tr66-bar h2{margin:0;font-size:20px}
+#transfer66 input{max-width:100%;width:100%;background:white;border:1px dashed #90b6b4;padding:12px;box-sizing:border-box}
+#transfer66 [role=status]{overflow-wrap:anywhere}
+#tr66-welcome:empty{display:none}
+#tr66-welcome{margin:12px auto}
+#tr66-welcome button,#transfer66 button{cursor:pointer}
+#fc66-home,#fc66-manual,#fc66-centre{min-width:0;margin:12px 0}
+#fc66-home:empty,#fc66-manual:empty,#fc66-centre:empty{display:none}

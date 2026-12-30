@@ -1,0 +1,54 @@
+Tank Engineer Pro 051  |  Local 3D solver
+Engineering preview for test data. No construction or safety approval.
+
+Use a private desktop with Python 3.10+ and a separately installed CalculiX
+ccx executable. The tested solver is ccx 2.23 on Linux. FreeCAD is separate.
+Gmsh 4.13.1 can inspect shell.msh. The worker generates its own structured
+mesh. No mesh or solver executable is bundled.
+
+1. Back up your old app. Extract all files. Start the platform launcher.
+   Use Node or Python for local solver access. If using the Node launcher,
+   python3 (Mac) or py -3 (Windows) must also be installed. You may set
+   TANK_PYTHON to a trusted Python 3 executable and TANK_CCX to a trusted
+   ccx executable before launching. Restart the launcher after changes.
+2. Open your Home design, select Calculation Centre, and complete Inputs.
+   Supply diameter, height, equal course count, one recorded wall gauge,
+   steel and product densities, fill height, pressure and zero vacuum.
+   Under Stock and finite elements supply elastic modulus MPa and Poisson
+   ratio. Fill all fields in 3D solver. Azimuth here is measured from east
+   counterclockwise. Wind and solar share that direction. Zero is an input.
+3. Use Review to save the inputs. Reopen Calculation Centre > 3D solver.
+   Run locally processes a temporary study using the local server. Save the
+   result JSON before leaving the tab. For full logs use the manual route.
+4. Manual route and Android exchange. Export solver request to a private
+   folder. On the desktop run study110.py with Python and pass the path to
+   this JSON as its only argument, e.g. python3 study110.py "job.json"
+   or py -3 study110.py "job.json". The worker writes a new TankStudy-
+   folder beside the request. Return results110.json to the originating
+   job on its original device and open it using the solver file picker.
+   Inputs and job version must match. The result is not a signed record.
+5. Select stress or displacement at the last step, or inner or outer wall
+   temperature and the thermal time slider. Select a cell to see its value.
+   The colour scale is numerical, not a code limit. Check all warnings.
+
+Model assumptions
+The open cylindrical wall has a fixed base, free top, constant properties,
+one linear solid through thickness and 24–96 sectors. The 3D study excludes
+the floor, roof, joints, foundations, insulation, nozzles and attachments.
+It is separate from the detailed FreeCAD model. The wall starts at a
+uniform stress-free temperature. Liquid-side film ends at fill level.
+The inner dry region and end faces are adiabatic. Ambient film and a
+cosine-weighted directional heat flux act outside. Ten thermal increments
+feed the final temperatures into a static structural solution including
+gravity, piecewise hydrostatic pressure, uniform gas pressure and a
+directional cosine wind load. This wind profile is a study assumption.
+No moving fluid, nonlinear contact, yielding, buckling or fire analysis.
+The wall uses DC3D8 thermal bricks and C3D8I mechanical bricks in SI units.
+Cell displays use face mean temperature, peak integration-point equivalent
+stress and maximum corner displacement. Reactions are checked against
+weight excluding the fixed nodes' tributary load. A 1% imbalance stops
+processing. Thermal overshoot above 0.5 C stops the run. Smaller excursions
+above 0.01 C are flagged in the viewer. These are software diagnostics.
+Reject flagged studies. Check mesh, time-step and through-wall refinement
+independently, especially at constraints, thin walls and the liquid line.
+
