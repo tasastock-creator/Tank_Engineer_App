@@ -1,0 +1,1103 @@
+{
+ "from": "build-190-rev-075",
+ "files": {
+  "build191/Tank_Engineer_App/index.html": {
+   "after": "ab5f92b74749a608212c79813b587cf2be9bdf8b67b5dc80bd15f4d4045da33c",
+   "before": "a357bb3aeab1a820ad3c9734a81810a25938cc7e3bad8c259bce6dc40e6c8ee8",
+   "edits": [
+    [
+     5,
+     6,
+     "<title>Tank Engineer Pro · Build 191 · Revision 076</title>\n"
+    ],
+    [
+     79,
+     80,
+     "</style><link rel=\"stylesheet\" href=\"studio.css?rev=076\"><link rel=\"stylesheet\" href=\"rev002.css?rev=076\"><link rel=\"stylesheet\" href=\"jobs.css?rev=076\"><link rel=\"stylesheet\" href=\"materials63.css?rev=076\"><link rel=\"stylesheet\" href=\"navigation63.css?rev=076\"><link rel=\"stylesheet\" href=\"review64.css?rev=076\"><link rel=\"stylesheet\" href=\"sources64.css?rev=076\"><link rel=\"stylesheet\" href=\"freecad66.css?rev=076\"><link rel=\"stylesheet\" href=\"workflow65.css?rev=076\"></head>\n"
+    ],
+    [
+     82,
+     83,
+     "<div id=\"mobileBar\"><button id=\"mobileMenu\" aria-label=\"Open navigation\" aria-expanded=\"false\">&#9776;</button><div><b>Tank Engineer Pro</b><small>FIELD EDITION · BUILD 191 · REV 076</small></div><button id=\"mobileHome\" aria-label=\"AI Home\">Home</button></div><div id=\"mobileShade\" hidden></div>\n"
+    ],
+    [
+     85,
+     86,
+     "  <div class=\"brand\"><div class=\"brandMark\">TE</div><div><b>TANK ENGINEER</b><small>APP · BUILD 191 · REV 076</small></div></div>\n"
+    ],
+    [
+     92,
+     93,
+     "<header><div><h1 id=\"pageTitle\">Dashboard</h1><p>Build 191 · Revision 076 · Tank engineering and inspection</p></div><div class=\"actions\"><button id=\"returnHome52\">AI Home</button><button data-centre74=\"1\">Calculation Centre</button><button id=\"qaBtn\">Run QA</button><button class=\"primary\" id=\"backupBtn\">Export Backup</button></div></header>\n"
+    ],
+    [
+     125,
+     126,
+     "<script src=\"js/engineering.js?rev=076\"></script><script src=\"js/storage.js?rev=076\"></script><script src=\"js/studio.js?rev=076\"></script><script src=\"js/advanced-core.js?rev=076\"></script><script src=\"js/advanced-ui.js?rev=076\"></script><script src=\"js/native-download.js?rev=076\"></script><script src=\"js/qr-vendor.js?rev=076\"></script><script src=\"js/ocr/tesseract.min.js?rev=076\"></script><script src=\"js/pro-core.js?rev=076\"></script><script src=\"js/pro-ui.js?rev=076\"></script><script src=\"js/ai38-core.js?rev=076\"></script><script src=\"js/ai38-ui.js?rev=076\"></script><script src=\"js/ultimate-core.js?rev=076\"></script><script src=\"js/ultimate-ui.js?rev=076\"></script><script src=\"js/free51-core.js?rev=076\"></script><script src=\"js/free51-ui.js?rev=076\"></script><script src=\"js/home52-core.js?rev=076\"></script><script src=\"js/home52-ui.js?rev=076\"></script><script src=\"js/freecad53-core.js?rev=076\"></script><script src=\"js/freecad53-ui.js?rev=076\"></script><script src=\"js/project59-core.js?rev=076\"></script><script src=\"js/detail65.js?rev=076\"></script><script src=\"js/cloud65.js?rev=076\"></script><script src=\"js/site65.js?rev=076\"></script><script src=\"js/maps65.js?rev=076\"></script><script src=\"js/records65.js?rev=076\"></script><script src=\"js/component190.js?rev=076\"></script><script src=\"js/parts191.js?rev=076\"></script><script src=\"js/cost191.js?rev=076\"></script><script src=\"js/studio190.js?rev=076\"></script><script src=\"js/model61.js?rev=076\"></script><script src=\"js/sheets61.js?rev=076\"></script><script src=\"js/cad61.js?rev=076\"></script><script src=\"js/local61.js?rev=076\"></script><script src=\"js/rev61-core.js?rev=076\"></script><script src=\"js/project59-ui.js?rev=076\"></script><script src=\"js/job62.js?rev=076\"></script><script src=\"js/job62-views.js?rev=076\"></script><script src=\"js/job62-ui.js?rev=076\"></script><script src=\"js/navigation63.js?rev=076\"></script><script src=\"js/review64-core.js?rev=076\"></script><script src=\"js/review64-ai.js?rev=076\"></script><script src=\"js/review64-sources.js?rev=076\"></script><script src=\"js/review64-ui.js?rev=076\"></script><script src=\"js/workflow65.js?rev=076\"></script><script src=\"js/transfer66.js?rev=076\"></script><script src=\"js/freecad66.js?rev=076\"></script><script src=\"js/analysis74.js?rev=076\"></script><script src=\"js/lab110.js?rev=076\"></script><script src=\"js/private111.js?rev=076\"></script><script src=\"js/assembly114.js?rev=076\"></script><script src=\"js/centre74.js?rev=076\"></script><script src=\"js/design119.js?rev=076\"></script><script src=\"js/design180.js?rev=076\"></script><script src=\"js/mechanical180.js?rev=076\"></script><script src=\"js/inspection180.js?rev=076\"></script><script src=\"js/viewer180.js?rev=076\"></script><script src=\"js/review180.js?rev=076\"></script><script src=\"js/legacy.js?rev=076\"></script>\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/advanced-ui.js": {
+   "after": "b0c9612f73316121e7f0c9106453413c2724d7036e4a3904572f5fac1b90e515",
+   "before": "11ae9f2005aa77a9e216004469c4fba8be94d364a72db467101be4f002e2a457",
+   "edits": [
+    [
+     6,
+     7,
+     "const hero=(a,b)=>'<div class=\"studio-hero\"><small>REVISION 076 · ADVANCED WORKSPACE</small><h2>'+E(a)+'</h2><p>'+E(b)+'</p></div>',warn=(x=note)=>'<div class=\"studio-warning\">'+E(x)+'</div>',panel=(a,b)=>'<section class=\"panel studio-panel\"><h3>'+E(a)+'</h3>'+b+'</section>',grid=b=>'<div class=\"studio-grid\">'+b+'</div>',row=b=>'<div class=\"toolbar studio-actions\">'+b+'</div>',inp=(id,label,value='',type='text',extra='')=>'<label>'+E(label)+'<input id=\"'+id+'\" type=\"'+type+'\" value=\"'+E(value)+'\" '+extra+'></label>',sel=(id,label,items,current)=>'<label>'+E(label)+'<select id=\"'+id+'\">'+items.map(x=>'<option '+(x===current?'selected':'')+'>'+E(x)+'</option>').join('')+'</select></label>',btn=(id,label,primary=false)=>'<button id=\"'+id+'\" '+(primary?'class=\"primary\"':'')+'>'+E(label)+'</button>',area=(id,label,value='')=>'<label>'+E(label)+'<textarea id=\"'+id+'\" rows=\"6\">'+E(value)+'</textarea></label>',tbl=(headers,rows)=>'<div class=\"tableWrap\"><table class=\"table studio-table\"><thead><tr>'+headers.map(h=>'<th>'+E(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+E(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/ai38-ui.js": {
+   "after": "81ec73de3972319d29b45fec267a41c80db78a79d00d50add6ba4f9c2ff87fcf",
+   "before": "2b5b0fbab437283f5933600d54a5692291efbd1fd50815941b073bd30c2fc691",
+   "edits": [
+    [
+     11,
+     12,
+     "const hero=(a,b)=>'<div class=\"studio-hero\"><small>BUILD 191 · REVISION 076 · INTELLIGENCE</small><h2>'+E(a)+'</h2><p>'+E(b)+'</p></div>',warn=s=>'<div class=\"studio-warning\">'+E(s)+'</div>',panel=(a,b)=>'<section class=\"panel studio-panel\"><h3>'+E(a)+'</h3>'+b+'</section>',grid=b=>'<div class=\"studio-grid\">'+b+'</div>',row=b=>'<div class=\"toolbar studio-actions\">'+b+'</div>',input=(id,l,val='',type='text')=>'<label>'+E(l)+'<input id=\"'+id+'\" value=\"'+E(val)+'\" type=\"'+type+'\" '+(type==='number'?'step=\"any\"':'')+' autocomplete=\"off\"></label>',sel=(id,l,items)=>'<label>'+E(l)+'<select id=\"'+id+'\">'+items.map(x=>typeof x==='object'?'<option value=\"'+E(x.id)+'\">'+E(x.label)+'</option>':'<option>'+E(x)+'</option>').join('')+'</select></label>',area=(id,l,val='')=>'<label>'+E(l)+'<textarea id=\"'+id+'\" rows=\"6\">'+E(val)+'</textarea></label>',btn=(id,l,primary=false)=>'<button id=\"'+id+'\" '+(primary?'class=\"primary\"':'')+'>'+E(l)+'</button>',check=(id,l)=>'<label style=\"display:flex;gap:8px;align-items:center\"><input type=\"checkbox\" id=\"'+id+'\" style=\"width:auto\">'+E(l)+'</label>',table=(cols,rows)=>'<div class=\"tableWrap\"><table class=\"table studio-table\"><thead><tr>'+cols.map(x=>'<th>'+E(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+E(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>',out=(id,html)=>{if($(id))$(id).innerHTML=html},hook=(id,fn)=>{const owner=T()?.id,node=$(id);if(node)node.onclick=async()=>{if(owner!==T()?.id||node!==$(id))return;let e=node;e.disabled=true;try{await fn()}catch(x){ctx.notice(E(x.message||'Operation failed'),'danger')}finally{e.disabled=false}}},download=(s,f,m='text/plain')=>ctx.download(s,'TE38_'+f,m),fmt=v=>Number.isFinite(v)?v.toFixed(2):'Unknown';\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/analysis74.js": {
+   "after": "e8e087073103a1e056ee0c87855e4c3b4eb7cb7efe7262f1b5107b36d84dea8f",
+   "before": "947da6880d1005ad9dfa1e8469da4d7967faf5e6b47fe8e390763c71848c19ca",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Build 191. SI calculations, edition-scoped and independent of generative models.\n"
+    ],
+    [
+     308,
+     309,
+     "// Build 191. Independent SI checks. Never relax the atmospheric shell route.\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/assembly114.js": {
+   "after": "6a31ebf691e588583d9c99629955f6490361d073587616caf677d46ad053fcbc",
+   "before": "b5b68b6badaba37af5fbe1a0d325464dfcaa1a841246eac4a86598c10ecf4a1b",
+   "edits": [
+    [
+     1483,
+     1484,
+     "   worker=new Worker('js/assembly114.js?rev=076');\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/cad61.js": {
+   "after": "2646304b7c8b0ed427d209269a1a4cb79b35f4379dffe2ca5e9cb6a3c5a443fe",
+   "before": "6f1f161ba6b460ea5ff2624fb74129313ac2948756dc162cfab4b13186e98c7d",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076 • offline Open CASCADE assembly generator. No evaluation of input as Python. */\n"
+    ],
+    [
+     30,
+     31,
+     "# Tank Engineer Pro | Build 191 | Revision 076 | CONCEPT ONLY - NOT FOR CONSTRUCTION\n"
+    ],
+    [
+     76,
+     78,
+     "doc = App.newDocument('TankR076')\ndoc.Label = (SPEC['tag'] or 'Tank') + ' | R076 | CONCEPT ONLY'\n"
+    ],
+    [
+     95,
+     96,
+     "    obj.addProperty('App::PropertyString', key, 'R076 snapshot')\n"
+    ],
+    [
+     148,
+     149,
+     "root = group('Assembly', 'TANK  /  REV 076  /  PRELIMINARY')\n"
+    ],
+    [
+     607,
+     608,
+     "App.Console.PrintMessage('Revision 076  |  Concept assembly. Review each group before Save As or STEP export.\\\\n')\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/centre74.js": {
+   "after": "6e394e4339e533b105cbb8bd99113daf30c4d93e480cd0ed933f488246eb8e76",
+   "before": "bf7ddbd69afc3471409b79035257c00030f0173f0a47652bcd919cd03f15527b",
+   "edits": [
+    [
+     140,
+     141,
+     " main.innerHTML='<p><b>Revision 076 · engineering preview.</b> Use Design &amp; integrity, Fabrication, Audit and 3D solver for the new studies. Select Review to approve and save inputs.</p><p>SI inputs · blanks remain unknown. Values stay in draft until Review. Select Standards to verify the historical source. Use Home research to review authorised excerpts.</p>'+groups.map(([name,list],j)=>'<details '+(j<2?'open':'')+'><summary>'+name+'</summary><div class=\"grid74\">'+list.split('|').map(field).join('')+'</div></details>').join('')+'<p id=\"us74\"></p>'+btn('tab2','Preview checks');units();\n"
+    ],
+    [
+     200,
+     201,
+     " d.innerHTML='<header>'+btn('close','← Back')+'<strong>Calculation Centre · '+e(row?.jobCode||'Library')+' · R076</strong></header><nav>'+pages.map((t,j)=>btn('tab'+j,t)).join('')+'</nav><output></output><main></main><footer>Engineering study only · independent review required before use</footer>';\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/component190.js": {
+   "after": "e66c4a8f5e5addc204d40209217f734edb810dca1238c5cb1ada4e0c28a73f2f",
+   "before": "10960c48288ad4face0befae183169bbe552e13b7c4cbf111258f11c41caab71",
+   "edits": [
+    [
+     255,
+     256,
+     " return `# Tank Engineer Pro 191 - visible mechanical study, local mm\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/cost191.js": {
+   "after": "c1e22e0cbba388428ca5df54e71e31fcdd5235e76be26218880d12c1a1e7adda",
+   "new": "(function(root){\n'use strict';\nconst rate=2173.22/(2.5*1.2*.006*7850),rod=345/1.15/5;\nconst fmt=x=>new Intl.NumberFormat('en-ZA',{style:'currency',currency:'ZAR'}).format(x);\nconst round=x=>Math.round((x+Number.EPSILON)*100)/100,clean=x=>String(x??'').replace(/[<>\\x00-\\x1f]/g,'').slice(0,180);\nfunction num(v,max=1e9){if(v==null||String(v).trim()===''||!Number.isFinite(+v)||+v<0||+v>max)throw Error('Use non-negative numbers. Check empty fields and percentages.');return +v}\nfunction valid(b){\n if(!Array.isArray(b.rows)||b.rows.length>4000)throw Error('Too many estimate items.');\n const seen=new Set();\n const rows=b.rows.map(r=>{\n  const id=clean(r.id);if(!id||seen.has(id))throw Error('Duplicate inventory line.');seen.add(id);\n  return {id,label:clean(r.label),group:clean(r.group),unit:clean(r.unit),source:clean(r.source),base:num(r.base),qty:num(r.qty),stock:num(r.stock),rate:num(r.rate),waste:num(r.waste,500),custom:!!r.custom,disabled:!!r.disabled}\n });\n return {rows,overhead:num(b.overhead,100),contingency:num(b.contingency,100),vat:num(b.vat,100),date:clean(b.date)}\n}\nfunction seed(b){\n const {p,spec:s,tables:t}=b,rows=[];\n function add(id,label,unit,qty,price,source,group='Inventory',waste=0){\n  rows.push({id,label,unit,base:qty,qty,rate:round(price),source,group,waste,stock:0})\n }\n let mass=0;\n for(const [name,count,area,thick,kg] of t['Material takeoff'].slice(1)){\n  if(area!=null){\n   const qty=kg||round(area*(thick||6)*7.85);mass+=qty;\n   add('plate/'+name,name+' · '+(thick||6)+' mm'+(!kg?' · estimated mass':''),'kg',qty,rate,'Apex · 6 mm mild steel proxy · verify grade', 'Inventory',8)\n  }else add('item/'+name,name,'ea',count||1,0,'Supplier quote required')\n }\n for(const n of s.nozzles)add('port/'+n.tag,n.tag+' · '+n.service+' connection only','ea',1,0,'Quote required · excludes valve')\n for(const a of p.parts191||[])add('change/'+a.id,a.id+' · '+a.v.name,'lot',1,0,'Quote incremental cost only')\n const seams=t['Weld map'].slice(1).reduce((a,r)=>a+(+r[2]||0),0);\n const tonne=mass/1000;\n add('rod','Welding electrodes · proxy','kg',round(seams*.6),rod,'Pinnacle · 0.6 kg/m shell seam assumption','Inventory',10);\n add('steel','Secondary steel and access allowance','kg',round(mass*.1),rate,'Assume 10% of plate mass · proxy');\n add('coating','Surface preparation and coating','m²',round(Math.PI*s.D*(s.H+s.D/2)),165,'Allowance · shell and two discs');\n for(const [name,h,cost] of [['Plate fabrication',19,285],['Site fitting & erection',24,320],['Welding',12,345],['Rigging',8,295],['Inspection & QA',4,420],['Supervision',5,465]])\n  add('lab/'+name,name,'h',round(h*tonne),cost,'Planning assumption · '+h+' person-hours/t','Labour');\n for(const name of ['Civil works and foundation','Cranage and access equipment','Transport and delivery','NDT and hydrotest','Electrical and instrumentation','Design and approvals'])\n  add('extra/'+name,name,'lot',1,0,'Quote required','Other');\n const prior=p.budget191;\n if(prior){\n  const old=new Map(prior.rows.map(r=>[r.id,r]));\n  for(const r of rows){\n   const o=old.get(r.id);if(!o)continue;\n   const {base,label}=r;\n   Object.assign(r,o,{base,qty:o.qty===o.base?base:o.qty,label:r.id.startsWith('plate/')&&base!==o.base?label:o.label});\n   if((label!==o.label||base!==o.base)&&!o.source.startsWith('Review · '))r.source='Review · '+o.source\n  }\n  rows.push(...prior.rows.filter(r=>r.custom).map(r=>({...r})))\n }\n return valid({overhead:8,contingency:12,vat:15,date:new Date().toISOString().slice(0,10),...prior,rows})\n}\nfunction calc(b){\n const result=valid(b),totals={Inventory:0,Labour:0,Other:0};let missing=0;\n for(const r of result.rows){\n  if(!['Inventory','Labour','Other'].includes(r.group))throw Error('Check cost group.');\n  r.buy=r.disabled?0:Math.max(0,r.qty*(1+r.waste/100)-r.stock);\n  r.buy=['ea','pack'].includes(r.unit)?Math.ceil(r.buy):Math.ceil(r.buy*100-1e-8)/100;\n  r.amount=round(r.buy*r.rate);if(!Number.isSafeInteger(Math.round(r.amount*100)))throw Error('Cost out of range.');\n  if(r.buy&&!r.rate)missing++;\n  totals[r.group]=round(totals[r.group]+r.amount)\n }\n const net=round(totals.Inventory+totals.Labour+totals.Other),oh=round(net*b.overhead/100),risk=round((net+oh)*b.contingency/100),vat=round((net+oh+risk)*b.vat/100);\n return {rows:result.rows,totals,net,oh,risk,vat,total:round(net+oh+risk+vat),missing}\n}\nfunction open(b,download,apply){\n const data=seed(b),d=document.createElement('dialog');d.className='cost191';\n d.innerHTML=`<style>.cost191{background:#f4f8f7;color:#163640;border:1px solid #acccc6;border-radius:15px;padding:0;width:min(1320px,97vw);max-width:98vw;height:92vh;font:14px/1.5 system-ui}.cost191::backdrop{background:#092d3ccc}.cost191 *{box-sizing:border-box}.cost191 header,.cost191 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.cost191 header{background:white;padding:12px;position:sticky;top:0;z-index:3;border-bottom:1px solid #bbd5cf}.cost191 strong{margin-right:auto;font-size:17px}.cost191 section{padding:12px}.cost191 button,.cost191 input{font:inherit;padding:7px;border:1px solid #cbdad8;background:white;color:#143441;border-radius:7px;width:auto;max-width:100%}.cost191 button{cursor:pointer;font-weight:600}.cost191 button.primary{background:#117564;color:white}.cost191 .metrics{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.cost191 .metrics div{background:white;padding:10px;border:1px solid #d8e6e2;border-radius:9px;flex:1;min-width:130px}.cost191 .metrics b{display:block;color:#087668}.cost191 .scroll{overflow:auto;max-height:46vh;background:white;border-radius:10px}.cost191 table{border-collapse:collapse;width:100%;white-space:nowrap;font:13px system-ui}.cost191 td,.cost191 th{padding:5px;text-align:left;border-bottom:1px solid #dde7e5}.cost191 th{position:sticky;top:0;background:#123844;color:white}.cost191 input[type=number]{width:91px}.cost191 input[type=text]{width:206px}.cost191 input[data-key=unit]{width:52px}.cost191 input[type=checkbox]{width:18px;height:18px}.cost191 [data-key=rate],.cost191 [role=alert]{color:#ad3428}.cost191 .row{margin:10px 0}.cost191 a{color:#096451}.cost191 summary{cursor:pointer;font-weight:700}@media(max-width:650px){.cost191 header{flex-direction:row!important;gap:6px;padding:9px}.cost191 header strong{flex-basis:100%}.cost191 .scroll{max-height:55vh}.cost191 section{padding:9px}} </style>\n <header><strong>Cost Estimate Centre</strong><button id=\"ce-export\">CSV ↓</button><button id=\"ce-save\" class=\"primary\">Save budget</button><button id=\"ce-close\">Close</button></header>\n <section><b id=\"ce-tag\"></b><div class=\"metrics\"></div><div role=\"alert\"></div>\n <details><summary>South African benchmarks and assumptions · 31 Dec 2026</summary>\n <p>Saved retail references, excluding delivery. Replace red unit rates with supplier quotes excluding VAT. Prices and quantities are provisional. Verify the material specification separately.</p>\n <p><a href=\"https://apexmetalglobal.co.za/product/steel-plate/\" target=\"_blank\" rel=\"noopener\">Apex Metal Global</a> · 2500 × 1200 × 6 mm mild steel, R2 173.22 assumed ex VAT ÷ 141.3 kg = R15.38/kg. Applied as a proxy across thicknesses. Missing plate data uses 6 mm and 7 850 kg/m³.</p>\n <p><a href=\"https://pinnacleshop.co.za/products/e7018-low-hydrogen-welding-electrodes\" target=\"_blank\" rel=\"noopener\">Pinnacle</a> · 5 kg E7018 R345 incl. VAT = R60/kg ex VAT. Procurement by kg equivalent. Confirm welding procedure and pack quantities.</p>\n <p>Labour rates, productivity, secondary steel, coating and markups are editable scenario assumptions. Civil works, equipment, testing and other zero-rate lines need quotations. No live pricing. On-hand stock reduces purchases. No stock is reserved across projects. Overhead applies to direct costs, contingency to costs plus overhead and <a href=\"https://www.sars.gov.za/types-of-tax/value-added-tax/\" target=\"_blank\" rel=\"noopener\">VAT</a> to the resulting subtotal. Only included rows contribute.</p></details>\n <div class=\"row\" id=\"ce-options\"></div><div class=\"row\" id=\"ce-tabs\"></div><div class=\"scroll\"><table><thead></thead><tbody></tbody></table></div>\n <p>Buy = required quantity plus waste, less available stock. Manual quantities remain fixed after design changes. Check rows marked Review. Export before removing model items. Changes to automatic items follow the current design.</p>\n <div class=\"row\"><button id=\"ce-add\">+ Add line</button><button id=\"ce-reset\">Reset estimates</button></div></section>`;\n const q=x=>d.querySelector(x),el=(tag,s)=>{const e=document.createElement(tag);e.textContent=s;return e};\n let tab='Inventory',dirty=false,live=[];\n q('#ce-tag').textContent=b.p.tag+' · ZAR · preliminary purchase budget';\n function refresh(){\n  try{\n   const c=calc(data);q('#ce-save').disabled=q('#ce-export').disabled=false;\n   q('.metrics').replaceChildren(...Object.entries({...c.totals,Overhead:c.oh,Contingency:c.risk,VAT:c.vat,'Budget incl. VAT':c.total}).map(([k,v])=>{const x=el('div',k);x.append(el('b',fmt(v)));return x}));\n   q('[role=alert]').textContent=c.missing?c.missing+' unpriced lines excluded from cost · incomplete budget.':'Planning estimate · verify assumptions and exclusions.';\n   for(const [i,buy,total] of live){buy.textContent=c.rows[i].buy;total.textContent=fmt(c.rows[i].amount)}\n  }catch(e){q('.metrics').replaceChildren();q('[role=alert]').textContent=e.message;q('#ce-save').disabled=q('#ce-export').disabled=true}\n }\n function field(obj,k,type='number'){\n  const x=document.createElement('input');x.type=type;x.dataset.key=k;x.setAttribute('aria-label',k+' '+(obj.label||''));if(type==='number'){x.min=0;x.step='any'}\n  if(type==='checkbox')x.checked=!obj[k];else x.value=obj[k];\n  x.oninput=()=>{obj[k]=type==='checkbox'?!x.checked:type==='number'&&x.value!==''?+x.value:x.value;dirty=true;refresh()};return x\n }\n function draw(){\n  live=[];q('#ce-options').replaceChildren(...['date','overhead','contingency','vat'].map(k=>{const x=el('label',k==='date'?'Basis date ':k+' % ');x.append(field(data,k,k==='date'?'date':'number'));return x}));\n  const labour=tab==='Labour';\n  q('#ce-tabs').replaceChildren(...['Inventory','Labour','Other'].map(k=>{const x=el('button',k);x.className=k===tab?'primary':'';x.onclick=()=>{tab=k;draw()};return x}));\n  const head=el('tr','');for(const v of ['Use','Item','Unit','Model',labour?'Hours':'Required',labour?'Covered h':'Stock',labour?'Extra %':'Waste %',labour?'Billable':'Buy','R / unit','Amount','Supplier or basis',''])head.append(el('th',v));\n  q('thead').replaceChildren(head);q('tbody').replaceChildren();\n  data.rows.forEach((r,i)=>{\n   if(r.group!==tab)return;\n   const tr=el('tr',''),buy=el('td',''),total=el('td','');live.push([i,buy,total]);\n   for(const k of ['disabled','label','unit','base','qty','stock','waste','buy','rate','amount','source','action']){\n    if(k==='buy'||k==='amount'){tr.append(k==='buy'?buy:total);continue}\n    const cell=el('td','');\n    if(k==='base')cell.textContent=r.base;\n    else if(k==='action'){const x=el('button',r.custom?'Remove':'Use model');x.onclick=()=>{if(r.custom)data.rows.splice(i,1);else r.qty=r.base;dirty=true;draw()};cell.append(x)}\n    else cell.append(field(r,k,k==='disabled'?'checkbox':['label','source','unit'].includes(k)?'text':'number'));\n    tr.append(cell)\n   }\n   q('tbody').append(tr)\n  });refresh()\n }\n q('#ce-add').onclick=()=>{data.rows.push({id:'custom/'+Date.now(),group:tab,label:'New item',base:1,qty:1,stock:0,waste:0,unit:tab==='Labour'?'h':'ea',rate:0,source:'Quote required',custom:true});dirty=true;draw();q('.scroll').scrollTop=1e8};\n q('#ce-reset').onclick=()=>{if(confirm('Reset all budget lines to this design and discard custom items?')){Object.assign(data,seed({...b,p:{...b.p,budget191:null}}));dirty=true;draw()}};\n q('#ce-export').onclick=()=>{\n  const c=calc(data);download(Rev61.csv([['Project',b.p.tag,'Basis',data.date,'ZAR',c.missing+' unpriced'],['Category','Item','Included','Unit','Model','Qty','Stock','Waste %','Buy','Rate ex VAT','Amount','Source'],...c.rows.map(r=>[r.group,r.label,!r.disabled,r.unit,r.base,r.qty,r.stock,r.waste,r.buy,r.rate,r.amount,r.source]),['Direct',c.net],['Overhead',data.overhead,c.oh],['Contingency',data.contingency,c.risk],['VAT',data.vat,c.vat],['Budget',c.total]]),'Budget191.csv','text/csv')\n };\n q('#ce-save').onclick=()=>{try{apply(valid(data));d.remove()}catch(e){q('[role=alert]').textContent=e.message}};\n q('#ce-close').onclick=()=>{if(!dirty||confirm('Discard unsaved budget edits?'))d.remove()};\n d.oncancel=e=>{e.preventDefault();q('#ce-close').click()};document.body.append(d);draw();d.showModal()\n}\nroot.Cost191={valid,calc,seed,open}\n})(globalThis)\n"
+  },
+  "build191/Tank_Engineer_App/js/design180.js": {
+   "after": "eb10101f734f698188237b5f42a1503a7b87ffa728e667ca4609ce161335b95c",
+   "before": "49c28f5d1b7fe8c2a779d74cca642f5bee4526cc353e20dd38a73943c3c801b8",
+   "edits": [
+    [
+     51,
+     52,
+     " return {build:191,release:'076',schema:'TEP/project/2',job:job.jobCode,designRevision:job.designVersion,drawingRevision:job.designVersion,reviewRevision:r.seq,calculationRun:job.jobCode+'-v'+job.designVersion+'-'+run,inputFingerprint:run,method:modes[r.mode],designCode:p.code||'Unconfirmed',calculationEdition:x&&x.version===job.designVersion?x.x?.edition||'Unselected':x?'Reconfirm after edits':'Unconfirmed',library:['API 650 14th','API 653 5th A4','API 2000 7th'],releaseStatus:'Engineering review required',locked:r.locked}\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/detail65.js": {
+   "after": "f5158cac483343f62098a6877ce902686954abcf4e83b866ce37dcebbf36de2c",
+   "before": "4512ee60b4425fa9f35262f9be8e80faf7b3bfdcd3a97753171770acad08953e",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Optional R076 shell plate study. Coordinates in the DXF are full-size mm\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/freecad66.js": {
+   "after": "de3cd388823ceea462ee4ebb2cdfcad250692ca5d126eceb8d49100217a58bed",
+   "before": "59429dc9354eb3bd8025fbcca03e0d9bed8dec8fc4da9ee1e5823784bac124af",
+   "edits": [
+    [
+     0,
+     1,
+     "/* R076 · desktop-only, same-origin FreeCAD controls. No executable paths,\n"
+    ],
+    [
+     26,
+     27,
+     "  if(!/^application\\/json(?:;|$)/i.test(type))fail('Start the Revision 076 desktop launcher and reload this page.');\n"
+    ],
+    [
+     120,
+     121,
+     "    download(data.file,name+'-R076-FreeCAD.zip','application/zip');\n"
+    ],
+    [
+     149,
+     150,
+     "  try{download(root.Cad61.macro(s),name+'-R076.FCMacro','text/plain')}\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/home52-ui.js": {
+   "after": "493d086db9da7c0585df44e6a622fbe77cb2824033924362136f3b60818efea7",
+   "before": "0f6142e6d7f149d6b3be3951208fc3871b56739b5856eb4f591746cab66e4003",
+   "edits": [
+    [
+     17,
+     18,
+     "function show(){P59.clear();const el=$('home52');if(!el)return;el.hidden=false;el.innerHTML='<header class=\"h52-head\"><div class=\"h52-brand\"><img src=\"icon-192.png\" alt=\"\"><div><b>Tank Engineer Pro</b><small>BUILD 191 · REVISION 076</small></div></div><div class=\"h52-actions\">'+btn('h52Profile',D().name?'Edit name':'Set name')+btn('h52Saved','Saved Work')+btn('api114','API Library')+btn('h52Settings','AI Settings')+btn('h52Dash','Enter Dashboard →','h52-dark')+'</div></header>'+(!D().name||editing?profile():savedOpen?savedWork():session?activity():home());bind();window.Navigation63?.sync();window.Review64UI?.mount(active);window.Workflow65?.mount(active)}\n"
+    ],
+    [
+     20,
+     21,
+     "function home(){const current=Job62.find(ctx.state());return '<main class=\"h52-welcome\"><div class=\"h52-symbol\">✦</div><h1>What shall we engineer today,<span class=\"name157\">'+greeting()+'?</span></h1><p>Ask a question, research a standard, or request a complete tank engineering project.</p>'+composer()+'<p class=\"h52-hint\">Local tools work offline. Internet and AI transmission require approval.</p><div id=\"tr66-welcome\"></div><div class=\"h52-quick\">'+[['20 m diesel example','Design a 20-metre diameter, 12-metre-high diesel storage tank. Create the 3D model, technical drawings, shell plate layouts, nozzle schedule, bill of materials and preliminary engineering calculations. Use FreeCAD and my authorised API standards.'],['Research standards','Research tank engineering standards'],['Engineering checks','Check capacity and engineering calculations'],['Generate a report','Prepare an inspection report']].map(([l,q])=>'<button data-h52-prompt=\"'+E(q)+'\">'+E(l)+'</button>').join('')+'</div><div class=\"h52-bottom\">● '+ctx.nav().filter(n=>n!=='AI Home').length+' engineering workspaces available <span>Free research · Licensed standards · Optional paid AI</span></div>'+(current?'<div class=\"h52-quick\"><button type=\"button\" data-h52-history=\"'+E(current.id)+'\">Resume '+E(current.jobCode+' · '+current.project.tag+' · '+current.project.product)+' →</button></div>':'')+history()+ '<p class=\"h52-hint\">Build 191 · Revision 076 · Engineering decisions require qualified validation.</p></main>'}\n"
+    ],
+    [
+     88,
+     89,
+     "function activity(){const s=session;if(s.project)return P59.result(s,greeting(),active,composer());return '<main class=\"h52-grid\"><section><div class=\"h52-crumb\">'+btn('h52New','＋ New request')+'<span>Engineering session · Revision 076 · '+greeting()+'</span></div><div class=\"h52-request\"><small>YOUR REQUEST</small><h2>'+E(s.question)+'</h2></div>' + (!s.project&&TankProject59.parse(s.question)?'<article class=\"h52-card\"><h2>Earlier saved response</h2><p>This request predates automatic project generation. Re-run it with Revision 076 to create the actual engineering files.</p>'+btn('p60_rerun','Re-run with Revision 076','h52-primary')+'</article>':'')+(s.alert?'<p class=\"r61-alert\" role=\"alert\">'+E(s.alert)+'</p>':'')+'<article class=\"h52-card\"><h2>Engineering activity</h2><p>'+E(s.status)+' · '+s.events.length+' recorded events</p><div class=\"h52-progress\"><i style=\"width:'+Math.min(100,s.status==='Complete'?100:s.events.filter(x=>x.status==='Complete').length/Math.max(5,s.events.length)*100)+'%\"></i></div>'+s.events.map(x=>'<div class=\"h52-event\"><b class=\"h52-state\">'+(x.status==='Complete'?'✓':x.status==='Failed'?'!':'⋯')+'</b><div><strong>'+E(x.label)+'</strong><small>'+E(x.detail)+'</small></div><span>'+E(x.status)+'<br>'+E(x.at.slice(11,19))+'</span></div>').join('')+(active?btn('h52Cancel','Cancel pending workflow'):'')+'</article><article class=\"h52-card\"><h2>Engineering response</h2><p><b>'+greeting()+',</b></p><div class=\"h52-pre\">'+E(s.answer||'I am preparing your request.')+'</div>'+ (s.error?'<p class=\"h52-warning\">'+E(s.error)+'</p>':'')+P59.references(s)+(s.geometry?'<h3>Verified arithmetic (geometry only)</h3><div class=\"h52-pre\">'+E(JSON.stringify(s.geometry,null,2))+'</div>':'')+'<p class=\"h52-warning\">Draft only. Check source applicability and obtain qualified engineering approval before use.</p></article>'+'<article class=\"h52-card\"><h2>Draft geometry and deliverables</h2><p>Enter confirmed dimensions or explicitly use the active tank. No design thickness is assumed.</p><div class=\"h52-fields\"><label>Tank reference<input id=\"h52TankName\" value=\"'+E(draft?.tankNumber||'')+'\"></label><label>Diameter (m)<input type=\"number\" id=\"h52D\" value=\"'+E(draft?.diameterM??'')+'\"></label><label>Shell height (m)<input type=\"number\" id=\"h52H\" value=\"'+E(draft?.shellHeightM??'')+'\"></label><label>Liquid level (m), optional<input type=\"number\" id=\"h52L\" value=\"'+E(draft?.maxLiquidLevelM??'')+'\"></label></div><div class=\"h52-actions\">'+btn('h52Geometry','Calculate draft geometry')+btn('h52Active','Use active tank')+btn('h52Creator','Open Tank Creator')+'</div><div class=\"h52-actions\">'+btn('h52Dxf','Export preliminary DXF')+btn('h52Obj','Export preliminary OBJ')+btn('h52Inspect','Generate inspection checklist')+btn('h52Report','Export session report')+'</div></article><article class=\"h52-card\"><h2>Follow-up request</h2>'+composer()+'</article></section><aside><article class=\"h52-card\"><h3>Sources & permissions</h3><div class=\"h52-list\">Project library · '+(local?'Local enabled':'Not used')+'</div><div class=\"h52-list\">Approved public data · '+(s.research?'Retrieved':'Not retrieved')+'</div><div class=\"h52-list\">Licensed standards · <button data-h52-go=\"Licensed Standards\">Open private library</button></div><div class=\"h52-list\">AI provider · '+E(s.aiProvider||'Offline')+'</div></article><article class=\"h52-card\"><h3>Selected engineering workspaces</h3>'+s.tools.map(n=>'<button class=\"h52-module\" data-h52-go=\"'+E(n)+'\">'+E(n)+' →</button>').join('')+'</article><article class=\"h52-card\"><h3>Search every workspace</h3><input id=\"h52Find\" placeholder=\"Find any module…\" value=\"'+E(filter)+'\"><div id=\"h52Matches\">'+moduleList()+'</div></article>'+history()+'</aside></main>'}\n"
+    ],
+    [
+     93,
+     94,
+     "function bind(){window.Transfer66?.welcome($('tr66-welcome'));by('p60_rerun',()=>{if(active)return;text=session.question;session=null;draft=null;show();send()});by('p59_jump',()=>document.getElementById('p59_project')?.scrollIntoView({behavior:'smooth'}));by('p59_quickzip',()=>document.getElementById('p59_zip')?.click());by('h52Saved',()=>{if(active){alert('Wait for or cancel the current workflow first.');return}savedOpen=true;show()});by('h52SavedBack',()=>{savedOpen=false;session=null;show()});bindSaved160();if(session?.project&&!savedOpen&&!editing&&$('p59_zip'))P59.bind(session.project,b=>{if(session.review180?.locked)throw Error('Locked design. Duplicate it in Design review before editing.');session.project=b.p;session.revision='076';session.geometry=b.geometry;session.followup='';session.answer='Updated geometry · '+b.geometry.grossM3+' m³ gross volume. Review the revised schedule.';event('Engineering package rebuilt','Complete',b.sheets.length+' sheets regenerated. Check engineering holds.');persist();show()});by('h52Dash',()=>{if(session?.project&&!savedOpen&&session.tankId&&ctx.state().active.tankId!==session.tankId){Job62.select(ctx.state(),session.tankId);ctx.save()}ctx.go('Dashboard')});by('h52Settings',()=>ctx.go('AI & Search Setup'));by('h52Profile',()=>{capture();editing=true;show()});by('h52NameCancel',()=>{editing=false;show()});if($('h52NameForm'))$('h52NameForm').onsubmit=e=>{e.preventDefault();try{D().name=C.name($('h52Name').value);editing=false;ctx.save();show()}catch(err){$('h52ProfileStatus').textContent=err.message}};if($('h52Free'))$('h52Free').onchange=capture;if($('h52Mode'))$('h52Mode').onchange=()=>{capture();show()};if($('h52Files'))$('h52Files').onchange=async()=>{try{capture();let node=$('h52Files'),token=epoch,f=node.files[0];if(!f)return;if(!/\\.(txt|md|csv)$/i.test(f.name)||f.size>120000)throw Error('Choose authorised text/CSV under 120 KB. Use Document Intelligence for other formats.');if(!confirm('Read this authorised text locally? It will not be sent to AI.'))return;const body=await f.text();if(token!==epoch||node!==$('h52Files')||f!==node.files[0]||!node.isConnected)return;attachments=[{name:C.clean(f.name,120),body:C.clean(body,30000)}];show()}catch(e){alert(e.message)}};by('h52Send',send);by('h52New',()=>{epoch++;active=false;session=null;draft=null;text='';attachments=[];savedOpen=false;show()});by('h52Cancel',()=>{epoch++;active=false;session.status='Cancelled';event('Workflow cancelled','Cancelled','Already submitted network requests may finish, but late results are ignored.');persist();show()});document.querySelectorAll('[data-h52-prompt]').forEach(b=>b.onclick=()=>{text=b.dataset.h52Prompt;show();$('h52Question')?.focus()});document.querySelectorAll('[data-h52-history]').forEach(b=>b.onclick=()=>{epoch++;active=false;attachments=[];savedOpen=false;session=structuredClone(D().sessions.find(r=>r.id===b.dataset.h52History));if(session.status==='Running')session.status='Interrupted';if(session.project&&session.tankId){Job62.select(ctx.state(),session.tankId);ctx.save()}draft=session.draft||null;text='';show()});wireGo();if($('h52Find'))$('h52Find').oninput=()=>{filter=$('h52Find').value;$('h52Matches').innerHTML=moduleList();wireGo()};by('h52Geometry',()=>perform(()=>{draft=C.draft($('h52TankName').value,$('h52D').value,$('h52H').value,$('h52L').value,'Unknown');runGeometry(draft,[])}));by('h52Active',()=>perform(()=>{let t=current();if(!t)throw Error('Select a tank in Dashboard first.');if(!confirm('Use the active tank '+t.tankNumber+' for read-only draft geometry?'))return;draft=structuredClone(t);runGeometry(draft,ctx.courses(t.id))}));by('h52Creator',()=>{ctx.go('Tank Creator');if(draft){for(const [k,v] of Object.entries({tcNumber:draft.tankNumber,tcD:draft.diameterM,tcH:draft.shellHeightM,tcLevel:draft.maxLiquidLevelM??''})){if($(k))$(k).value=v}}});by('h52Dxf',()=>perform(()=>exportGeometry('dxf')));by('h52Obj',()=>perform(()=>exportGeometry('obj')));by('h52Inspect',()=>perform(()=>{session.checklist=C.inspection;ctx.download('PRELIMINARY INSPECTION PLANNING CHECKLIST\\n'+C.inspection.map((x,i)=>i+1+'. '+x).join('\\n'),'inspection-planning-draft.txt','text/plain');event('Inspection checklist exported','Complete','No actual inspection or interval approved.');persist();show()}));by('h52Report',()=>perform(()=>{event('Session report exported','Complete','Actual recorded results and limitations only.');persist();ctx.download(JSON.stringify(session,null,2),'engineering-session-report.json','application/json');show()}))}\n"
+    ],
+    [
+     130,
+     131,
+     "   session.project=b.p;session.geometry=b.geometry;session.revision='076';\n"
+    ],
+    [
+     203,
+     204,
+     "return {navPosition,restoreNav,busy:()=>active,edited:()=>P59.isDirty(),focusInput:k=>P59.focusInput(k),show:enter,hide:P59.clear,validate:C.validate,openJob,exportJob:(r,extras=[])=>ctx.download(TankProject59.zip(P59.files(P59.generated(r.project)).concat(extras)),r.jobCode+'-v'+r.designVersion+(extras.length?'-handover':'')+'-REV_076.zip','application/zip')};\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/job62-ui.js": {
+   "after": "e1c79a69ae9037bfae56de786c8cfad9a994ae76075c77e4c901ab8ec22312c2",
+   "before": "977b95cec8a5967d3e16562313676d0ee552767bb44a0a7940e80d813b2fba45",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Tank Engineer Pro · R076 · unified job navigation */\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/job62-views.js": {
+   "after": "e8e4ee071f31c1e23c77c4122d1392dd0b348df640bf89417e60615f9110a779",
+   "before": "e1bb141564661dd40e9e09a31febf63bb6627339fca3a3f16563e74f1a674e42",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Build 191 • Revision 076. Project-bound views and field record handover.\n"
+    ],
+    [
+     116,
+     117,
+     "  return '<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>'+esc(d.tank.tankNumber)+' • Job handover</title><style>body{font:15px/1.45 Arial,sans-serif;max-width:980px;margin:24px auto;color:#142f3c;padding:16px;overflow-wrap:anywhere}header{border-top:5px solid #11796d}h1,h2,h3{break-after:avoid;margin-bottom:.45em}h2{font-size:20px;border-bottom:1px solid #b7c8c6}article{break-inside:avoid;border:1px solid #dce4e6;border-radius:6px;padding:12px;margin:12px 0}dt,small{font-size:12px;color:#476974}dd{white-space:pre-wrap;margin:0}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}aside{background:#fff5df;padding:12px}p{margin:.5em 0}@media print{body{font-size:10pt;margin:0;padding:0}h2{font-size:14pt}article{padding:7px}}</style><header><p>TANK ENGINEER PRO  ·  REVISION 076  /  JOB HANDOVER</p><h1>'+esc(d.tank.tankNumber)+' · '+esc(d.tank.service||'Tank')+'</h1><p>'+esc(d.client||'Client pending')+' · '+esc(d.site||'Site pending')+'</p><small>'+esc(d.jobCode||d.jobId)+' · Design '+esc(d.designVersion||'pending')+' / '+esc(d.generatedAt)+'</small></header><aside>Preliminary record, subject to review. '+esc(d.scope)+' No fitness-for-service, code or construction approval.</aside><h2>Asset register</h2>'+detail(d.tank)+'<h2>Inspection and document control</h2>'+(d.inspection?detail(d.inspection):'<p>No inspection selected.</p>')+'<h2>Design snapshot</h2>'+detail(d.design)+warnings+'<h2>Recorded evidence</h2><p>'+d.counts.checked+' checklist entries inspected. '+d.counts.compared+' thickness readings have a recorded minimum. '+d.counts.low+' at or below that minimum. '+d.counts.open+' open repair records.</p>'+(recs||'<p>No linked records yet.</p>')+'<p>Attachments, private standards, credentials and other project histories are excluded. Keep this file private.</p></html>';\n"
+    ],
+    [
+     200,
+     201,
+     "      if(/^BUILD [0-9]+/.test(node.textContent))node.textContent=node.textContent.replace(/^BUILD [0-9]+/,'REVISION 076');\n"
+    ],
+    [
+     217,
+     218,
+     "  install('<div class=\"panel\"><div class=\"sectionTitle\"><div><h3>Job handover · '+esc(titleText)+'</h3><p class=\"muted\">'+esc(iText)+'</p></div><span class=\"pill\">Revision 076</span></div>'+\n"
+    ],
+    [
+     234,
+     235,
+     "    const stem=[d.jobCode||'job',tidy(tank.tankNumber),d.inspection?.date||inspection?.id||'design','R076','handover'].join('_').replace(/[^a-z0-9_-]/gi,'_');\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/job62.js": {
+   "after": "81200b8383baa908cb6f900c71aa761cec7d9e256ddaf922cc0bf370bc11569d",
+   "before": "7a2114bb597dd9e7f776ace049f14508c7abcf6d7616ff309160359f47e4db71",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076. A design owns its asset and an independent field record.\n"
+    ],
+    [
+     107,
+     108,
+     " r.project=p;r.geometry=b.geometry;r.revision='076';\n"
+    ],
+    [
+     119,
+     120,
+     "  if(row.revision!=='074'){row.createdRevision180=row.createdRevision180||row.revision||'legacy';row.revision='076'}\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/legacy.js": {
+   "after": "4a28d6e6a8b0235a393895e122d02a00f0d46770c6b8fcc85cbb12956e42e797",
+   "before": "9258855994576246084b8fbb2e01c482177a443c6ecc31de280f630c5f347619",
+   "edits": [
+    [
+     169,
+     170,
+     "function exportJSON(){if(!fullBackup64())return;const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Tank_Engineer_Pro_REV_076_All_Jobs_Backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}\n"
+    ],
+    [
+     353,
+     354,
+     "function build5ReportHtml(){const state=jobRead62();const c=activeClient(),s=activeSite(),t=activeTank(),i=activeInspection(),f=currentFindings(),u=currentUT(),fl=currentFloor(),sv=currentSettlement(),r=state.repairs.filter(x=>x.inspectionId===i?.id),photos=currentPhotos(),draws=currentDrawings(),ck=checklistStats(),issues=qaIssues();const rows=(arr,fn)=>arr.map(fn).join('');return '<!doctype html><html><head><title>'+esc(i?.reportTitle||'Tank Inspection Report')+'</title><style>@page{size:A4;margin:14mm}body{font-family:Arial;color:#17252d;font-size:10.5px}h1{font-size:25px;color:#124e3c}h2{font-size:16px;border-bottom:2px solid #16875f;padding-bottom:5px;margin-top:24px}table{width:100%;border-collapse:collapse;font-size:9px}th,td{border:1px solid #cdd8dd;padding:4px;vertical-align:top}th{background:#edf3f5}.cover{min-height:245mm;display:flex;flex-direction:column;justify-content:center}.box{border:1px solid #cdd8dd;padding:10px;border-radius:7px;margin:8px 0}.page{page-break-before:always}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:7px}.gallery figure{margin:0;border:1px solid #ccd7dc;padding:5px;break-inside:avoid}.gallery img{width:100%;max-height:235px;object-fit:contain}.mini{font-size:8.5px;color:#667}.sign{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}.line{border-top:1px solid #333;padding-top:5px;margin-top:30px}</style><link rel=\"stylesheet\" href=\"studio.css\"></head><body><section class=\"cover\"><b style=\"color:#16875f\">TANK ENGINEER PRO · REVISION 076</b><h1>'+esc(i?.reportTitle||'Tank Inspection Report')+'</h1><h3>'+esc(c?.name)+' · '+esc(s?.name)+'</h3><div class=\"box\"><b>Tank:</b> '+esc(t?.tankNumber)+'<br><b>Service:</b> '+esc(t?.service)+'<br><b>Inspection:</b> '+esc(i?.date)+' · '+esc(i?.type)+'<br><b>Revision:</b> '+esc(i?.revision||'0')+'<br><b>Prepared by:</b> '+esc(i?.preparedBy||'—')+'</div><p class=\"mini\">Engineering decision-support report. Code compliance and repair disposition must be verified against licensed/current standards by appropriately qualified personnel.</p></section><div class=\"page\"></div><h2>1. Executive Summary</h2><p>'+esc(i?.executiveSummary||'Not entered.')+'</p><h2>2. Tank Data</h2><div class=\"box\">Tank '+esc(t?.tankNumber)+' · Ø '+num(t?.diameterM).toFixed(2)+' m · Shell '+num(t?.shellHeightM).toFixed(2)+' m · Max liquid '+(Number.isFinite(num(t?.maxLiquidLevelM,NaN))?num(t.maxLiquidLevelM).toFixed(2)+' m':'Not entered')+' · SG '+(num(t?.specificGravity)>0?num(t.specificGravity).toFixed(3):'Not entered')+'<br>Construction: '+esc(t?.constructionCode)+' · API 650 basis: '+esc(t?.api650Edition)+' · API 653 basis: '+esc(t?.api653Edition)+'</div><h2>3. Inspection Checklist</h2><p>Completion '+ck.pct+'% · '+ck.done+' / '+ck.all+' inspected · '+ck.action+' action items.</p><table><tr><th>Group</th><th>Item</th><th>Status</th><th>Notes</th><th>Finding</th></tr>'+rows(currentChecklist(),x=>'<tr><td>'+esc(x.group)+'</td><td>'+esc(x.item)+'</td><td>'+esc(x.status)+'</td><td>'+esc(x.notes)+'</td><td>'+esc(x.findingId)+'</td></tr>')+'</table><h2>4. Findings</h2><table><tr><th>Ref</th><th>Area</th><th>Status</th><th>Location</th><th>Description</th><th>Recommendation</th></tr>'+rows(f,x=>'<tr><td>'+esc(x.id)+'</td><td>'+esc(x.area)+'</td><td>'+esc(x.status)+'</td><td>'+esc(x.location)+'</td><td>'+esc(x.description)+'</td><td>'+esc(x.recommendation)+'</td></tr>')+'</table><h2>5. UT / Corrosion</h2><table><tr><th>ID</th><th>Course</th><th>Location</th><th>Current</th><th>Rate mm/y</th><th>Validated Min</th><th>Remaining Life</th></tr>'+rows(u,x=>'<tr><td>'+esc(x.id)+'</td><td>'+x.course+'</td><td>'+esc(x.location)+'</td><td>'+num(x.current).toFixed(2)+'</td><td>'+corrosionRate(x).toFixed(3)+'</td><td>'+esc(x.requiredMinimum)+'</td><td>'+(isFinite(remainingLife(x))?remainingLife(x).toFixed(1)+' y':'—')+'</td></tr>')+'</table><h2>6. Floor / MFL</h2><table><tr><th>Plate</th><th>Nominal</th><th>MFL Loss</th><th>UT Min</th><th>Side</th><th>Action</th><th>Notes</th></tr>'+rows(fl,x=>'<tr><td>'+esc(x.zone)+'</td><td>'+num(x.nominal).toFixed(1)+'</td><td>'+num(x.mflLossPct).toFixed(0)+'%</td><td>'+num(x.utMin).toFixed(2)+'</td><td>'+esc(x.side)+'</td><td>'+esc(x.action)+'</td><td>'+esc(x.notes)+'</td></tr>')+'</table><h2>7. Settlement</h2><p>'+(sv?'Survey '+esc(sv.date)+' · '+sv.points.length+' points · range '+(Math.max(...sv.points)-Math.min(...sv.points)).toFixed(1)+' mm':'No survey recorded')+'</p><h2>8. Repair Register</h2><table><tr><th>Ref</th><th>Finding</th><th>Priority</th><th>Status</th><th>Method / Recommendation</th><th>NDE</th><th>Reference</th></tr>'+rows(r,x=>'<tr><td>'+esc(x.id)+'</td><td>'+esc(x.findingId)+'</td><td>'+esc(x.priority)+'</td><td>'+esc(x.status)+'</td><td>'+esc(x.description)+'</td><td>'+esc(x.nde)+'</td><td>'+esc(x.reference)+'</td></tr>')+'</table>'+(photos.length?'<div class=\"page\"></div><h2>9. Annotated Inspection Photographs</h2><div class=\"gallery\">'+rows(photos,p=>'<figure><img src=\"'+esc(p.annotatedData||p.data)+'\"><figcaption><b>'+esc(p.ref||p.id)+'</b> · '+esc(p.location||'')+'<br>'+esc(p.caption||'')+'<br><span class=\"mini\">Linked: '+esc((p.findingIds||[]).join(', ')||'—')+'</span></figcaption></figure>')+'</div>':'')+(draws.length?'<div class=\"page\"></div><h2>10. Inspection Drawings</h2><div class=\"gallery\">'+rows(draws,d=>'<figure><img src=\"'+esc(d.data)+'\"><figcaption><b>'+esc(d.title)+'</b> · '+esc(d.type)+'</figcaption></figure>')+'</div>':'')+'<h2>11. QA Exceptions</h2><div class=\"box\">'+(issues.length?issues.map(esc).join('<br>'):'No exceptions from configured QA checks.')+'</div><h2>12. Engineering Conclusion</h2><p>'+esc(i?.conclusion||'Not entered.')+'</p><div class=\"sign\"><div class=\"line\">Prepared by<br>'+esc(i?.preparedBy||'')+'</div><div class=\"line\">Reviewed by<br>'+esc(i?.reviewedBy||'')+'</div><div class=\"line\">Approved by<br>'+esc(i?.approvedBy||'')+'</div></div><script>window.onload=()=>window.print()<\\/script></body></html>'}\n"
+    ],
+    [
+     414,
+     415,
+     "function autoScanView(){ensureBuild6State();const scans=currentScans(),active=scans.find(x=>x.id===activeScanId)||scans[0];return '<div class=\"panel\"><div class=\"sectionTitle\"><div><h3>AI Auto Scan & Engineering Report</h3><div class=\"muted\">Upload inspection reports, service-provider reports, invoices, photographs, PDFs, plans, drawings or data files. The app separates extracted facts, AI interpretation, internet research and engineering recommendations.</div></div><span class=\"engineeringStamp\">REVISION 076 · MULTI-SOURCE</span></div><input id=\"scanFileInput\" type=\"file\" multiple accept=\"image/*,.pdf,.txt,.md,.csv,.json,.doc,.docx,.rtf,.xls,.xlsx,.dxf\" class=\"hidden\"><div id=\"scanDrop\" class=\"scanDrop\"><div style=\"font-size:36px\">📥</div><b>Drop files here or click to choose</b><div class=\"muted\">Multiple files supported · files remain local until you explicitly run Gateway AI scan</div></div><div class=\"formGrid\" style=\"margin-top:12px\"><label>Analysis mode<select id=\"scanMode\"><option value=\"local\">LOCAL ONLY · metadata + readable text</option><option value=\"ai\" selected>AI AUTO REPORT · secure gateway</option><option value=\"research\">AI + LIVE WEB RESEARCH</option></select></label><label>Web search engine<select id=\"scanProvider\"><option value=\"auto\">AUTO · best configured</option><option value=\"tavily\">Tavily AI Search</option><option value=\"exa\">Exa Semantic Search</option><option value=\"brave\">Brave Search</option><option value=\"openai\">OpenAI Web Search</option><option value=\"google\">Google (existing customers)</option></select></label><label>Action<div class=\"toolbar\"><button id=\"scanRun\" class=\"primary\">Auto Scan Selected</button><button id=\"scanHealth\">Check AI/Search Engines</button></div></label></div><div id=\"scanProviders\" class=\"providerMatrix\">'+providerPill('LOCAL',true,'offline')+providerPill('Gateway',!!state.settings.gatewayUrl)+providerPill('Tavily',!!state.providerStatus.tavily)+providerPill('Exa',!!state.providerStatus.exa)+providerPill('Brave',!!state.providerStatus.brave)+providerPill('OpenAI',!!state.providerStatus.openai)+providerPill('Ollama',!!state.providerStatus.ollama)+'</div></div><div class=\"scanGrid\"><div><div class=\"panel\"><div class=\"sectionTitle\"><h3>Scan Queue / History</h3><span class=\"badge\">'+scans.length+' saved</span></div><div id=\"scanQueue\">'+(scans.length?scans.map(scanCardHtml).join(''):'<div class=\"empty\">Choose one or more files above. Completed Auto Reports are saved inside the current .tankjob.</div>')+'</div></div></div><div><div id=\"scanDetail\">'+(active?scanDetailHtml(active):'<div class=\"panel empty\">Select a scan to view its extracted facts, AI recommendation report and source trail.</div>')+'</div></div></div><div class=\"panel\"><div class=\"sectionTitle\"><h3>Super App features inspired by modern tank-integrity workflows</h3><span class=\"badge ok\">INTEGRATED</span></div><div class=\"featureRoadmap\"><div class=\"featureTile\"><b>Evidence → Finding workflow</b><span class=\"muted\">Auto-scan evidence can create structured findings instead of being trapped in a PDF.</span></div><div class=\"featureTile\"><b>Asset history & trending</b><span class=\"muted\">Jobs retain recurring UT, settlement, MFL, photo and repair evidence for trend review.</span></div><div class=\"featureTile\"><b>Digital twin style maps</b><span class=\"muted\">Shell, floor and nozzle maps connect findings to physical locations.</span></div><div class=\"featureTile\"><b>AI defect review</b><span class=\"muted\">Photos and reports can be screened by AI, with confidence and source provenance shown.</span></div><div class=\"featureTile\"><b>Controlled code vs web</b><span class=\"muted\">Licensed/project material stays distinct from web search and AI interpretation.</span></div><div class=\"featureTile\"><b>Repair close-out tracking</b><span class=\"muted\">Findings can progress through repair, NDE, verification and report close-out.</span></div></div></div>'}\n"
+    ],
+    [
+     492,
+     493,
+     "const autoScanView7=autoScanView;autoScanView=function(){ensureBuild8State();const scans=currentScans(),active=scans.find(x=>x.id===activeScanId)||scans[0];return '<div class=\"panel\"><div class=\"sectionTitle\"><div><h3>Document Intelligence Auto Scan</h3><div class=\"muted\">Upload supplier reports, PDFs, photos, drawings, plans, invoices or data. The app extracts structured engineering data, compares it with tank history and prepares reviewable findings.</div></div><span class=\"engineeringStamp\">REVISION 076 · DOCUMENT INTELLIGENCE</span></div><input id=\"scanFileInput\" type=\"file\" multiple accept=\"image/*,.pdf,.txt,.md,.csv,.json,.doc,.docx,.rtf,.xls,.xlsx,.dxf\" class=\"hidden\"><div id=\"scanDrop\" class=\"scanDrop\"><div style=\"font-size:36px\">📥</div><b>Drop documents, reports, drawings or photos here</b><div class=\"muted\">Files stay local until you choose an AI scan. Structured results are saved in the .tankjob.</div></div><div class=\"formGrid\" style=\"margin-top:12px\"><label>Analysis mode<select id=\"scanMode\"><option value=\"local\">LOCAL ONLY · metadata + readable text</option><option value=\"ai\" selected>DOCUMENT INTELLIGENCE · secure gateway</option><option value=\"research\">DOCUMENT INTELLIGENCE + LIVE RESEARCH</option></select></label><label>Research engine<select id=\"scanProvider\"><option value=\"auto\">AUTO · best configured</option><option value=\"tavily\">Tavily AI Search</option><option value=\"exa\">Exa Semantic Search</option><option value=\"brave\">Brave Search</option><option value=\"openai\">OpenAI Web Search</option><option value=\"google\">Google (legacy)</option></select></label><label>Action<div class=\"toolbar\"><button id=\"scanRun\" class=\"primary\">Scan & Compare</button><button id=\"scanHealth\">Check AI/Search Engines</button></div></label></div><div id=\"scanProviders\" class=\"providerMatrix\">'+providerPill('LOCAL',true,'offline')+providerPill('Gateway',!!state.settings.gatewayUrl)+providerPill('Tavily',!!state.providerStatus.tavily)+providerPill('Exa',!!state.providerStatus.exa)+providerPill('Brave',!!state.providerStatus.brave)+providerPill('OpenAI',!!state.providerStatus.openai)+providerPill('Ollama',!!state.providerStatus.ollama)+'</div></div><div class=\"scanGrid\"><div><div class=\"panel\"><div class=\"sectionTitle\"><h3>Document Queue / History</h3><span class=\"badge\">'+scans.length+' saved</span></div><div id=\"scanQueue\">'+(scans.length?scans.map(scanCardHtml).join(''):'<div class=\"empty\">Choose one or more files above. Scanned evidence will be linked to the active inspection.</div>')+'</div></div></div><div><div id=\"scanDetail\">'+(active?scanDetailHtml(active):'<div class=\"panel empty\">Select a document to review its Auto Scan report.</div>')+'</div></div></div>'+intelligencePanel8(active)}\n"
+    ],
+    [
+     529,
+     530,
+     "function digitalModelView(){ensureBuild9State();return '<div class=\"digitalHero9\"><div class=\"sectionTitle\"><div><h2 style=\"margin:0\">Digital Inspection Model</h2><div class=\"muted\">Document Intelligence → physical tank position → inspection history → corrosion trend → remaining-life review.</div></div><span class=\"engineeringStamp\" style=\"border-color:#bce5d7;color:#d9f4eb\">REVISION 076 · DIGITAL TWIN</span></div></div><div class=\"digitalTabs9\"><button data-dmode9=\"model\" class=\"'+(digitalMode9==='model'?'active':'')+'\">Current Digital Model</button><button data-dmode9=\"compare\" class=\"'+(digitalMode9==='compare'?'active':'')+'\">Compare Inspection Years</button><button data-dmode9=\"trends\" class=\"'+(digitalMode9==='trends'?'active':'')+'\">Corrosion Trends / Remaining Life</button></div>'+(digitalMode9==='compare'?comparisonView9():digitalMode9==='trends'?trendsView9():digitalModelMain9())}\n"
+    ],
+    [
+     588,
+     589,
+     "const reports12core13=reportsView;reportsView=function(){ensureBuild13State();const state=jobRead62();const i=activeInspection(),f=currentFindings().length,r=state.repairs.filter(x=>x.inspectionId===i?.id).length,q=state.aiQuestionReports.filter(x=>!i||x.inspectionId===i.id).length,rs=state.researchReports.filter(x=>!i||x.inspectionId===i.id).length,sol=state.solutionReports.filter(x=>!i||x.inspectionId===i.id).length;return reports12core13()+'<div class=\"panel\"><div class=\"sectionTitle\"><div><h3>Consolidated Engineering Report Hub</h3><div class=\"muted\">Question → research → AI solution → finding → repair → final reports.</div></div><span class=\"engineeringStamp\">REVISION 076 · REPORT CONTROL</span></div><div class=\"reportHub13\"><div class=\"reportTile13\"><b>Final Findings Report</b><div class=\"count13\">'+f+'</div><span class=\"muted\">Inspection findings and AI recommendations</span><br><button id=\"finalFindings13\" class=\"linkBtn13\">Open / Save PDF</button></div><div class=\"reportTile13\"><b>Final Repair / Fix Report</b><div class=\"count13\">'+r+'</div><span class=\"muted\">Suggested methods, NDE and evidence basis</span><br><button id=\"finalRepairs13\" class=\"linkBtn13\">Open / Save PDF</button></div><div class=\"reportTile13\"><b>AI Question Report</b><div class=\"count13\">'+q+'</div><span class=\"muted\">Consolidated questions and AI answers</span><br><button id=\"questionsReport13\" class=\"linkBtn13\">Open / Save PDF</button></div><div class=\"reportTile13\"><b>Research & Sources</b><div class=\"count13\">'+rs+'</div><span class=\"muted\">Search evidence and source references</span><br><button id=\"researchReport13\" class=\"linkBtn13\">Open / Save PDF</button></div><div class=\"reportTile13\"><b>AI Solution Write-ups</b><div class=\"count13\">'+sol+'</div><span class=\"muted\">Research-based fix / solution reports</span><br><button id=\"solutionsReport13\" class=\"linkBtn13\">Open / Save PDF</button></div><div class=\"reportTile13\"><b>Full Consolidated Engineering Report</b><div class=\"count13\">ALL</div><span class=\"muted\">Tank data + inspection + AI + research + repairs</span><br><button id=\"fullConsolidated13\" class=\"primary linkBtn13\">Open / Save PDF</button></div></div></div>'}\n"
+    ],
+    [
+     630,
+     631,
+     "const reports15core16=reportsView;reportsView=function(){let html=reports15core16();html=html.replace(/Open \\/ Save PDF/g,'Download PDF');html=html.replace('REVISION 076 · REPORT CONTROL','REVISION 076 · DIRECT PDF EXPORT');return html+'<div class=\"panel\"><div class=\"sectionTitle\"><div><h3>Direct PDF Export</h3><div class=\"muted\">Creates real PDF files directly in Downloads - no browser print dialog or popup required.</div></div><span class=\"engineeringStamp\">REVISION 076 · PDF</span></div><div class=\"toolbar\"><button id=\"downloadAllPdfs16\" class=\"primary\">Download ALL Reports as PDFs</button><button id=\"downloadFullPdf16\">Download ONE Full Consolidated PDF</button></div><div class=\"note\">Each report-hub button now downloads a PDF directly. Use <b>Download ONE Full Consolidated PDF</b> when you want the entire engineering record in a single file.</div></div>'}\n"
+    ],
+    [
+     699,
+     700,
+     "const reports16core17=reportsView;reportsView=function(){const state=jobRead62();return reports16core17()+'<div class=\"panel\"><div class=\"sectionTitle\"><div><h3>Intelligence Reports</h3><div class=\"muted\">Permanent AI Job Requests and worldwide/historical Similar Fixes.</div></div><span class=\"engineeringStamp\">REVISION 076</span></div><div class=\"reportHub13\"><div class=\"reportTile13\"><b>AI Job Requests</b><div class=\"count13\">'+state.aiJobRequests.filter(x=>x.tankId===activeTank()?.id).length+'</div><button id=\"aiJobsPdf17\">Download PDF</button></div><div class=\"reportTile13\"><b>AI Similar Fixes</b><div class=\"count13\">'+state.similarFixReports.filter(x=>x.tankId===activeTank()?.id).length+'</div><button id=\"similarPdf17\">Download PDF</button></div></div></div>'}\n"
+    ],
+    [
+     795,
+     796,
+     "const reportsCore24=reportsView;reportsView=function(){ensureBuild24State();const state=jobRead62();return reportsCore24()+'<div class=\"panel\"><div class=\"sectionTitle\"><div><h3>Master Integrity Reports</h3><div class=\"muted\">Portfolio, risk, actions, repair intelligence, governance and integrity lifecycle.</div></div><span class=\"engineeringStamp\">REVISION 076</span></div><div class=\"reportHub13\"><div class=\"reportTile13\"><b>Integrity Management Summary</b><div class=\"count13\">'+(Job62Views.health(state,activeTank(),activeInspection())||'Unassessed')+'</div><button id=\"integrityPdf24\">Download PDF</button></div><div class=\"reportTile13\"><b>Repair Intelligence Pack</b><div class=\"count13\">'+state.repairDecisions24.filter(x=>x.tankId===activeTank()?.id).length+'</div><button id=\"repairPackPdf24\">Download PDF</button></div><div class=\"reportTile13\"><b>Governance / Audit</b><div class=\"count13\">'+state.auditTrail24.length+'</div><button id=\"governancePdf24\">Download PDF</button></div></div></div>'}\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/maps65.js": {
+   "after": "bef4fd27d84011e934440e45b6d3da1095fbfd68893e4b0f41d92cf4f6abee6f",
+   "before": "6b6cee98d01e3d139ddcfaa8efd59e69eb54ec7c425627b08d1b8084590328c1",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076. Independent, local maps. Display colours never feed the\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/model61.js": {
+   "after": "4a010920e9ab0ebaf111bb6f41c94b6531bf3951d8c60f526f37c011e6fd4af2",
+   "before": "f5b7afd66b5ef470e12c4cf69d73e8eddef141ddcc73b3609ca613b3fdde98e2",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Tank Engineer Pro · Revision 076\n"
+    ],
+    [
+     355,
+     355,
+     "  root.Parts191?.prepare(parts,spec);\n"
+    ],
+    [
+     654,
+     655,
+     "  const model=assemble(spec),lines=['# Tank Engineer Pro | Revision 076 | indicative geometry, not for construction',\n"
+    ],
+    [
+     721,
+     721,
+     "  if(spec.parts191)data.parts191=spec.parts191;\n"
+    ],
+    [
+     730,
+     731,
+     "    '<title>Tank Engineer Pro | Revision 076 | Concept viewer</title><style>*{box-sizing:border-box}body{margin:0;background:#edf3f5;color:#16343e;font:14px/1.5 system-ui,sans-serif}'+\n"
+    ],
+    [
+     733,
+     734,
+     "    '<body><main><header>TANK ENGINEER PRO &nbsp; / &nbsp; REVISION 076 &nbsp; / &nbsp; OFFLINE</header><h1>Concept assembly</h1>'+\n"
+    ],
+    [
+     737,
+     737,
+     "    (root.Parts191?'('+root.Parts191.install.toString()+')(globalThis);':'')+\n"
+    ],
+    [
+     970,
+     971,
+     "    a.download=String(spec.tag||'tank').replace(/[^A-Za-z0-9_-]/g,'_')+'-R076-'+(extension==='obj'?'assembly':extension==='json'?'exchange':'view')+'.'+extension;\n"
+    ],
+    [
+     986,
+     987,
+     "    c.fillText('REV 076  /  '+badge.textContent.toUpperCase(),38,50);\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/navigation63.js": {
+   "after": "9ac6ae2e5c8e4f04c25b369747047e7050cd688d1e90e403870fef18df552b4c",
+   "before": "39e0e34604d473f800e491c17f5811c4a8b234a148aecc87f5186cbb21f72811",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076 • navigation for both Home review and Dashboard workspaces.\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/parts191.js": {
+   "after": "c50c46f94e36f1cc48bd1ab741217607deb714fe672e59bf2270bd425c9d7231",
+   "new": "(function install(root){\n'use strict';\nconst C=root.Component190,styles=['Original','Reinforced','Twin','Scaled','Imported STL'],key='tep.parts191',palette={...C.tones,Original:null};\nconst str=s=>String(s??'').replace(/[<>\\x00-\\x1f]/g,'').trim().slice(0,140);\nfunction valid(v){\n const {style,finish,scale}=v;\n if(!styles.includes(style)||!Object.hasOwn(palette,finish)||!Number.isFinite(scale)||scale<25||scale>250)throw Error('Select a preset, finish and scale from 25 to 250%.');\n const a={style,finish,scale,name:str(v.name)||style,material:str(v.material)||'Unconfirmed',family:str(v.family)};\n if(style==='Imported STL')a.mesh=C.validate({...C.initial({od:100,wall:4}),type:'Imported mesh',mesh:v.mesh}).mesh;\n return a\n}\nfunction records(list){\n if(!Array.isArray(list)||list.length>2000||JSON.stringify(list).length>4000000)throw Error('Check project replacement size.');\n const ids=new Set();\n return list.map(x=>{const id=str(x.id);if(!id||ids.has(id))throw Error('Check part identifiers.');ids.add(id);return {id,v:valid(x.v),rev:Math.max(1,parseInt(x.rev)||1),basis:str(x.basis)}})\n}\nfunction describe(s,v){\n const t=s.toLowerCase();if(/\\b(no|not|without|remove|never)\\b/.test(t))throw Error('Describe only the desired result.');\n const style=/reinforc|doubler|backing/.test(t)?'Reinforced':/twin|double|paired/.test(t)?'Twin':/original|standard/.test(t)?'Original':null;\n const finish=Object.keys(palette).find(k=>k!=='Original'&&t.includes(k.toLowerCase()))||(/blue/.test(t)?'Ocean':/red\\b/.test(t)?'Crimson':/silver|stainless/.test(t)?'Alloy':null);\n const scale=t.match(/(\\d+(?:\\.\\d+)?)\\s*%/),material=/stainless/.test(t)?'Stainless steel':/carbon steel/.test(t)?'Carbon steel':null;\n if(!style&&!finish&&!material&&!scale)throw Error('Specify reinforced, twin, original, a finish or a percentage. Other geometries need an STL.');\n return valid({...v,style:style||(scale?'Scaled':v.style),finish:finish||v.finish,material:material||v.material,scale:scale?+scale[1]:v.scale,name:str(s)})\n}\nfunction centered(g){\n const b=C.bounds([g]),mid=b.lo.map((x,i)=>x+b.size[i]/2);\n return {...g,layer:'mechanism',shift:0,mid,v:Array.from(g.v,(x,i)=>(x-mid[i%3])*1000)}\n}\nfunction transform(src,a,travel=0,ex=0){\n const raw=a.style==='Imported STL'?{...src,v:a.mesh,f:a.mesh.map((_,i)=>i/3).filter(Number.isInteger),colors:Array.from({length:a.mesh.length/9},()=>[154,174,192])}:src;\n const size=C.bounds([raw]).size,max=Math.max(...size),axis=/Shell plate/.test(src.name)?(Math.abs(Math.sin(src.sector*Math.PI/180))>.707?0:1):size.indexOf(Math.min(...size)),lift=max*travel*.55;\n const make=(extra)=>{\n  const factors=[1,1,1].map((x,i)=>extra&&a.style==='Reinforced'?(axis===i?.55:.77):1);\n  const v=raw.v.map((x,i)=>{\n   let j=i%3,d=extra&&j===axis?(size[j]*(1+factors[j])*.5+max*(.025+ex*.65)):0;\n   if(extra&&/Shell plate/.test(src.name)){\n    const t=src.sector*Math.PI/180;\n    d=[Math.sin(t),Math.cos(t),0][j]*max*(.012+ex*.65);\n    factors[j]=a.style==='Twin'?1:.8\n   }\n   return (x*factors[j]+d)*a.scale/100+(j===2?lift+ex*max*.12:0)\n  });\n  const tint=extra?[211,135,43]:palette[a.finish];\n  return {...raw,v,name:extra?(a.style==='Twin'?'Paired member':'Backing member'):a.name,colors:tint?raw.colors.map(c=>tint.map(k=>Math.round(k*(.5+.5*Math.max(...c)/255)))):raw.colors}\n };\n return ['Twin','Reinforced'].includes(a.style)?[make(false),make(true)]:[make(false)]\n}\nfunction prepare(parts,spec){\n const lookup=new Map((spec.parts191||[]).map(x=>[x.id,x])),counts=new Map();\n for(const g of parts){\n  if(g.connection||!g.f.length)continue;\n  const code=g.layer+' / '+g.name,seq=1+(counts.get(code)||0);counts.set(code,seq);\n  g.pid=str(code+(seq===1?'':' #'+seq));\n  const row=lookup.get(g.pid);if(!row)continue;\n  g.original={...g};g.replacement=row;\n  const src=centered(g),items=transform(src,row.v);\n  g.v=[];g.f=[];g.colors=[];\n  for(const item of items){\n   const offset=g.v.length/3;\n   for(let i=0;i<item.v.length;i++)g.v.push(src.mid[i%3]+item.v[i]/1000);\n   for(const j of item.f)g.f.push(j+offset);\n   for(const c of item.colors)g.colors.push(c)\n  }\n }\n}\nfunction panel({shell,target,options,choose,saveText,message,guard,show}){\n const box=shell.querySelector('#generic191'),$=id=>box.querySelector('#g-'+id);\n const src=centered(target.original||target),base={name:target.name,material:'Unconfirmed',family:target.layer,style:'Original',finish:'Original',scale:100},saved=target.replacement?.v||base;\n let draft=saved,items=[],ok=true;\n box.innerHTML='<p class=\"panel\">Assembly study · dimensions and quantities in the design basis stay unchanged. Check fit and update engineering inputs before release.</p><label>Describe a replacement<textarea id=\"g-text\" rows=\"2\" maxlength=\"500\" placeholder=\"Reinforced carbon steel, blue finish at 100%\"></textarea></label><div class=\"bar\"><button id=\"g-desc\">Preview description</button><button id=\"g-ai\">Ask AI</button></div><p>Ask AI sends the description and part category to your free gateway after confirmation.</p><label>Part name<input id=\"g-name\"></label><label>Material<input id=\"g-material\"></label><div class=\"pair\"><label>Geometry<select id=\"g-style\"></select></label><label>Finish<select id=\"g-finish\"></select></label></div><label>Overall scale (%)<input id=\"g-scale\" type=\"number\" min=\"25\" max=\"250\"></label><p id=\"g-info\"></p><div class=\"bar\"><button id=\"g-compare\">Compare</button><button id=\"g-original\">Restore original</button><button id=\"g-save\">Save to library</button></div><h3>Personal library</h3><select id=\"g-lib\" aria-label=\"Saved parts\"></select><div class=\"bar\"><button id=\"g-preview\">Preview item</button><button id=\"g-delete\">Delete item</button><button id=\"g-copy\">Capture shape</button><button id=\"g-stl\">Import STL</button><button id=\"g-export\">Export JSON</button><button id=\"g-import\">Import JSON</button></div><p>Presets adapt to the selected geometry. STL uses actual mm in tank axes and replaces the entire selected part at its centre. Check scale and orientation.</p><button id=\"g-apply\" class=\"primary\">Apply to this job &amp; rebuild</button>';\n for(const x of styles)$('style').add(new Option(x,x));\n for(const x of Object.keys(palette))$('finish').add(new Option(x,x));\n const fields=['name','material','style','finish','scale'];\n function update(v,preview=true){\n  ok=false;$('apply').disabled=true;\n  draft=valid(v);ok=true;\n  for(const x of fields)$(x).value=draft[x];\n  $('apply').disabled=!options.replacePart;\n  const dims=C.bounds(transform(src,draft)).size;\n  $('info').textContent=dims.map(x=>x.toFixed(1)).join(' × ')+' mm · X, Y, Z · review required';\n  if(preview)show('Compare')\n }\n function library(rows){\n  if(rows){\n   const json=JSON.stringify(rows.map(valid));if(json.length>2000000)throw Error('Library exceeds local storage limit.');\n   localStorage.setItem(key,json)\n  }\n  items=JSON.parse(localStorage.getItem(key)||'[]').map(valid);$('lib').replaceChildren(...items.map((v,i)=>new Option(v.family+' · '+v.name,i)));$('lib').selectedIndex=items.length-1\n }\n const on=(x,fn)=>$(x).onclick=guard(fn);\n for(const x of fields)$(x).onchange=guard(()=>update({...draft,...Object.fromEntries(fields.map(k=>[k,$(k).value])),scale:+$('scale').value}));\n on('desc',()=>update(describe($('text').value,draft)));\n $('ai').disabled=!options.ask;\n on('ai',async()=>{\n  const t=$('text').value.trim(),a=draft;\n  if(!t||!confirm('Send this description and category to your AI gateway?'))return;\n  const r=await options.ask('For a '+base.family+' part translate the request to a single positive English preset. Use original, reinforced or twin, optional red, blue or silver, carbon steel or stainless steel, and only explicitly requested scale %. Do not invent specifications. Return unsupported for other shapes. Request: '+t);\n  if(!active()||draft!==a||t!==$('text').value.trim())return;\n  update(describe(r,draft));message('AI preview · '+str(r))\n });\n const first=$('name'),active=()=>first.isConnected&&first===$('name');\n on('original',()=>update(base));on('compare',()=>show('Compare'));\n on('save',()=>{if(!ok)throw Error('Check fields.');library([...items,draft]);message('Saved on this device.')});\n on('delete',()=>{const i=$('lib').selectedIndex;if(i>=0&&confirm('Delete '+items[i].name+' from library?'))library(items.filter((_,j)=>i!==j))});\n on('preview',()=>{const v=items[$('lib').selectedIndex];if(!v)throw Error('Choose a library item.');update({...v,family:base.family})});\n on('export',()=>saveText(JSON.stringify({format:'parts191',items}),'Parts191.json','application/json'));\n on('import',()=>choose('.json',buf=>{if(!active())return;const o=JSON.parse(new TextDecoder().decode(buf));if(o.format!=='parts191')throw Error('Choose a parts library.');library([...items,...o.items])}));\n on('copy',()=>{\n  const mesh=[];\n  for(const item of transform(src,draft)){\n   if(item.f.length/3+mesh.length/9>6000)throw Error('Capture supports up to 6,000 triangles. Save the preset instead.');\n   for(const i of item.f)for(let j=0;j<3;j++)mesh.push(Math.round(item.v[i*3+j]*1000)/1000)\n  }\n  library([...items,valid({...draft,name:'Shape · '+draft.name,scale:100,style:'Imported STL',mesh})]);message('Shape saved in mm. Use Preview item to fit it to another component.');\n });\n on('stl',()=>choose('.stl',buf=>{if(active())update({...base,style:'Imported STL',name:'Imported '+base.family,mesh:C.stl(buf)})}));\n on('apply',()=>{if(ok&&confirm('Apply this visual replacement to '+target.name+'? Review drawing dimensions, quantities and costs separately.'))options.replacePart(target,draft)});\n update(saved,false);library();\n return {render:(travel,ex)=>transform(src,draft,travel,ex),prior:()=>transform(src,saved)}\n}\nroot.Parts191={install,valid,records,describe,centered,transform,prepare,panel};\n})(globalThis)\n"
+  },
+  "build191/Tank_Engineer_App/js/pro-ui.js": {
+   "after": "608baea4d81d69b5469aebb1679c7c3d59b965ef6f0a18692feb6c1e01c6ff16",
+   "before": "f1a6e62279341b18087a47615ad403d478581decccd7b216fb9ef447f9bc852e",
+   "edits": [
+    [
+     8,
+     9,
+     "const hero=(a,b)=>'<div class=\"studio-hero\"><small>BUILD 191 · REVISION 076 · ENGINEERING</small><h2>'+E(a)+'</h2><p>'+E(b)+'</p></div>',warn=s=>'<div class=\"studio-warning\">'+E(s)+'</div>',panel=(a,b)=>'<section class=\"panel studio-panel\"><h3>'+E(a)+'</h3>'+b+'</section>',grid=b=>'<div class=\"studio-grid\">'+b+'</div>',row=b=>'<div class=\"toolbar studio-actions\">'+b+'</div>',input=(id,l,val='',type='text')=>'<label>'+E(l)+'<input id=\"'+id+'\" value=\"'+E(val)+'\" type=\"'+type+'\" '+(type==='number'?'step=\"any\"':'')+'></label>',select=(id,l,items)=>'<label>'+E(l)+'<select id=\"'+id+'\">'+items.map(x=>'<option>'+E(x)+'</option>').join('')+'</select></label>',area=(id,l,value='')=>'<label>'+E(l)+'<textarea id=\"'+id+'\" rows=\"6\">'+E(value)+'</textarea></label>',btn=(id,l,primary=false)=>'<button id=\"'+id+'\" '+(primary?'class=\"primary\"':'')+'>'+E(l)+'</button>',file=(id,l)=>'<label>'+E(l)+'<input type=\"file\" id=\"'+id+'\" accept=\".csv,.txt,text/plain,text/csv\"></label>',table=(cols,rows)=>'<div class=\"tableWrap\"><table class=\"table studio-table\"><thead><tr>'+cols.map(x=>'<th>'+E(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+E(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>',records=(k,h,f)=>table(h,cur(k).slice(-40).reverse().map(f)),out=(id,html)=>{if($(id))$(id).innerHTML=html},model=()=>M.model(T(),S().shellCourses.filter(c=>c.tankId===T()?.id),S().shellLayouts?.find(c=>c.tankId===T()?.id)||{}),name=()=>String(T()?.tankNumber||'tank').replace(/[^a-z0-9_-]/gi,'_'),download=(s,f,m='text/plain')=>ctx.download(s,name()+'_'+f,m),csv=(head,rows,file)=>download(A.csv(head,rows),file,'text/csv');\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/project59-ui.js": {
+   "after": "ffc7f9050dc6e36094f98d5390adc4add6c48fa7d3a515796c2fdafd57977370",
+   "before": "e39ede2467f13fa0af202cc402e50d4e714cc073e1d27c5659fea596d219dd74",
+   "edits": [
+    [
+     26,
+     27,
+     " return '<!doctype html><html><head><meta charset=\"utf-8\"><title>Tank Engineer Pro · R076 · '+size+'</title><style>@page{size:'+w+'mm '+h+'mm;margin:0}body{margin:0}article{width:100%;aspect-ratio:420/297;break-after:page}article:last-child{break-after:auto}svg{display:block;width:100%;height:100%}@media print{article{width:'+w+'mm;height:'+(h-.5)+'mm}}</style></head><body>'+b.sheets.map(h=>'<article>'+(scaled?h.svg.replace('UNITS  /  A3 PRIMARY VIEW','SCALED PRINT  /  '+size).replace(/mm   •   1 : [\\d.]+/g,'mm   •   DO NOT SCALE'):h.svg)+'</article>').join('')+'</body></html>'}\n"
+    ],
+    [
+     29,
+     30,
+     " return '<!doctype html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\"><title>'+heading(b)+' · R076</title><style>body{font:14px/1.5 system-ui;color:#183342;max-width:1140px;margin:auto;padding:3vw}h1{font-size:32px}small{color:#007866;font-weight:700}h3{border-top:2px solid #195664;padding-top:12px;break-after:avoid}img{max-width:100%;width:800px}table{border-collapse:collapse;width:100%}td,th{font-size:12px;padding:6px;text-align:left;border:1px solid #bacacd;overflow-wrap:anywhere}th{background:#edf4f5}td.m63-number{white-space:nowrap;font-variant-numeric:tabular-nums}tr{break-inside:avoid}svg{max-width:100%;height:auto}article{break-before:page} @page{size:A3 landscape;margin:12mm}@media print{body{padding:0;max-width:none}img{width:48%}article svg{width:390mm;height:270mm}}</style></head><body><small>TANK ENGINEER PRO &nbsp; / &nbsp; MECHANICAL &nbsp; / &nbsp; REVISION 076</small><h1>'+heading(b)+' · Ø '+s.D+' × '+s.H+' m</h1><strong>'+warning+'</strong><p>'+E(p.tag)+' · '+E(notice(b))+'</p>'+Live119.web(b.p)+'<img alt=\"Study model\" src=\"'+img+'\"><p>'+limits+'</p>'+block('Geometry review',list(b.flags.length?b.flags:['No nominal conflicts detected by the limited geometry screen. Check all clearances independently.']))+block('Open inputs',list(b.missing))+guide118(3)+guide118(4)+block('Engineering basis','<p>'+membrane+'</p><p>Flow animation illustrates a volume balance. Thermal review compares entered temperatures. No CFD, heat-transfer simulation or automated licensed clause verification.</p>')+Object.entries(b.tables).map(([k,v])=>block(k,guide118(/material|weld|pipe/i.test(k)?2:/course|calculation/i.test(k)?3:1)+table(v))).join('')+b.sheets.map(h=>'<article>'+h.svg+'</article>').join('')+'</body></html>'\n"
+    ],
+    [
+     34,
+     35,
+     " add('START-HERE.txt','TANK ENGINEER PRO  /  REVISION 076\\n'+warning+'\\n'+notice(b)+'\\n'+limits+'\\n\\nOpen assembly.html locally for an interactive view. Open A3-sheets.html and use landscape A3, 100% scale, zero margins. Verify the printed scale. DXF geometry is in mm. OBJ is in metres. Use Open CAD transfer in Tank Engineer desktop to load FreeCAD-transfer.json and create native files. Alternatively run Tank-R076.FCMacro in FreeCAD. Inspect the regenerated model before use. No source files, private excerpts or AI conversation are included.\\n');\n"
+    ],
+    [
+     36,
+     37,
+     " add('assembly.html',Model61.viewer(b.spec));add('Tank-R076.FCMacro',Cad61.macro(b.spec));add('assembly.obj',Model61.obj(b.spec));if(window.Viewer180)add('assembly.manifest.json',JSON.stringify(Model61.exchangeManifest(b.spec),null,2));\n"
+    ],
+    [
+     43,
+     44,
+     " add('design-basis.json',JSON.stringify({revision:'076',manifest,inputs,displayGeometry:b.spec,calculated:b.geometry,plateMass:b.materialSummary,piping:b.piping,illustrative:b.assumed,openInputs:b.missing,flags:b.flags,warning},null,2));return items\n"
+    ],
+    [
+     155,
+     156,
+     " '<div class=\"r61-grid\"><section id=\"p59_model\"></section><aside>'+block('Project budget',actions('<button id=\"budget191\">Cost Estimate Centre →</button>'))+block('Model basis','<p>'+E(notice(b))+'</p><div class=\"r61-data\"><span>Shell courses</span><b>'+(t.count||'Pending')+'</b><span>Shell plates</span><b>'+(t.count*t.plates||'Pending')+'</b><span>Connections</span><b>'+(t.nozzles.length||'Pending')+'</b><span>Roof</span><b>'+E(t.roof)+'</b></div>'+actions('<button data-r61-tab=\"5\">Edit inputs</button>','<button data-r61-tab=\"1\">View sheets →</button>'))+block('CAD & model files','<p>Use the FreeCAD panel below for native files, setup and desktop transfer.</p>'+actions(button('r61-fc','FreeCAD →',true),button('r61-macro','FreeCAD macro ↓'),button('r61-obj','OBJ ↓'),button('r61-view','Offline viewer ↓')))+ '</aside></div><div id=\"fc66-home\"></div>',\n"
+    ],
+    [
+     157,
+     158,
+     " '<button id=\"budget191b\">Cost Estimate Centre →</button>'+overview(b)+'<p>'+limits+'</p>'+tables(['Material summary','Material takeoff',...(b.tables['Replacement register']?['Replacement register']:[]),'Piping and welding','Connection schedule',...(b.tables['Component schedule']?['Component schedule']:[]),'Shell plate register','Floor and roof pieces','Weld map']),\n"
+    ],
+    [
+     163,
+     164,
+     " return '<main id=\"p59_project\" class=\"r61\"><div class=\"r61-top\"><div><small>DESIGN REVIEW &nbsp; / &nbsp; R076 &nbsp; · &nbsp; '+(s.jobCode?E(s.jobCode+' / '+b.p.tag+' · v'+s.designVersion)+' &nbsp; · &nbsp; ':'')+name+'</small><h1>'+heading(b)+' <span>Ø '+t.D+' × '+t.H+' m</span></h1></div>'+actions(button('h52New','＋ New request'),button('calc74','Calculation Centre'),button('p59_fc','FreeCAD'),button('p59_report','Report ↓'),button('p59_zip','Project ZIP ↓',true))+'</div>'+\n"
+    ],
+    [
+     176,
+     176,
+     " for(const id of ['budget191','budget191b'])if($(id))$(id).onclick=()=>{\n  if(dirty)return alert('Apply design edits first.');\n  Cost191.open(b,download,v=>apply(generated({...b.p,budget191:v})))\n };\n"
+    ],
+    [
+     193,
+     194,
+     "   const model=Model61.mount($('p59_model'),s,{download,replacePart(g,v){\n     if(dirty)throw Error('Apply Design inputs first.');\n     const list=b.p.parts191||[],id=g.pid,rev=(list.find(x=>x.id===id)?.rev||0)+1;\n     const rest=list.filter(x=>x.id!==id);\n     if(v.style!=='Original'||v.finish!=='Original'||v.scale!==100||v.material!=='Unconfirmed'||v.name!==g.name)rest.push({id,v,rev,basis:s.D+'x'+s.H});\n     apply(generated({...b.p,parts191:rest}))\n   },ask:async q=>{\n"
+    ],
+    [
+     310,
+     312,
+     " on('p59_zip',()=>download(TankProject59.zip(files(b)),'Tank_Engineering_REV_076.zip','application/zip'));\n on('p59_report',()=>download(report(b,preview(s)),'Tank_Engineering_REV_076.html','text/html'));\n"
+    ],
+    [
+     314,
+     315,
+     " on('r61-macro',()=>download(Cad61.macro(s),'Tank-R076.FCMacro','text/plain'));on('r61-view',()=>download(Model61.viewer(s),'assembly.html','text/html'));on('r61-obj',()=>download(Model61.obj(s),'assembly.obj','text/plain'));\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/records65.js": {
+   "after": "672023b0cb381408930bed6b10108ec4deb9fb9fad79b5a411f245b9fce14f5d",
+   "before": "3ff82685349918ef14f0d6e4883cdab07c17cdc1a750d512e4007da72102dc5e",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076. Local inspection overlays. Never infer a measured location\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/rev61-core.js": {
+   "after": "1a7ada356b5c5ed680912a459b1395e6319d816c49d829cddc631060f8f4dd6d",
+   "before": "e29230b9d0dd55f5394c050328d9e877ec69764ecdf2c4c36213e9b5955f34c3",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076. Non-dimensional study choices are isolated from entered data. */\n"
+    ],
+    [
+     32,
+     32,
+     " if(raw.parts191&&globalThis.Parts191)p.parts191=Parts191.records(raw.parts191);\n if(raw.budget191&&globalThis.Cost191)p.budget191=Cost191.valid(raw.budget191);\n"
+    ],
+    [
+     75,
+     76,
+     " return {D,H,parts191:p.parts191,components190:p.components190,density:p.density,jobId180:p.jobId180,courses180:p.courses180,tag:p.tag,product:p.product,accessType:p.accessType,siteView:on&&p.siteView,...Object.fromEntries(materialFields.map(k=>[k,p[k]])),wps:p.wps,roof,rise:roof==='cone'?(p.roofType==='Cone roof'?p.rise:round(.08*D)):0,count,plates,level:p.level,nozzles:example?demo:entered,illustrative:on,access:on&&p.access,material:p.material,thickness:p.thickness,annular:p.annular??(on?round(.055*D):0),floorWidth:p.floorWidth||(on?Math.max(2,D/15):0),floorLength:p.floorLength||(on?Math.max(6,D/5):0),bottom:p.bottom,roofMm:p.roofType==='Unknown'?null:p.roof,operatingTemp:p.operatingTemp,designTemp:p.designTemp,materialTempLimit:p.materialTempLimit,tempRef:p.tempRef,flowIn:p.flowIn,flowOut:p.flowOut}\n"
+    ],
+    [
+     231,
+     231,
+     " if(p.parts191?.length){\n  tables['Replacement register']=[['Component','Revision','Name','Geometry','Material','Finish','Scale %','Review'],...p.parts191.map(({id,rev,v,basis})=>[id,rev,v.name,v.style,v.material,v.finish,v.scale,basis===s.D+'x'+s.H?'Check fit and price':'Geometry changed · recheck'])];\n  flags.push('Visual replacements require dimensional review. Original design calculations, CAD and plate quantities remain the basis.');\n  qa.push(['Component replacements','Reconcile with drawings, inventory and engineering basis',p.parts191.length,'Hold'])\n }\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/review180.js": {
+   "after": "64046b3118834e17f13ff0ab58e5f96df12847328f2b3fb6d830e8b021a16535",
+   "before": "755b5397f1921df3a4ad4174be9b572f777f3779894277577bea9f9c1e0d35cd",
+   "edits": [
+    [
+     159,
+     160,
+     " panel('Current job',table(['Check','Result'],[['Build','191 · 076'],['Input fingerprint',a.inputFingerprint],['Saved calculations',v.stale?'Stale':v.estimated?'Supplied or estimated values need review':'Saved for current version'],['Storage',TankStorage.isNative()?'Android device vault':'Browser database'],['Study solver',typeof Worker==='function'?'Worker available':'Worker unavailable']]))\n"
+    ],
+    [
+     167,
+     168,
+     " d.querySelector('#b180-mode').textContent=B.modes[mode]+' · R076';\n"
+    ],
+    [
+     282,
+     283,
+     "  rows.push([1+a.i,a.D,a.H,B.mark([project,v.x]),a.n,q.length?Math.max(...q.map(b=>b.need)):null,status,'191/076 · 650 14th one-foot comparison · automatic study basis'])\n"
+    ],
+    [
+     293,
+     294,
+     " return {build:191,revision:'076',date:new Date().toISOString(),worker:typeof Worker==='function',vault:TankStorage.isNative(),results}\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/review64-core.js": {
+   "after": "2ac8e6d14f393d5231ea341315be37970b89b78e0c2a1f82fd37469c0c0fac15",
+   "before": "0025f0979821302e451342b091db168ee1fa6bb2e13280cbdeea50f7df4a16df",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076 • Local evidence review. No model calls, project writes or sign-off.\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/review64-ui.js": {
+   "after": "e637c5b3fd5cfa81fdedcf476e35082117797a3787e7f5682adcafc2e40c105a",
+   "before": "7e9d6bc79c50096f19498241975bcaa93dff150e7139d4e2fd0400e980caa693",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076. A job's evidence register is separate from the design.\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/sheets61.js": {
+   "after": "a9c8f48ccad3251ff1d66c91668d8587de0a018dbce7fb07b048336c527c560d",
+   "before": "c1692192539d3f125bb7c8219f2abea07994b04207c94607b9d01d6c4466251f",
+   "edits": [
+    [
+     1,
+     2,
+     " * Tank Engineer • R076 drawing generator. No external libraries.\n"
+    ],
+    [
+     144,
+     145,
+     "    center(1581,1064,'APP REVISION',13,'DIM',700);center(1581,1116,'076',35,'TEXT',700);\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/studio190.js": {
+   "after": "c6b418d6a828328de98c08e506924b32fdc5119374c7c58a5c1d5f1c04b731c9",
+   "before": "ec78cc49527706f159db7c518e0d05af53a951a13bdcc14c1d1e5187fec5fe6e",
+   "edits": [
+    [
+     60,
+     61,
+     " <div id=\"generic191\" hidden></div><div id=\"c19-replace\" hidden><h3>Describe a replacement</h3>\n"
+    ],
+    [
+     91,
+     92,
+     " let generic,target,port,line,original,draft,rev,features=[],solo='',selected='',mode='Exterior',az=152,el=17,zoom=1,panX=0,panY=0,pan=false,run='',flow=false,phase=0,tick=0,frame=0,closed=false,results=[],catalog=[],tab='Inspect',valid=true,previous='',reload=0;\n"
+    ],
+    [
+     109,
+     110,
+     "  q('#generic191').hidden=line||t==='Inspect';\n  if(!line){get('replace').hidden=get('library').hidden=true;if(t==='Library')q('#g-lib').scrollIntoView({block:'nearest'})}\n  if(line&&t==='Library')library();\n"
+    ],
+    [
+     144,
+     145,
+     "\n"
+    ],
+    [
+     148,
+     150,
+     "  generic=null;q('#generic191').replaceChildren();q('.live').hidden=false;btn('Flow').hidden=!line;btn('Play').textContent=line?'Play':'Lift & refit';get('open').value=line?55:0;get('shell').checked=line;get('shell').parentNode.hidden=!line;\n  btn('X-ray').hidden=!line;\n"
+    ],
+    [
+     159,
+     159,
+     "   generic=host.Parts191.panel({shell,target,options,choose,saveText,message,guard,show(v){solo=selected=previous='';stop();results=[];get('heat').value='Materials';set('legend','');setMode(v)}});\n"
+    ],
+    [
+     221,
+     222,
+     "  let fit=C.bounds(!line&&!solo?[...visible,...generic.render(0,0),...generic.render(1,0),...generic.prior()]:visible),axis=get('axis').selectedIndex,offset=C.bounds(visible).lo[axis]+C.bounds(visible).size[axis]*+val('slice')/100;\n"
+    ],
+    [
+     252,
+     253,
+     "  if(run==='Play')get('open').value=draft?.type==='Centrifugal pump'?phase*100:50-50*Math.cos(phase*Math.PI*2);\n"
+    ],
+    [
+     255,
+     256,
+     "  features=line?C.geometry(draft,state):generic.render(state.open,state.explode);\n"
+    ],
+    [
+     259,
+     261,
+     "  draw(views[0],mode==='Compare'?(line?C.geometry(original,state):generic.prior()):groups,mode==='Cutaway',mode==='Compare'?'SAVED · '+(original?.type||target.name):mode==='Split'?'EXTERIOR':mode.toUpperCase());\n  if(twin)draw(views[1],groups,mode==='Split',mode==='Compare'?'PREVIEW · '+(draft?.type||groups[0].name):'SECTION · '+val('axis'));\n"
+    ],
+    [
+     265,
+     266,
+     "  set('hint',flow?'Illustrative flow direction only. Tracers pause on closure. No CFD results.':line?'Preview only. Use Replace to review a change before applying it.':'Lift and refit shows installation travel. Replace opens the visual study and personal library.');\n"
+    ],
+    [
+     304,
+     306,
+     "   if(!line&&t==='Play')setMode('Exterior');if(t==='Cycle assembly')setMode('Exploded');\n   if(line&&t==='Play'&&!['Split','Cutaway','X-ray'].includes(mode))setMode('Cutaway');\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/transfer66.js": {
+   "after": "559785cc93f11e8aa563e8195baa8198e68986b1d930b569526a7003e7e29bb1",
+   "before": "ed17538785d35b1bab58e1bbd96b05915f6c90b06472b86fa35b1e412f3d613b",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076 · portable CAD design. No documents, code or account state. */\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/ultimate-ui.js": {
+   "after": "3ef07a7c5cc57ecde99fa2ebc1134ebf375e8bae8132a2a1ae79e5e3c073fe97",
+   "before": "f67c2def379d73a7734ba795eacdc4c59559aab3df6ff273f6ab635cd699c8e9",
+   "edits": [
+    [
+     8,
+     9,
+     "const req=(id,l,max)=>C.str(v(id),l,max),num=(id,l,min,max)=>C.n(v(id),l,min,max),hero=(a,b)=>'<div class=\"studio-hero\"><small>BUILD 191 · REVISION 076 · ENTERPRISE</small><h2>'+E(a)+'</h2><p>'+E(b)+'</p></div>',warn=s=>'<div class=\"studio-warning\">'+E(s)+'</div>',panel=(a,b)=>'<section class=\"panel studio-panel\"><h3>'+E(a)+'</h3>'+b+'</section>',grid=b=>'<div class=\"studio-grid\">'+b+'</div>',row=b=>'<div class=\"toolbar studio-actions\">'+b+'</div>',inp=(id,l,val='',type='text')=>'<label>'+E(l)+'<input id=\"'+id+'\" value=\"'+E(val)+'\" type=\"'+type+'\" '+(type==='number'?'step=\"any\"':'')+' autocomplete=\"off\"></label>',sel=(id,l,items)=>'<label>'+E(l)+'<select id=\"'+id+'\">'+items.map(x=>typeof x==='object'?'<option value=\"'+E(x.id)+'\">'+E(x.label)+'</option>':'<option>'+E(x)+'</option>').join('')+'</select></label>',area=(id,l,val='')=>'<label>'+E(l)+'<textarea id=\"'+id+'\" rows=\"6\">'+E(val)+'</textarea></label>',btn=(id,l,primary=false)=>'<button id=\"'+id+'\" '+(primary?'class=\"primary\"':'')+'>'+E(l)+'</button>',table=(cols,rr)=>'<div class=\"tableWrap\"><table class=\"table studio-table\"><thead><tr>'+cols.map(x=>'<th>'+E(x)+'</th>').join('')+'</tr></thead><tbody>'+rr.map(r=>'<tr>'+r.map(x=>'<td>'+E(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>',log=(k,cols,map)=>table([...cols,'Recorded (UTC)'],rows(k).slice(-30).reverse().map(r=>[...map(r),r.date])),check=(id,l)=>'<label style=\"display:flex;gap:8px\"><input type=\"checkbox\" id=\"'+id+'\" style=\"width:auto\">'+E(l)+'</label>',file=(id,l)=>'<label>'+E(l)+'<input type=\"file\" id=\"'+id+'\" accept=\".csv,.txt,text/plain,text/csv\"></label>',out=(id,h)=>{if($(id))$(id).innerHTML=h},hook=(id,fn)=>{const owner=T()?.id,node=$(id);if(node)node.onclick=async()=>{if(owner!==T()?.id||node!==$(id))return;let e=node;e.disabled=true;try{await fn()}catch(x){ctx.notice(E(x.message||'Operation failed'),'danger')}finally{e.disabled=false}}},download=(x,n,m='text/plain')=>ctx.download(x,'TE62_'+String(T()?.tankNumber||'tank').replace(/[^a-zA-Z0-9_-]/g,'_')+'_'+n,m),csv=(h,r,n)=>download(A.csv(h,r),n,'text/csv'),json=(o,n)=>download(JSON.stringify(o,null,2),n,'application/json'),last=k=>{let r=rows(k).at(-1);if(!r)throw Error('No record saved');return r},from=(id)=>A.parseCSV(v(id),10000);\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/viewer180.js": {
+   "after": "ece6baf395988f761ec93f28ae680cfd5f28665846494208c5ba7a7bccdf75c8",
+   "before": "99a3fe9f1c106e8c5f77a493401b20f4cb6c97c5dfae18e37b65bf585445599a",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Build 191. No selection or cut plane changes any persisted geometry. */\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/js/workflow65.js": {
+   "after": "c2ed29dd2c0e9d010719c34570ca5f7bdbb2971ade9168868697b4960823e394",
+   "before": "bc685752437cb6e094e7e3e88dec22aa974678b8b33c1916fa0180988cf40b78",
+   "edits": [
+    [
+     0,
+     1,
+     "/* Revision 076. Compare presentation layouts against a saved design. */\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/manifest.webmanifest": {
+   "after": "87e3df31a81dba89243eeaae2f568c0a2ebff8a69996d577d83ec4041b0c77c7",
+   "before": "7d6b97bf0e6a03a470f2e7d276609e856ef055180ba35000be407683ef373123",
+   "edits": [
+    [
+     2,
+     3,
+     "  \"name\": \"Tank Engineer Pro \\u2014 Build 191 · Revision 076\",\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/sw.js": {
+   "after": "7e2a212f9d400d8ea138ced2563bf99ee429cd93f9f3fdeed8f30344f416871a",
+   "before": "5ef1b6ba531a6ddebe8ab1bd287f67292289c83e97bf89358e190b06f992d301",
+   "edits": [
+    [
+     0,
+     2,
+     "const CACHE='tank-engineer-app-191-rev076';\nconst FILES=['./js/parts191.js','./js/cost191.js','./js/component190.js','./js/studio190.js','./js/design180.js','./js/mechanical180.js','./js/inspection180.js','./js/viewer180.js','./js/review180.js','./js/design119.js','./js/assembly114.js','./js/private111.js','./js/lab110.js','./js/analysis74.js','./js/centre74.js','./freecad66.css','./js/freecad66.js','./js/transfer66.js','./js/site65.js','./js/cloud65.js','./js/detail65.js','./js/maps65.js','./js/records65.js','./js/workflow65.js','./workflow65.css','./js/review64-core.js','./js/review64-ai.js','./js/review64-sources.js','./js/review64-ui.js','./review64.css','./sources64.css','./navigation63.css','./materials63.css','./js/navigation63.js','./jobs.css','./js/job62.js','./js/job62-views.js','./js/job62-ui.js','./rev002.css','./js/model61.js','./js/sheets61.js','./js/cad61.js','./js/local61.js','./js/rev61-core.js','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./studio.css','./js/engineering.js','./js/studio.js','./js/legacy.js','./js/project59-core.js','./js/project59-ui.js','./js/freecad53-core.js','./js/freecad53-ui.js','./js/storage.js','./js/advanced-core.js','./js/advanced-ui.js','./js/native-download.js','./js/pro-core.js','./js/pro-ui.js','./js/ai38-core.js','./js/ai38-ui.js','./js/ultimate-core.js','./js/ultimate-ui.js','./js/free51-core.js','./js/free51-ui.js','./js/home52-core.js','./js/home52-ui.js','./js/qr-vendor.js','./js/ocr/tesseract.min.js','./js/ocr/worker.min.js','./js/ocr/tesseract-core-lstm.js','./js/ocr/tesseract-core-lstm.wasm','./js/ocr/eng.traineddata.gz'];\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/tests/components191.test.cjs": {
+   "after": "7bc2033eb7eb28bb4e311efe5c0f0fbd108bc30985ae5457f584f09a19d77aa7",
+   "new": "const test=require('node:test'),a=require('node:assert/strict');\nfor(const m of ['component190','parts191','cost191','site65','model61'])require('../js/'+m);\nconst P=Parts191,B=Cost191,base={style:'Original',finish:'Original',scale:100,name:'Test'};\ntest('All registered parts can be replaced, separated and refitted',()=>{\n let groups;\n const old=P.prepare;P.prepare=(parts,s)=>{old(parts,s);groups=parts};\n try{\n for(const roof of ['cone','flat','floating','open']){\n  const s={D:20,H:12,roof,rise:1,access:true,accessType:roof==='flat'?'tower':'stair',illustrative:true,siteView:true,annular:.7,count:6,plates:10,nozzles:[{tag:'MH1',z:1,angle:30,od:610,wall:11}]};\n  Model61.prepare(s);const ids=new Set();\n  for(const g of groups.filter(x=>x.f.length&&!x.connection)){\n   a.ok(g.pid);a.ok(!ids.has(g.pid));ids.add(g.pid);\n   const src=P.centered(g),v=P.describe('Reinforced blue carbon steel 110%',base);\n   const z=P.transform(src,v,1,.8);a.equal(z.length,2);a.ok(z.every(t=>t.v.every(Number.isFinite)));\n   const q={...g};old([q],{parts191:[{id:q.pid,v}]});a.equal(q.f.length,2*g.f.length);\n  }\n  a.ok(ids.size>80)\n }\n }finally{P.prepare=old}\n});\ntest('Proposal and library validation',()=>{\n a.throws(()=>P.describe('unknown thing',base));a.throws(()=>P.valid({...base,scale:400}));\n a.throws(()=>P.valid({...base,style:'Imported STL',mesh:[0]}));\n a.throws(()=>P.records([{id:'a',v:base},{id:'a',v:base}]));\n a.equal(P.describe('Twin red members',base).style,'Twin')\n});\nconst sample=kg=>({p:{},spec:{D:10,H:6,nozzles:[]},tables:{'Material takeoff':[[],['C01',6,10,8,kg]],'Weld map':[[],['S','Weld',20]]}});\ntest('Budget stock, waste, overhead, contingency, VAT and exclusions',()=>{\n const data=B.seed(sample(100));for(const r of data.rows)r.disabled=true;\n Object.assign(data.rows[0],{rate:10,waste:10,stock:10,disabled:false});\n const c=B.calc({...data,overhead:10,contingency:10,vat:15});\n a.equal(c.total,1391.5);a.equal(c.net,1000);a.equal(c.missing,0);\n data.rows[0].stock=200;a.equal(B.calc(data).total,0);data.rows[0].qty=-1;a.throws(()=>B.calc(data));\n});\ntest('Budget regeneration respects quantity edits, stock and supplier rates',()=>{\n const b=sample(100),v=B.seed(b);v.rows[0].rate=29;v.rows[0].stock=45;\n const next=sample(250);next.p.budget191=v;const x=B.seed(next);\n a.equal(x.rows[0].qty,250);a.equal(x.rows[0].rate,29);a.equal(x.rows[0].stock,45);\n v.rows[0].qty=170;a.equal(B.seed(next).rows[0].qty,170);a.ok(B.calc(x).missing>0)\n});\n"
+  },
+  "build191/Tank_Engineer_App/tests/job62.test.cjs": {
+   "after": "a64474ed4df3bfe0de234eca55276efea69eef42c6d217825d485060f97c972c",
+   "before": "d1c106bcce624da6666539be6145e5ac8d47ab90af72cc7de942c704d5e964e7",
+   "edits": [
+    [
+     52,
+     53,
+     "  assert.equal(row.revision,'076');\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/tests/material63.test.cjs": {
+   "after": "55f6d15f6af275c08ce73fe731af086207bb6137882f2593f69b2d7e4715cb13",
+   "before": "93e8063ee05fa2de3a64cce6a7913f93bdd64486656c90475cbbc59192e22ef9",
+   "edits": [
+    [
+     121,
+     122,
+     "  assert.equal(row.revision,'076');assert.equal(tank.annularThicknessMm,10);assert.equal(tank.pipeDensity,7850);\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/tests/sheets61.test.cjs": {
+   "after": "7949821566e809bdadc55de5a6ef13b6754db9f29f27bd993397bee972f0616b",
+   "before": "878757c2c00dc35682d9d16eb204c439736f5fa6cde397cba1828b88dd29872f",
+   "edits": [
+    [
+     12,
+     13,
+     "    assert.match(svg,/>076<\\/text>/);\n"
+    ]
+   ]
+  },
+  "build191/Tank_Engineer_App/tests/transfer66.test.cjs": {
+   "after": "49c6b5cdc3f1eaa80ecc68d193aeb94585a54ebb6c1bc718dc9bcaca98ffa468",
+   "before": "8b1f43096a62f1c4daf8beb55a1c1f05dae08c0eb5875409bef3ede25c9903bc",
+   "edits": [
+    [
+     22,
+     23,
+     " const engine=fs.readFileSync(path.join(__dirname,'../../../desktop191/common/freecad/geometry.py'),'utf8');\n"
+    ]
+   ]
+  },
+  "build191/android/AndroidManifest.xml": {
+   "after": "467b6de32d8db1957669c4b2ba9172dfa777fa900a52e259105f0055f66f3cfd",
+   "before": "49d83b783363f03102d1fa6224a3f5efdee62ca3e33b03a70c0628ddea9fa235",
+   "edits": [
+    [
+     0,
+     1,
+     "<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\" package=\"com.tasa.tankengineer\" android:versionCode=\"191\" android:versionName=\"191.076\">\n"
+    ]
+   ]
+  },
+  "build191/android/build-apk.sh": {
+   "after": "1e40de2952d51d4b200705c660e3f3887856bcbe124c04a86b1ead21e60f2fd1",
+   "exec": true,
+   "before": "acc00a32ff9767164d4180dd2ec55325f8a7032dd3bd4d5fbd88e3833e9ae5b0",
+   "edits": [
+    [
+     20,
+     24,
+     "\"$BUILD_TOOLS/apksigner\" sign --ks \"$SIGNING_KEY\" --ks-type PKCS12 --ks-key-alias tank-engineer-release --ks-pass env:KEYSTORE_PASSWORD --key-pass env:KEYSTORE_PASSWORD --out out/Tank_Engineer_Pro_Build_191_REV_076.apk out/aligned.apk\n\"$BUILD_TOOLS/apksigner\" verify --verbose --print-certs out/Tank_Engineer_Pro_Build_191_REV_076.apk\n\"$BUILD_TOOLS/zipalign\" -c -v 4 out/Tank_Engineer_Pro_Build_191_REV_076.apk | tail -1\n\"$BUILD_TOOLS/aapt2\" dump badging out/Tank_Engineer_Pro_Build_191_REV_076.apk | sed -n \"1,12p\"\n"
+    ]
+   ]
+  },
+  "build191/native-tests/test_study110.py": {
+   "after": "a593d4ef0f4a4936456c86564a36731e49b47724e61f2f7e60cc8d1b2d8e06a1",
+   "before": "75ce3d1ef9c8efb436548361f8664682602359491a72890544ec5c60ee1cff8d",
+   "edits": [
+    [
+     3,
+     4,
+     "sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'desktop191/common'))\n"
+    ]
+   ]
+  },
+  "build191/native-tests/test_worker.py": {
+   "after": "14ec7b398f4f22ee9ce31b9e17500d76b24cf2611723028150f2c10a2957ec9a",
+   "before": "da2c66ee38a418489df966f6f880545804174b29c0c1b0fd8a409f3fe9b16d5e",
+   "edits": [
+    [
+     15,
+     16,
+     "ENGINE = HERE.parents[2] / \"desktop191/common/freecad\"\n"
+    ],
+    [
+     68,
+     69,
+     "                                    stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=191)\n"
+    ]
+   ]
+  },
+  "desktop191/common/FREECAD_SETUP.txt": {
+   "after": "1ab43b2a320623def64cc43f3aec00ecfea1c38dbb6f013bb67925563c7b7bce",
+   "before": "06e684d21214c131c02034ad7cf63a62d884f44444e4f1db695b374166f7cd4d",
+   "edits": [
+    [
+     0,
+     1,
+     "TANK ENGINEER PRO   /   REVISION 076   /   LOCAL FREECAD\n"
+    ]
+   ]
+  },
+  "desktop191/common/README_DESKTOP.txt": {
+   "after": "bc9f715f4c6926ac0739b620474956bb689bae6018d27b0762c27a9f84fb4337",
+   "before": "ae6b643c4dfc1adafdf022b525bf50b46e703145fc2c53a03cb1d51b97c8b221",
+   "edits": [
+    [
+     2,
+     3,
+     "Build 191 adds provisional design inputs, linked references and live previews. Older scope documents describe earlier modules.\n"
+    ],
+    [
+     4,
+     5,
+     "TANK ENGINEER PRO  |  BUILD 191  |  REVISION 076\n"
+    ],
+    [
+     21,
+     22,
+     "Double-click START_HERE_WINDOWS_PC_REV076.cmd.\n"
+    ],
+    [
+     28,
+     29,
+     "Double-click START_HERE_APPLE_MAC_REV076.command in Finder.\n"
+    ],
+    [
+     36,
+     38,
+     "http://127.0.0.1:8751/index.html?rev=076\nCheck that the page shows Revision 076 before continuing. Use the same\n"
+    ]
+   ]
+  },
+  "desktop191/common/Start_Tank_Engineer.cmd": {
+   "after": "784b1de86adef560deb673fa6b0e7dabe2a2f83de16764e65f17892ae33e22b6",
+   "crlf": true,
+   "before": "12f3fae9556dbd71132c0ca5388e560ca2bea560134257b18be4261f83dcf3d6",
+   "edits": [
+    [
+     1,
+     2,
+     "echo TANK ENGINEER PRO - BUILD 191 / REVISION 076 / WINDOWS PC\n"
+    ]
+   ]
+  },
+  "desktop191/common/Start_Tank_Engineer.command": {
+   "after": "cedba9bbabf0d0ff008f03890934f2ceb74cd380220872c01ccf237f7c6513e1",
+   "exec": true,
+   "before": "89e626ca72bdd2deadfdc43ba9ebfaa1f5fa701dcbbfee7d6925928f44ad8895",
+   "edits": [
+    [
+     2,
+     3,
+     "printf \"\\nTANK ENGINEER PRO — BUILD 191 / REVISION 076 / APPLE MAC\\nIf an older server is running, use Ctrl+C in its Terminal first.\\nKeep this Terminal open while working. Use Ctrl+C to stop after saving.\\n\"\n"
+    ]
+   ]
+  },
+  "desktop191/common/desktop-server.cjs": {
+   "after": "67dcfc2910216bb0c9b77377aba0c431c2a19ae6658f2fc4774c10b76327942e",
+   "before": "0e0fd8d19264dd4fc995e642927d0253328a31d6d47f929886412961b8d42cbd",
+   "edits": [
+    [
+     1,
+     2,
+     "/* Tank Engineer Pro Build 191 Revision 076 local-only desktop launcher. No package dependencies. */\n"
+    ],
+    [
+     3,
+     4,
+     "const HOST='127.0.0.1',PORT=8751,BASE='http://'+HOST+':'+PORT,MARKER='Tank Engineer Pro Build 191 Revision 076 Desktop',ROOT=path.join(__dirname,'web');\n"
+    ],
+    [
+     9,
+     12,
+     "if(!files.has('/rev002.css') || !/Revision\\s+076/i.test(startPage))\n  throw Error('Build 191 Revision 076 web files are missing or outdated. Extract the complete ZIP to a new folder.');\nconst openBrowser=()=>{if(process.argv.includes('--no-browser'))return;const argv=process.platform==='win32'?['rundll32.exe','url.dll,FileProtocolHandler',BASE+'/index.html?rev=076']:process.platform==='darwin'?['open',BASE+'/index.html?rev=076']:['xdg-open',BASE+'/index.html?rev=076'];try{const child=spawn(argv[0],argv.slice(1),{stdio:'ignore',detached:true,windowsHide:true});child.on('error',()=>console.log('Open manually: '+BASE+'/index.html?rev=076'));child.unref()}catch{console.log('Open manually: '+BASE+'/index.html?rev=076')}};\n"
+    ],
+    [
+     45,
+     47,
+     "server.on('error',err=>{if(err.code!=='EADDRINUSE'){console.error(err.message);process.exitCode=1;return}const req=http.get(BASE+'/__tank_engineer_desktop',{timeout:2000},res=>{let body='';res.on('data',chunk=>{if(body.length<256)body+=chunk});res.on('end',()=>{if(res.statusCode===200&&body===MARKER){console.log('Tank Engineer is already running: '+BASE+'/index.html?rev=076');openBrowser()}else{console.error('Revision 076 NOT started: port 8751 is occupied. Stop the previous Tank Engineer Terminal or command window (Ctrl+C), then run this launcher again. Do not clear browser data.');process.exitCode=1}})});req.on('timeout',()=>req.destroy());req.on('error',()=>{console.error('Port 8751 is in use and could not be verified.');process.exitCode=1})});\nserver.listen(PORT,HOST,()=>{console.log(MARKER+'\\nOpen: '+BASE+'/index.html?rev=076\\nKeep this window open while using Tank Engineer. Press Ctrl+C to stop.');openBrowser()});\n"
+    ]
+   ]
+  },
+  "desktop191/common/desktop-server.ps1": {
+   "after": "70dd167f3568f99095c50449b260193dd1e6f46fcf7d06bbbed75da035f44716",
+   "before": "2109d2e401dc587b5f9c873574f6647f6a5b253d044bf6ad423ab9ff8999abdc",
+   "edits": [
+    [
+     0,
+     1,
+     "# Tank Engineer Pro Build 191 Revision 076 Desktop. Local TCP only; no administrator privileges needed.\n"
+    ],
+    [
+     3,
+     5,
+     "$url = 'http://127.0.0.1:8751/index.html?rev=076'\n$marker = 'Tank Engineer Pro Build 191 Revision 076 Desktop'\n"
+    ],
+    [
+     18,
+     20,
+     "if (-not $files.ContainsKey('/rev002.css') -or [IO.File]::ReadAllText($files['/index.html'].FullName) -notmatch 'Revision\\s+076') {\n throw 'Build 191 Revision 076 web files are missing or outdated. Extract the complete ZIP to a new folder.'\n"
+    ],
+    [
+     49,
+     50,
+     " Write-Error 'Revision 076 NOT started: port 8751 is occupied. Stop the previous Tank Engineer Terminal or command window (Ctrl+C), then run this launcher again. Do not clear browser data.'\n"
+    ]
+   ]
+  },
+  "desktop191/common/desktop-server.py": {
+   "after": "9489edda429b64b56d676b9d27854a0e652aeb75503f78206068a20a3e08a4f8",
+   "before": "d770a32d20b6de541f749477bc0fd17efc6bf95002d3b8aef7be920d603b1dbc",
+   "edits": [
+    [
+     1,
+     2,
+     "\"\"\"Tank Engineer Pro Build 191 Revision 076 local-only launcher; Python standard library.\"\"\"\n"
+    ],
+    [
+     5,
+     6,
+     "MARKER='Tank Engineer Pro Build 191 Revision 076 Desktop'\n"
+    ],
+    [
+     10,
+     12,
+     "if '/rev002.css' not in FILES or not re.search(r'Revision\\s+076',FILES['/index.html'][0].read_text(encoding='utf-8'),re.I):\n    sys.exit('Build 191 Revision 076 web files are missing or outdated. Extract the complete ZIP to a new folder.')\n"
+    ],
+    [
+     68,
+     69,
+     "    if '--no-browser' not in sys.argv: webbrowser.open(BASE+'/index.html?rev=076')\n"
+    ],
+    [
+     76,
+     77,
+     "        print('Tank Engineer is already running: '+BASE+'/index.html?rev=076')\n"
+    ],
+    [
+     78,
+     80,
+     "    sys.exit('Revision 076 NOT started: port 8751 is occupied. Stop the previous Tank Engineer Terminal or command window (Ctrl+C), then run this launcher again. Do not clear browser data.')\nprint(MARKER+'\\nOpen: '+BASE+'/index.html?rev=076\\nKeep this window open while using Tank Engineer. Press Ctrl+C to stop.',flush=True)\n"
+    ]
+   ]
+  },
+  "desktop191/common/freecad/geometry.py": {
+   "after": "2f27df48f7102fe0a3ff7ab51135bb52bbe4dbffc952546afae0e52e0f17fb6b",
+   "before": "68fd45813329b7f15d6876c774acb2d7530f3e0dc951f72c803840035de7ce78",
+   "edits": [
+    [
+     1,
+     2,
+     "# Tank Engineer Pro | Build 191 | Revision 076 | CONCEPT ONLY - NOT FOR CONSTRUCTION\n"
+    ],
+    [
+     46,
+     48,
+     "doc = App.newDocument('TankR076')\ndoc.Label = (SPEC['tag'] or 'Tank') + ' | R076 | CONCEPT ONLY'\n"
+    ],
+    [
+     65,
+     66,
+     "    obj.addProperty('App::PropertyString', key, 'R076 snapshot')\n"
+    ],
+    [
+     118,
+     119,
+     "root = group('Assembly', 'TANK  /  REV 076  /  PRELIMINARY')\n"
+    ],
+    [
+     577,
+     578,
+     "App.Console.PrintMessage('Revision 076  |  Concept assembly. Review each group before Save As or STEP export.\\n')\n"
+    ]
+   ]
+  },
+  "mac191/INSTALL_MAC.command": {
+   "after": "03642a6d9c204b1bab2ea23e8716b06bbefa6ebfa6f6a21ef055f9c684799ddb",
+   "exec": true,
+   "new": "#!/bin/bash\n# Tank Engineer Pro 191 / 076. macOS user setup. Compatible with Bash 3.2.\nset -eu\numask 077\ncd \"$(dirname \"$0\")\"\napk=Tank_Engineer_Pro_REV_076_ANDROID.apk\nplatform=$(uname -s)\n[ \"$platform\" = Darwin ] || { echo \"Run this installer on a Mac.\"; exit 1; }\n[ \"$(id -u)\" -ne 0 ] || { echo \"Use your normal Mac account to install this app.\"; exit 1; }\nlogin_python=$(command -v python3 || true)\nexport PATH=\"/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/opt/homebrew/bin:/opt/local/bin:$PATH\"\nunset NODE_OPTIONS NODE_PATH PYTHONPATH PYTHONHOME\nbase=\"$HOME/Library/Application Support/Tank Engineer Pro\"\ndest=\"$base/Build191\"\napp=\"$HOME/Applications/Tank Engineer Pro.app\"\ndomain=\"gui/$(id -u)\"\nowner=\"Tank Engineer Pro 191 • Revision 076\"\nprobe=http://127.0.0.1:8751/__tank_engineer_desktop\nmarker=\"Tank Engineer Pro Build 191 Revision 076 Desktop\"\nsha() { shasum -a 256 \"$1\" | awk '{print $1}'; }\nask() { printf '%s [y/N] ' \"$1\"; read -r ans && case \"$ans\" in y|Y|yes|Yes|YES) return 0;; *) return 1;; esac; }\ndie() { echo \"Setup stopped. $*\" >&2; exit 1; }\necho\necho \"$owner    |    Mac setup\"\necho \"Save your work. This installs for this account and keeps your browser data.\"\necho \"One local service will start on demand and run until stopped or you log out.\"\nexists() { [ -e \"$1\" ] || [ -L \"$1\" ]; }\nrevision() {\n    case \"$1\" in 159) echo 072;; 160) echo 073;; 180) echo 074;; 190) echo 075;; 191) echo 076;; *) return 1;; esac\n}\nknown_install() {\n    local dir=\"$base/Build$1\" rev\n    rev=$(revision \"$1\") || return 1\n    [ -d \"$dir\" ] && [ ! -L \"$dir\" ] && [ -f \"$dir/owner.txt\" ] && [ ! -L \"$dir/owner.txt\" ] &&\n        [ \"$(cat \"$dir/owner.txt\" 2>/dev/null)\" = \"Tank Engineer Pro $1 • Revision $rev\" ]\n}\n# Only replace a launcher if both the installed build and the actual compiled script match.\nlauncher_build() {\n    local folder=\"$1\" sub file hash n record\n    for sub in Contents Resources Scripts; do\n        [ -d \"$folder\" ] && [ ! -L \"$folder\" ] || return 1\n        folder=\"$folder/$sub\"\n    done\n    file=\"$folder/main.scpt\"\n    [ ! -L \"$folder\" ] && [ -f \"$file\" ] && [ ! -L \"$file\" ] || return 1\n    hash=$(sha \"$file\") || return 1\n    [ \"${#hash}\" -eq 64 ] || return 1\n    for n in 191 190 180 160 159; do\n        record=\"$base/Build$n/launcher.sha256\"\n        if known_install \"$n\" && [ -f \"$record\" ] && [ ! -L \"$record\" ] && [ \"$hash\" = \"$(cat \"$record\")\" ]; then\n            echo \"$n\"\n            return 0\n        fi\n    done\n    return 1\n}\necho \"[1/5] Checking the active server and the install folder\"\n[ -f \"$apk\" ] && [ -d App/freecad ] && [ -f App/desktop-server.py ] && [ -f App/desktop-server.cjs ] || die \"Extract the entire ZIP. Keep App and the Android APK beside this file.\"\n[ \"$(sha \"$apk\")\" = '@SHA@' ] || die \"The Android package did not match Build 191. Download a fresh full ZIP.\"\nif exists \"$dest\" && ! known_install 191; then\n    die \"An unverified data folder already uses $dest. No files have been replaced.\"\nfi\nreplacing=''\nif exists \"$app\"; then\n    if replacing=$(launcher_build \"$app\"); then\n        echo \"Verified Build $replacing. Setup will back up the previous launcher.\"\n    else\n        echo \"Leaving the existing application and shortcut in place. Installing a separate Build 191 launcher.\"\n        app=\"$HOME/Applications/Tank Engineer Pro 191.app\"\n        i=1\n        while exists \"$app\"; do\n            if [ \"$(launcher_build \"$app\" || true)\" = 191 ]; then replacing=191; break; fi\n            i=$((i+1))\n            app=\"$HOME/Applications/Tank Engineer Pro 191 ($i).app\"\n        done\n    fi\nfi\nlink=\"$HOME/Desktop/${app##*/}\"\nwhile status=$(curl -qfs --max-time 2 --noproxy '*' \"$probe\"); do\n    active=''\n    for n in 191 190 180 160 159; do\n        service=\"$domain/za.co.tasaprint.tankengineer.b$n\"\n        if [ \"$status\" = \"Tank Engineer Pro Build $n Revision $(revision \"$n\") Desktop\" ] &&\n           known_install \"$n\" && launchctl print \"$service\" >/dev/null 2>&1; then\n            active=\"$n\"\n            break\n        fi\n    done\n    if [ -n \"$active\" ]; then\n        echo \"Build $active is already running.\"\n        ask \"Save all jobs first. Stop the Build $active background service and continue?\" || die \"No files changed. Reopen the installer when ready.\"\n        launchctl bootout \"$service\" || die \"Unable to stop Build $active. Log out, sign in and retry.\"\n        for ((j=0;j<40;j++)); do\n            if ! curl -qfs --max-time 1 --noproxy '*' \"$probe\" >/dev/null; then break; fi\n            sleep .25\n        done\n        continue\n    elif [[ \"$status\" == \"Tank Engineer Pro Build \"* ]]; then\n        echo \"Save work and stop the running Tank Engineer server. Use its Stop app, Control-C in its server Terminal, or log out and sign in.\"\n    else\n        die \"A different program is using port 8751. Close it before installing.\"\n    fi\n    echo \"Press Return to check again when the old server has stopped.\"\n    read -r reply || exit 1\ndone\nif nc -z -w 1 127.0.0.1 8751 2>/dev/null; then die \"Port 8751 is busy. Save work and close the older program first.\"; fi\nmkdir -p \"$base\" \"$HOME/Applications\"\ntmp=$(mktemp -d \"$base/.setup191.XXXXXXXX\")\nstage=\"$tmp/Build191\"\nmkdir \"$stage\"\ntrap 'rm -rf \"$tmp\"' EXIT\necho \"[2/5] Preparing the verified offline application and API library\"\nunzip -q \"$apk\" 'assets/web/*' -d \"$tmp\"\nmv \"$tmp/assets/web\" \"$stage/web\"\n[ -f \"$stage/web/rev002.css\" ] && grep -iq 'revision[[:space:]]*076' \"$stage/web/index.html\" || die \"Web files are incomplete.\"\ncp App/desktop-server.cjs App/desktop-server.py App/study110.py \"$stage/\"\nmkdir \"$stage/freecad\"\ncp App/freecad/*.py App/freecad/*.cjs \"$stage/freecad/\"\ncp App/FREECAD_SETUP.txt \"$stage/\" 2>/dev/null || :\ncopy_config() {\n    if [ -f \"$1\" ] && [ ! -L \"$1\" ]; then cp \"$1\" \"$stage/freecad-path.txt\"; fi\n}\ncopy_config App/freecad-path.txt\nfor n in 159 160 180 190 \"$replacing\" 191; do\n    if [ -n \"$n\" ] && known_install \"$n\"; then copy_config \"$base/Build$n/freecad-path.txt\"; fi\ndone\necho \"$owner\" >\"$stage/owner.txt\"\necho \"[3/5] Finding a compatible local server runtime\"\nnodebin=''\npybin=''\ncheck_node() { [[ \"$1\" = /* ]] && [ -x \"$1\" ] && \"$1\" -e 'process.exit(+process.versions.node.split(\".\")[0]>=18?0:1)' >/dev/null 2>&1 && \"$1\" --check \"$stage/desktop-server.cjs\" >/dev/null 2>&1; }\ncheck_python() { [[ \"$1\" = /* ]] && [ -x \"$1\" ] && \"$1\" -I -B -c 'import http.server,sys,pathlib;assert sys.version_info >= (3,8);[compile(pathlib.Path(f).read_bytes(),f,\"exec\") for f in sys.argv[1:]]' \"$stage/desktop-server.py\" \"$stage/study110.py\" >/dev/null 2>&1; }\nfor p in \"$(command -v node || true)\" /usr/local/bin/node /opt/homebrew/bin/node /opt/local/bin/node \"$HOME\"/.nvm/versions/node/*/bin/node \"$HOME\"/.volta/bin/node \"$base/runtime-22.23.2/bin/node\"; do\n    if check_node \"$p\"; then nodebin=\"$p\"; break; fi\ndone\nfor p in /Library/Frameworks/Python.framework/Versions/Current/bin/python3 /opt/homebrew/bin/python3 /usr/local/bin/python3 /opt/local/bin/python3 \"$login_python\" \"$(command -v python3 || true)\" /Applications/FreeCAD.app/Contents/Resources/bin/python3; do\n    [ \"$p\" != /usr/bin/python3 ] || xcode-select -p >/dev/null 2>&1 || continue\n    if check_python \"$p\"; then pybin=\"$p\"; break; fi\ndone\nif [ -z \"$nodebin$pybin\" ]; then\n    major=$(sw_vers -productVersion | cut -d. -f1)\n    if [ \"$major\" -ge 11 ]; then\n        ask \"No runtime found. Download a verified private Node.js 22.23.2 runtime from nodejs.org for this account?\" || die \"Install Node 18+ or Python 3.8+ and rerun setup.\"\n        case \"$(uname -m)\" in\n            arm64) arch=arm64; pin=61130f394c1630d211dd50aecc4353d379480f36d3ac913cd85dbba1aed585c6 ;;\n            x86_64) arch=x64; pin=58e99022c2ff89395576cc7fd4d98cea24bb68081475d5f88b801ee8729fb026 ;;\n            *) die \"Unsupported Mac processor.\" ;;\n        esac\n        bundle=\"node-v22.23.2-darwin-$arch\"\n        curl -qfL --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 600 --retry 2 -o \"$tmp/node.tgz\" \"https://nodejs.org/dist/v22.23.2/$bundle.tar.gz\" || die \"Cannot download Node. Check your connection, or install Python 3 and retry.\"\n        [ \"$(sha \"$tmp/node.tgz\")\" = \"$pin\" ] || die \"Node download hash mismatch. No runtime was installed.\"\n        tar -xzf \"$tmp/node.tgz\" -C \"$tmp\" \"$bundle/bin/node\" \"$bundle/LICENSE\"\n        check_node \"$tmp/$bundle/bin/node\" || die \"This Node release cannot run on your Mac. Install Python 3 and retry.\"\n        nodebin=\"$base/runtime-22.23.2/bin/node\"\n        [ ! -e \"$base/runtime-22.23.2\" ] || die \"Move the damaged runtime-22.23.2 folder aside and reinstall.\"\n        mv \"$tmp/$bundle\" \"$base/runtime-22.23.2\"\n    else\n        ask \"No runtime found. Download and open the signed Python 3.14.7 installer for macOS 10.15+ from python.org? It may request administrator approval.\" || die \"Install a compatible Python 3 and rerun setup.\"\n        curl -qfL --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 600 --retry 2 -o \"$tmp/python.pkg\" 'https://www.python.org/ftp/python/3.14.7/python-3.14.7-macos11.pkg' || die \"Unable to download Python. Check your connection and retry.\"\n        [ \"$(sha \"$tmp/python.pkg\")\" = 70c5239ad2d62925d2947e46921d0ddd3d35be3d2f0a2d50db33da507dbcb419 ] && pkgutil --check-signature \"$tmp/python.pkg\" || die \"Python package verification failed.\"\n        open \"$tmp/python.pkg\"\n        echo \"Finish the Python installation, then press Return here.\"\n        read -r reply || exit 1\n        pybin=/Library/Frameworks/Python.framework/Versions/3.14/bin/python3\n        check_python \"$pybin\" || die \"Python setup did not finish. Rerun this installer when ready.\"\n    fi\nfi\nprintf '%s\\n' \"$nodebin\" >\"$stage/node.path\"\nprintf '%s\\n' \"$pybin\" >\"$stage/python.path\"\necho \"Selected runtime: ${nodebin:-$pybin}\"\necho \"[4/5] Building the application and the on-demand user service\"\ncat >\"$stage/control.sh\" <<'CONTROL'\n#!/bin/bash\nset -eu\numask 077\nexport PATH=\"/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/opt/homebrew/bin:/opt/local/bin\"\nunset NODE_OPTIONS NODE_PATH PYTHONPATH PYTHONHOME\ncd \"$(dirname \"$0\")\"\nlabel=za.co.tasaprint.tankengineer.b191\ndomain=\"gui/$(id -u)\"\ntarget=\"$domain/$label\"\nurl=http://127.0.0.1:8751\nmarker=\"Tank Engineer Pro Build 191 Revision 076 Desktop\"\ndie() { echo \"$*\" >&2; exit 1; }\nprobe() { curl -qfs --max-time 1 --noproxy '*' \"$url/__tank_engineer_desktop\"; }\nready() {\n    value=$(probe) || return 1\n    if [ \"$value\" != \"$marker\" ]; then\n        die \"Port 8751 is occupied. Save work and close any older Tank Engineer server before reopening this app.\"\n    fi\n    curl -qfsI --max-time 2 --noproxy '*' \"$url/index.html?rev=076\" >/dev/null\n}\ncase \"$1\" in\n    serve)\n        exec >>\"$PWD/service.log\" 2>&1\n        n=$(cat node.path)\n        p=$(cat python.path)\n        if [ -x \"$p\" ]; then export TANK_PYTHON=\"$p\"; fi\n        if [ -x \"$n\" ]; then exec \"$n\" desktop-server.cjs --no-browser; fi\n        if [ -x \"$p\" ]; then exec \"$p\" -B desktop-server.py --no-browser; fi\n        die \"Runtime moved or removed. Rerun INSTALL_MAC.command.\"\n        ;;\n    stop)\n        if launchctl print \"$target\" >/dev/null 2>&1; then\n            launchctl bootout \"$target\" || die \"The app service could not stop. Save work and log out to stop this user session.\"\n        fi\n        ;;\n    open)\n        if ! ready; then\n            if ! launchctl print \"$target\" >/dev/null 2>&1; then\n                launchctl bootstrap \"$domain\" \"$PWD/$label.plist\" || launchctl print \"$target\" >/dev/null 2>&1 || die \"Unable to register the Tank Engineer user service. Check your Mac background item settings.\"\n            fi\n            launchctl kickstart \"$target\" || die \"Unable to start the Tank Engineer user service.\"\n            for ((i=0;i<60;i++)); do\n                if ready; then break; fi\n                sleep 0.25\n            done\n            ready || die \"Server unavailable. Check port 8751 and $PWD/service.log. If your runtime moved, rerun INSTALL_MAC.command.\"\n        fi\n        open \"$url/index.html?rev=076\" || die \"Open $url/index.html?rev=076 in your usual browser.\"\n        ;;\n    *) die \"Use open, stop or serve.\" ;;\nesac\nCONTROL\n/bin/bash -n \"$stage/control.sh\"\nescaped=$(printf '%s' \"$dest\" | sed 's/\\&/\\&amp;/g;s/</\\&lt;/g;s/>/\\&gt;/g')\nlabel=za.co.tasaprint.tankengineer.b191\ncat >\"$stage/$label.plist\" <<PLIST\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\"><dict>\n<key>Label</key><string>$label</string>\n<key>ProgramArguments</key><array>\n<string>/bin/bash</string><string>$escaped/control.sh</string><string>serve</string>\n</array>\n<key>RunAtLoad</key><false/>\n<key>KeepAlive</key><false/>\n</dict></plist>\nPLIST\nplutil -lint \"$stage/$label.plist\"\nosacompile -o \"$tmp/Tank Engineer Pro.app\" <<'LAUNCH'\non run\n    try\n        set helper to (POSIX path of (path to home folder)) & \"Library/Application Support/Tank Engineer Pro/Build191/control.sh\"\n        do shell script \"/bin/bash \" & quoted form of helper & \" open\"\n    on error detail\n        display alert \"Tank Engineer Pro\" message detail as critical\n    end try\nend run\nLAUNCH\nosacompile -o \"$stage/Stop Tank Engineer Pro.app\" <<'STOP'\non run\n    display dialog \"Save all projects before stopping the local server. Any active calculations could be interrupted.\" buttons {\"Cancel\", \"Stop server\"} default button \"Cancel\" with title \"Tank Engineer Pro\"\n    try\n        set helper to (POSIX path of (path to home folder)) & \"Library/Application Support/Tank Engineer Pro/Build191/control.sh\"\n        do shell script \"/bin/bash \" & quoted form of helper & \" stop\"\n    on error detail\n        display alert \"Tank Engineer Pro\" message detail as critical\n    end try\nend run\nSTOP\n[ -f \"$tmp/Tank Engineer Pro.app/Contents/Resources/Scripts/main.scpt\" ] || die \"Could not create the application.\"\n# Give the launcher the existing app logo where Mac icon tools are available.\n# Keep the unmodified compiled app if icon generation or local signing fails.\nbranded=\"$tmp/Icon/Tank Engineer Pro.app\"\nmake_icon() {\n    [ -x /usr/bin/iconutil ] && [ -x /usr/bin/sips ] && [ -x /usr/bin/codesign ] && xcode-select -p >/dev/null 2>&1 || return 1\n    [ -f \"$stage/web/icon-512.png\" ] && [ -f \"$tmp/Tank Engineer Pro.app/Contents/Resources/applet.icns\" ] || return 1\n    local i size icons=\"$tmp/Tank.iconset\"\n    mkdir \"$icons\" \"$tmp/Icon\" || return 1\n    for i in 16 32 128 256 512; do\n        size=\"$i\"x\"$i\"\n        /usr/bin/sips -z \"$i\" \"$i\" \"$stage/web/icon-512.png\" --out \"$icons/icon_$size.png\" >/dev/null 2>&1 || return 1\n        /usr/bin/sips -z \"$((2*i))\" \"$((2*i))\" \"$stage/web/icon-512.png\" --out \"$icons/icon_$size@2x.png\" >/dev/null 2>&1 || return 1\n    done\n    /usr/bin/ditto \"$tmp/Tank Engineer Pro.app\" \"$branded\" &&\n        /usr/bin/iconutil -c icns -o \"$tmp/Tank.icns\" \"$icons\" &&\n        cp \"$tmp/Tank.icns\" \"$branded/Contents/Resources/applet.icns\" &&\n        /usr/bin/codesign --force --sign - \"$branded\" &&\n        /usr/bin/codesign --verify --strict \"$branded\"\n}\nlauncher=\"$tmp/Tank Engineer Pro.app\"\nif make_icon >/dev/null 2>&1; then launcher=$branded; fi\nsha \"$launcher/Contents/Resources/Scripts/main.scpt\" >\"$stage/launcher.sha256\"\necho \"[5/5] Installing and opening Tank Engineer Pro\"\n# Validate again after any interactive setup. Never run an existing installation's helpers.\nif [ -n \"$replacing\" ]; then\n    [ \"$(launcher_build \"$app\" || true)\" = \"$replacing\" ] || die \"The launcher changed during setup. Reopen the installer.\"\nelif exists \"$app\"; then\n    die \"A new application appeared at $app during setup. Reopen the installer.\"\nfi\nif exists \"$dest\"; then\n    known_install 191 || die \"Build191 changed during setup. No files have been replaced.\"\n    if launchctl print \"$domain/$label\" >/dev/null 2>&1; then\n        die \"The Build 191 service is registered. Stop it using Stop Tank Engineer Pro or log out, then retry.\"\n    fi\nfi\nbackup=''\nif exists \"$dest\" || [ -n \"$replacing\" ]; then\n    backup=$(mktemp -d \"$base/previous${replacing:-191}.XXXXXXXX\")\n    echo \"Backup location: $backup\"\nfi\n# If either move fails, restore the original launcher and data before leaving setup.\nrollback() {\n    local rc=$?\n    trap - EXIT\n    set +e\n    if [ ! -d \"$stage\" ] && [ -d \"$dest\" ] && [ -d \"$launcher\" ]; then\n        mv \"$dest\" \"$tmp/uninstalled191\"\n    fi\n    if [ -n \"$backup\" ]; then\n        if [ -d \"$backup/Build191\" ] && ! exists \"$dest\"; then mv \"$backup/Build191\" \"$dest\"; fi\n        if [ -d \"$backup/${app##*/}\" ] && ! exists \"$app\"; then mv \"$backup/${app##*/}\" \"$app\"; fi\n    fi\n    echo \"Setup interrupted. Previous files were restored where possible. Check the backup location shown above.\" >&2\n    rm -rf \"$tmp\"\n    exit \"$rc\"\n}\ntrap rollback EXIT\nif exists \"$dest\"; then mv \"$dest\" \"$backup/Build191\"; fi\nif [ -n \"$replacing\" ]; then mv \"$app\" \"$backup/${app##*/}\"; fi\nmv \"$stage\" \"$dest\"\nmv \"$launcher\" \"$app\"\ntrap 'rm -rf \"$tmp\"' EXIT\nif [ -d \"$HOME/Desktop\" ] && ! exists \"$link\"; then\n    ln -s \"$app\" \"$link\" || echo \"Desktop unavailable. Use the copy in your Applications folder.\"\nfi\necho \"Installed at $app\"\nif [ -L \"$link\" ] && [ \"$(readlink \"$link\")\" = \"$app\" ]; then\n    echo \"Next time, double-click ${app##*/} on your Desktop.\"\nelse\n    echo \"Next time, open $app from your Applications folder.\"\nfi\necho \"The local server runs in the background.\"\necho \"Use your previous browser and profile for saved work. You can close this installer.\"\necho \"To stop the service, open Stop Tank Engineer Pro in $dest or log out.\"\nopen \"$app\" || die \"Installed. Double-click the app in your Applications folder to start.\"\n"
+  },
+  "mac191/test/legacy_paths.py": {
+   "after": "63401bc0b4e79997465a5ab6d5cb7cb67fb566e99e1d4f0d821043aab2b83720",
+   "new": "\"\"\"Run real 159/160 -> 191 Mac installers and desktop servers on Linux.\n\nOnly the Apple commands are simulated. Use the delivered APKs, source setup\nscripts and desktop payloads, with a temporary home and private loopback port.\nRun with python3 mac191/test/legacy_paths.py from the development workspace.\n\"\"\"\nimport hashlib\nimport os\nfrom pathlib import Path\nimport shutil\nimport signal\nimport socket\nimport subprocess\nimport tempfile\nimport unittest\nfrom urllib.request import urlopen\n\n\nROOT = Path(__file__).resolve().parents[2]\nREVS = {159: '072', 160: '073', 180: '074', 190: '075', 191: '076'}\nAPP = 'Tank Engineer Pro.app'\nALT = 'Tank Engineer Pro 191.app'\nSCRIPT = 'Contents/Resources/Scripts/main.scpt'\nSHIMS = {\n    'uname': 'if [ \"$1\" = -m ]; then echo x86_64; else echo Darwin; fi',\n    'sw_vers': 'echo 13.6.0',\n    'open': 'echo \"$1\" >> \"$HOME/open.log\"',\n    'plutil': 'python3 -c \"import plistlib,sys; plistlib.load(open(sys.argv[1], \\'rb\\'))\" \"$2\"',\n    'nc': '''python3 -c 'import socket,sys\nwith socket.socket() as sock:\n    sock.settimeout(1)\n    sys.exit(int(sock.connect_ex((sys.argv[-2], int(sys.argv[-1]))) != 0))' \"$@\"''',\n    'osacompile': '''mkdir -p \"$2/Contents/Resources/Scripts\"\n        cat > \"$2/Contents/Resources/Scripts/main.scpt\"''',\n    'mv': '''if [[ \"${FAIL_COMMIT:-}\" = 1 && \"$1\" = */.setup191.*/\"Tank Engineer Pro.app\" &&\n                    \"$2\" = \"$HOME/Applications/Tank Engineer Pro.app\" ]]; then\n            echo 'Injected launcher move failure' >&2\n            exit 1\n        fi\n        exec /bin/mv \"$@\"''',\n    'launchctl': '''set -eu\n        state=\"$HOME/${2##*/}\"\n        case \"$1\" in\n            print) test -f \"$state.registered\";;\n            bootstrap) test -f \"$3\" && touch \"$HOME/$(basename \"$3\" .plist).registered\";;\n            kickstart)\n                test -f \"$state.registered\"\n                /bin/bash control.sh serve </dev/null >/dev/null 2>&1 &\n                echo \"$!\" > \"$state.pid\";;\n            bootout)\n                test -f \"$state.registered\"\n                kill \"$(cat \"$state.pid\")\"\n                rm \"$state.pid\" \"$state.registered\";;\n            *) exit 1;;\n        esac''',\n}\n\n\nclass LegacyPaths(unittest.TestCase):\n    @classmethod\n    def setUpClass(cls):\n        cls.workspace = tempfile.TemporaryDirectory()\n        cls.addClassCleanup(cls.workspace.cleanup)\n        root = Path(cls.workspace.name)\n        cls.fake = root / 'shims'\n        cls.fake.mkdir()\n        for name, source in SHIMS.items():\n            shim = cls.fake / name\n            shim.write_text('#!/bin/bash\\n' + source + '\\n')\n            shim.chmod(0o700)\n        with socket.socket() as sock:\n            sock.bind(('127.0.0.1', 0))\n            port = str(sock.getsockname()[1])\n        cls.probe = f'http://127.0.0.1:{port}/__tank_engineer_desktop'\n        cls.installers = {}\n        for build, rev in REVS.items():\n            dist = root / f\"Build {build}'s ZIP\"\n            dist.mkdir()\n            apk = ROOT / f'delivery{build}/Tank_Engineer_Pro_REV_{rev}_ANDROID.apk'\n            digest = hashlib.sha256(apk.read_bytes()).hexdigest()\n            (dist / apk.name).symlink_to(apk)\n            shutil.copytree(ROOT / f'desktop{build}/common', dist / 'App')\n            for server in (dist / 'App').glob('desktop-server.*'):\n                server.write_text(server.read_text().replace('8751', port))\n            source = (ROOT / f'mac{build}/INSTALL_MAC.command').read_text()\n            installer = dist / 'INSTALL_MAC.command'\n            installer.write_text(source.replace('@SHA@', digest).replace('8751', port)\n                                 .replace('export PATH=\"', 'export PATH=\"$FAKE:'))\n            cls.installers[build] = installer\n\n    def setUp(self):\n        tmp = tempfile.TemporaryDirectory()\n        self.addCleanup(tmp.cleanup)\n        self.home = Path(tmp.name) / \"QA's local & private <home>\"\n        self.addCleanup(self.stop_servers)\n        self.env = dict(os.environ, HOME=str(self.home), FAKE=str(self.fake),\n                        PATH=f\"{self.fake}:{os.environ['PATH']}\")\n        self.base = self.home / 'Library/Application Support/Tank Engineer Pro'\n        self.new = self.base / 'Build191'\n        self.app = self.home / 'Applications' / APP\n        self.shortcut = self.home / 'Desktop' / APP\n        self.shortcut.parent.mkdir(parents=True)\n\n    def stop_servers(self):\n        for pid in self.home.glob('za.co.tasaprint.tankengineer.b*.pid'):\n            try:\n                os.kill(int(pid.read_text()), signal.SIGTERM)\n            except ProcessLookupError:\n                pass\n\n    def shell(self, *args, answer='', success=True):\n        proc = subprocess.run(['/bin/bash', *args], env=self.env, input=answer,\n                              capture_output=True, text=True, timeout=35)\n        self.assertEqual(proc.returncode == 0, success, proc.stdout + proc.stderr)\n        if success and not answer:\n            self.assertNotIn('[y/N]', proc.stdout)\n        return proc.stdout\n\n    def assert_server(self, build):\n        with urlopen(self.probe, timeout=3) as reply:\n            self.assertEqual(reply.read().decode(),\n                             f'Tank Engineer Pro Build {build} Revision {REVS[build]} Desktop')\n\n    def verify_new(self, name):\n        path = self.app.with_name(name)\n        self.assertEqual((self.home / 'open.log').read_text().splitlines()[-1], str(path))\n        self.assertEqual(self.shortcut.with_name(name).resolve(strict=True), path)\n        self.assertIn('Build191/control.sh', (path / SCRIPT).read_text())\n        self.assertEqual(hashlib.sha256((path / SCRIPT).read_bytes()).hexdigest(),\n                         (self.new / 'launcher.sha256').read_text().strip())\n        self.shell(self.new / 'control.sh', 'open')\n        self.assert_server(191)\n        self.shell(self.new / 'control.sh', 'stop')\n\n    def upgrade(self, build, active=False):\n        self.shell(self.installers[build])\n        old = self.base / f'Build{build}'\n        saved = (self.app / SCRIPT).read_bytes()\n        self.assertIn(f'Build{build}/control.sh'.encode(), saved)\n        self.assertEqual(self.shortcut.resolve(strict=True), self.app)\n        shortcut_inode = self.shortcut.lstat().st_ino\n        (old / 'freecad-path.txt').write_text('My FreeCAD')\n        if active:\n            self.shell(old / 'control.sh', 'open')\n            self.assert_server(build)\n            self.shell(self.installers[191], answer='n\\n', success=False)\n            self.assert_server(build)\n            self.assertFalse(self.new.exists())\n            self.assertEqual((self.app / SCRIPT).read_bytes(), saved)\n        reply = self.shell(self.installers[191], answer='y\\n' if active else '')\n        if active:\n            self.assertIn('[y/N]', reply)\n            self.assertFalse(list(self.home.glob('*.registered')))\n        backups = list(self.base.glob(f'previous{build}.*/{APP}'))\n        self.assertEqual(len(backups), 1)\n        self.assertEqual((backups[0] / SCRIPT).read_bytes(), saved)\n        self.assertTrue((old / 'control.sh').is_file())\n        self.assertEqual((self.new / 'freecad-path.txt').read_text(), 'My FreeCAD')\n        self.assertEqual(self.shortcut.lstat().st_ino, shortcut_inode)\n        self.verify_new(APP)\n\n    def test_direct_159(self):\n        self.upgrade(159)\n\n    def test_direct_190(self):\n        self.upgrade(190)\n\n    def test_direct_180(self):\n        self.upgrade(180)\n\n    def test_direct_160(self):\n        self.upgrade(160)\n\n    def test_159_then_160_then_191(self):\n        self.shell(self.installers[159])\n        (self.base / 'Build159/freecad-path.txt').write_text('Old CAD location')\n        self.upgrade(160)\n        self.assertEqual((self.base / 'Build159/freecad-path.txt').read_text(), 'Old CAD location')\n        self.assertEqual(len(list(self.base.glob(f'previous159.*/{APP}'))), 1)\n\n    def test_running_159(self):\n        self.upgrade(159, active=True)\n\n    def test_running_160(self):\n        self.upgrade(160, active=True)\n\n    def fallback(self):\n        original = (self.app / SCRIPT).read_bytes()\n        app_inode = self.app.lstat().st_ino\n        shortcut_inode = self.shortcut.lstat().st_ino\n        for _ in range(2):  # A reinstall must recognise its own alternate path.\n            self.shell(self.installers[191])\n            self.assertEqual(self.app.lstat().st_ino, app_inode)\n            self.assertEqual((self.app / SCRIPT).read_bytes(), original)\n            self.assertEqual(self.shortcut.lstat().st_ino, shortcut_inode)\n            self.assertEqual(self.shortcut.resolve(strict=True), self.app)\n            self.verify_new(ALT)\n\n    def test_foreign_launcher(self):\n        (self.app / SCRIPT).parent.mkdir(parents=True)\n        (self.app / SCRIPT).write_bytes(b'unrelated launcher')\n        self.shortcut.symlink_to(self.app)\n        self.fallback()\n\n    def test_mismatched_hash(self):\n        self.shell(self.installers[160])\n        (self.app / SCRIPT).write_bytes(b'modified script')\n        self.fallback()\n\n    def test_symlink_to_foreign_app(self):\n        target = self.home / 'unrelated.app'\n        (target / SCRIPT).parent.mkdir(parents=True)\n        (target / SCRIPT).write_bytes(b'unrelated script')\n        self.app.parent.mkdir()\n        self.app.symlink_to(target)\n        self.shortcut.symlink_to(self.app)\n        self.shell(self.installers[191])\n        self.assertTrue(self.app.is_symlink())\n        self.assertEqual(self.shortcut.resolve(strict=True), target)\n        self.assertEqual((target / SCRIPT).read_bytes(), b'unrelated script')\n        self.verify_new(ALT)\n\n    def test_rollback_after_launcher_move_failure(self):\n        self.shell(self.installers[191])\n        script = (self.app / SCRIPT).read_bytes()\n        (self.new / 'previous.txt').write_text('local data')\n        self.env['FAIL_COMMIT'] = '1'\n        reply = self.shell(self.installers[191], success=False)\n        self.assertIn('[5/5]', reply)\n        self.assertEqual((self.app / SCRIPT).read_bytes(), script)\n        self.assertEqual((self.new / 'previous.txt').read_text(), 'local data')\n        self.verify_new(APP)\n\n    def test_two_occupied_names(self):\n        paths = [self.app, self.app.with_name(ALT)]\n        for path in paths:\n            path.mkdir(parents=True)\n            (path / 'owned.txt').write_text(path.name)\n        self.shell(self.installers[191])\n        self.verify_new('Tank Engineer Pro 191 (2).app')\n        for path in paths:\n            self.assertEqual((path / 'owned.txt').read_text(), path.name)\n            self.assertEqual(list(path.iterdir()), [path / 'owned.txt'])\n\n\nif __name__ == '__main__':\n    unittest.main(verbosity=2)\n"
+  },
+  "mac191/test/mac160.py": {
+   "after": "c659e2e4c5eb5d6be9c1a343439dc2cfdda3f579bc290904aff11039a8a83bd4",
+   "new": "\"\"\"Exercise Mac setup control flow on Linux with Apple OS commands simulated. No actual app build/signing.\"\"\"\nfrom pathlib import Path\nimport hashlib, os, plistlib, shutil, socket, subprocess, tarfile, tempfile, time, zipfile\nfrom urllib.request import urlopen\nscript = Path(__file__).resolve().parents[1] / 'INSTALL_MAC.command'\nroot = Path.cwd()\ndesktop = root / 'desktop191/common'\nweb = root / 'build191/Tank_Engineer_App'\nfull = next((root / 'delivery191').glob('*.apk'), None)\nwith tempfile.TemporaryDirectory() as td:\n    td=Path(td)\n    home=td/\"QA's T & <development> home\"\n    (home/'Desktop').mkdir(parents=True)\n    fake=td/'fake'\n    fake.mkdir()\n    env=dict(os.environ,PATH=str(fake)+':'+os.environ['PATH'],HOME=str(home),FAKE=str(fake))\n    with socket.socket() as s:\n        s.bind(('127.0.0.1',0))\n        port=s.getsockname()[1]\n    path=f'http://127.0.0.1:{port}/__tank_engineer_desktop'\n    dist=td/\"build 191's test\"\n    dist.mkdir()\n    shutil.copytree(desktop,dist/'App')\n    for f in (dist/'App').glob('desktop-server.*'):\n        f.write_text(f.read_text().replace('8751',str(port)))\n    apk=dist/'Tank_Engineer_Pro_REV_076_ANDROID.apk'\n    if full:\n        shutil.copyfile(full,apk)\n    else:\n        with zipfile.ZipFile(apk,'w',zipfile.ZIP_DEFLATED) as z:\n            for f in web.rglob('*'):\n                if f.is_file() and 'tests' not in f.parts:\n                    z.write(f,'assets/web/'+str(f.relative_to(web)))\n    digest=hashlib.sha256(apk.read_bytes()).hexdigest()\n    inst=dist/'INSTALL_MAC.command'\n    inst.write_text(script.read_text().replace('@SHA@',digest).replace('export PATH=\"','export PATH=\"$FAKE:').replace('8751',str(port)))\n    for cmd,code in {'uname':'if [ \"$1\" = -m ]; then echo x86_64; else echo Darwin; fi','sw_vers':'echo 13.6.0','open':'echo \"$1\" >> \"$HOME/open.log\"','plutil':'exit 0','nc':'exit 1',\n               'osacompile':'mkdir -p \"$2/Contents/Resources/Scripts\";cat >\"$2/Contents/Resources/Scripts/main.scpt\"',\n               'launchctl':'''case \"$1\" in\n                print) test -f \"$HOME/active\";;\n                bootstrap) test -f \"$3\" && touch \"$HOME/active\";;\n                kickstart) echo start >>\"$HOME/starts\"; /bin/bash control.sh serve </dev/null >/dev/null 2>&1 & echo \"$!\" > \"$HOME/pid\";;\n                bootout) kill \"$(cat \"$HOME/pid\")\"; rm \"$HOME/active\";;\n                *) exit 1;; esac''',\n          }.items():\n        target=fake/cmd\n        target.write_text('#!/bin/bash\\n'+code+'\\n')\n        target.chmod(0o700)\n    def run(*a,ok=True,answer=''):\n        p=subprocess.run(['/bin/bash',*a],capture_output=True,text=True,env=env,input=answer,timeout=30)\n        if (p.returncode==0)!=ok: raise RuntimeError((p.returncode,p.stdout,p.stderr,(base/'service.log').read_text() if (base/'service.log').is_file() else 'no log',(base/'python.path').read_text() if (base/'python.path').is_file() else 'no py'))\n        return p\n    base=home/'Library/Application Support/Tank Engineer Pro/Build191'\n    ctl=base/'control.sh'\n    try:\n        run(inst)\n        assert (home/'Desktop/Tank Engineer Pro.app').resolve()==home/'Applications/Tank Engineer Pro.app'\n        with open(next(base.glob('*.plist')),'rb') as fp:\n            config=plistlib.load(fp)\n        assert config['ProgramArguments']==['/bin/bash',str(ctl),'serve']\n        assert not config['RunAtLoad'] and not config['KeepAlive']\n        run(ctl,'open')\n        run(ctl,'open')\n        assert (home/'starts').read_text().count('start')==1\n        assert (home/'open.log').read_text().count('index.html?rev=076')==2\n        assert urlopen(path).read()==b'Tank Engineer Pro Build 191 Revision 076 Desktop'\n        print('PASS app path, XML, verified payload, background launch, reuse, Node or Python health')\n        assert 'already running' in run(inst,ok=False).stdout\n        run(ctl,'stop')\n        time.sleep(.8)\n        (base/'freecad-path.txt').write_text('Test path')\n        run(inst)\n        assert (base/'freecad-path.txt').read_text()=='Test path'\n        (base/'node.path').write_text('')\n        run(ctl,'open')\n        assert urlopen(path).read()==b'Tank Engineer Pro Build 191 Revision 076 Desktop'\n        run(ctl,'stop')\n        time.sleep(.8)\n        print('PASS same build conflict, stop, reinstall, settings preserved, Python server')\n        # Simulate a genuine earlier installation, with its web marker and launchd job active.\n        previous=base.with_name(\"Build160\")\n        base.rename(previous)\n        oldplist=next(previous.glob('*.plist'));oldplist.rename(str(oldplist).replace('b191','b160'))\n        (previous/'owner.txt').write_text('Tank Engineer Pro 160 • Revision 073')\n        for f in [previous/'desktop-server.py',previous/'web/index.html',previous/'control.sh']:\n            f.write_text(f.read_text().replace('Build 191','Build 160').replace('076','073').replace('b191','b160'))\n        run(previous/'control.sh','open')\n        assert urlopen(path).read()==b'Tank Engineer Pro Build 160 Revision 073 Desktop'\n        run(inst,answer='n\\n',ok=False)\n        assert urlopen(path).read().startswith(b'Tank Engineer Pro Build 160')\n        run(inst,answer='y\\n')\n        assert previous.exists() and (base/'freecad-path.txt').read_text()=='Test path'\n        assert list(base.parent.glob('previous160.*/Tank Engineer Pro.app'))\n        run(ctl,'open')\n        assert urlopen(path).read()==b'Tank Engineer Pro Build 191 Revision 076 Desktop'\n        run(ctl,'stop')\n        time.sleep(.8)\n        print('PASS running Build 160 migration, refusal, backup and restart')\n        # Force the missing-runtime branch. Replace only the test download and checksum.\n        fixture=fake/'fixture'\n        member='node-v22.23.2-darwin-x64'\n        with tarfile.open(fixture,'w:gz') as tar:\n            stub=fake/'fake-node'\n            stub.write_text('#!/bin/bash\\nexit 0\\n')\n            stub.chmod(0o700)\n            tar.add(stub,arcname=member+'/bin/node')\n            tar.add(stub,arcname=member+'/LICENSE')\n        curl=fake/'curl'\n        curl.write_text(\"\"\"#!/bin/bash\ncase \"$*\" in\n    *'https://nodejs.org/'*) while [ \"$1\" != -o ]; do shift; done; cp \"$FAKE/fixture\" \"$2\";;\n    *) exec /usr/bin/curl \"$@\";;\nesac\n\"\"\")\n        curl.chmod(0o700)\n        assert Path('/usr/bin/curl').is_file()\n        forced=inst.read_text().replace('if check_node \"$p\";','if false;').replace('if check_python \"$p\";','if false;')\n        inst.write_text(forced)\n        assert 'hash mismatch' in run(inst,ok=False,answer='y\\n').stderr\n        forced=forced.replace('58e99022c2ff89395576cc7fd4d98cea24bb68081475d5f88b801ee8729fb026',hashlib.sha256(fixture.read_bytes()).hexdigest())\n        inst.write_text(forced)\n        run(inst,answer='y\\n')\n        assert Path((base/'node.path').read_text().strip()).is_file()\n        print('PASS simulated runtime provisioning, checksum rejection + fresh hash installation')\n        with apk.open('ab') as f:f.write(b'damaged')\n        assert 'did not match' in run(inst,ok=False).stderr\n        assert (base/'freecad-path.txt').read_text()=='Test path'\n        print('PASS damaged APK rejected, original install retained')\n        print('Full signed APK used' if full else 'Fixture ZIP from app tree used')\n    finally:\n        if (home/'active').exists():run(ctl,'stop')\n"
+  },
+  "pack191.py": {
+   "after": "11f6e92291c103f2f8b9de9645c9321b2666260a5c523a2c4114b6190fff00d5",
+   "before": "884d983a229ebdf82e23773f299058b02441501540552a18a6f75a1f2deb2945",
+   "edits": [
+    [
+     1,
+     2,
+     "\"\"\"Build both portable desktop archives directly from Build 191 web sources.\n"
+    ],
+    [
+     3,
+     4,
+     "Run: python3 pack110.py. The historical desktop191/common/web copy is never read.\n"
+    ],
+    [
+     13,
+     16,
+     "WEB = ROOT / 'build191' / 'Tank_Engineer_App'\nCOMMON = ROOT / 'desktop191' / 'common'\nOUT = ROOT / 'delivery191'\n"
+    ],
+    [
+     34,
+     36,
+     "    if not re.search(r'Revision\\s+076', index, re.I) or 'rev=001' in index:\n        raise ValueError('Expected Revision 076 index.html with current script references.')\n"
+    ],
+    [
+     50,
+     51,
+     "    launcher = f'START_HERE_{platform}_REV076.{ext}'\n"
+    ],
+    [
+     62,
+     63,
+     "        if b'Build 191 Revision 076 Desktop' not in files[key] or b'?rev=076' not in files[key]:\n"
+    ],
+    [
+     103,
+     104,
+     "            path = Path(tmp) / f'Tank_Engineer_Pro_REV_076_{platform}.zip'\n"
+    ]
+   ]
+  },
+  "winsrc191/INSTALL_WINDOWS.cmd": {
+   "after": "5828266d82a3ff62616e7b58503adc6a50fafb8e7d0f02fa379d4d9d3f8c5cd8",
+   "new": "@echo off\nsetlocal DisableDelayedExpansion\ntitle Tank Engineer Pro - One-time setup\npushd \"%~dp0\" || exit /b 1\necho Tank Engineer Pro 191 - one-time setup for this Windows user\necho Preparing the installer with the Microsoft .NET Framework...\nif not exist \"WindowsSetup.cs\" goto missing\nif not exist \"App\\desktop-server.cjs\" goto missing\nif not exist \"Tank_Engineer_Pro_REV_076_ANDROID.apk\" goto missing\nset \"CSC=%SystemRoot%\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe\"\nif not exist \"%CSC%\" set \"CSC=%SystemRoot%\\Microsoft.NET\\Framework\\v4.0.30319\\csc.exe\"\nif not exist \"%CSC%\" goto framework\nif not defined LOCALAPPDATA goto failed\nset \"WORK=%LOCALAPPDATA%\\Tank Engineer Pro\\Setup-%RANDOM%-%RANDOM%\"\nmkdir \"%WORK%\" || goto failed\n\"%CSC%\" /nologo /target:winexe /platform:anycpu /optimize+ /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll /reference:Microsoft.CSharp.dll /out:\"%WORK%\\Wizard.exe\" \"WindowsSetup.cs\"\nif errorlevel 1 goto failed\nstart \"\" /wait \"%WORK%\\Wizard.exe\" --install\nset \"RESULT=%errorlevel%\"\ndel /q \"%WORK%\\Wizard.exe\"\nrmdir \"%WORK%\"\nif not \"%RESULT%\"==\"0\" goto failed\npopd\nexit /b 0\n:missing\necho Extract the entire ZIP first. Keep the APK and App in the installer folder.\ngoto failed\n:framework\necho Windows 10 or 11 with Microsoft .NET Framework 4.6 or newer is required.\n:failed\necho Setup did not complete. Keep your previous installation and browser data.\npopd\npause\nexit /b 1\n"
+  },
+  "winsrc191/WindowsProbe.cs": {
+   "after": "5d3c8f423e0c7c66f7ffb051a8413544275fae9b2e248a65a9007c23c5ea29ae",
+   "new": "// Compile next to the generated WindowsSetup.cs with /main:Probe. No Setup or Shell registration.\nusing System;\nusing System.IO;\nusing System.Net;\npartial class Tank {\n    public static int ProbeServer() {\n        string temp=Path.Combine(Path.GetTempPath(),\"TEP-check-\"+Guid.NewGuid().ToString(\"N\"));\n        try {\n            AppDir=Path.Combine(temp,\"App\");\n            Web=Path.Combine(AppDir,\"web\");\n            Extract(Path.GetFullPath(ApkName),Web);\n            MakeIcon(temp);\n            Shortcut(temp,temp);\n            if(!File.Exists(Path.Combine(temp,ShortName))) throw new IOException(\"Shortcut missing\");\n            Offline();\n            if(!Ready()) throw new IOException(\"Incorrect health response.\");\n            using(WebClient req=new WebClient()){\n                req.Proxy=null;\n                string title=System.Text.Encoding.UTF8.GetString(req.DownloadData(Url));\n                if(!title.Contains(\"Build 191\")) throw new IOException(\"Wrong version.\");\n                try { req.DownloadData(Base+\"/js/\");throw new IOException(\"Open directory\"); }\n                catch(WebException e) {\n                    using(HttpWebResponse response=(HttpWebResponse)e.Response) {\n                        if(response.StatusCode!=HttpStatusCode.NotFound) throw;\n                    }\n                }\n            }\n            Console.WriteLine(\"Windows fallback server, validated extraction, icon, isolated shortcut and origin checks passed.\");\n            return 0;\n        } finally {\n            if(listener!=null) listener.Stop();\n            if(Directory.Exists(temp)) Directory.Delete(temp,true);\n        }\n    }\n}\nclass Probe {\n    public static int Main() {return Tank.ProbeServer();}\n}\n"
+  },
+  "winsrc191/WindowsSetup.cs": {
+   "after": "0c407241afe18923469ba3b035b2e277d66e3a5828a224160c29af1ee59433f7",
+   "new": "// Windows 10/11. Build 191. Compatible with the built-in .NET Framework compiler.\nusing System;\nusing System.Diagnostics;\nusing System.Drawing;\nusing System.IO;\nusing System.IO.Compression;\nusing System.Net;\nusing System.Net.Sockets;\nusing System.Security.Cryptography;\nusing System.Text;\nusing System.Threading;\nusing System.Windows.Forms;\nusing System.Collections.Generic;\nusing System.ComponentModel;\n\n[assembly: System.Reflection.AssemblyTitle(\"Tank Engineer Pro\")]\n[assembly: System.Reflection.AssemblyVersion(\"191.76.0.0\")]\npartial class Tank {\n    const string Title = \"Tank Engineer Pro\", Version = \"Build 191 / Revision 076\";\n    const string Host = \"127.0.0.1:8751\", Base = \"http://\" + Host;\n    const string Url = Base + \"/index.html?rev=076\";\n    const string Marker = \"Tank Engineer Pro Build 191 Revision 076 Desktop\";\n    const string ApkName = \"Tank_Engineer_Pro_REV_076_ANDROID.apk\";\n    const string Hash = \"@SHA@\";\n    const string ProgramName = \"Tank Engineer Pro.exe\";\n    static string Here = AppDomain.CurrentDomain.BaseDirectory;\n    static string Home = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), Title);\n    static string AppDir = Path.Combine(Here,\"App\");\n    static string Web = Path.Combine(AppDir,\"web\");\n    static Process child;\n    static TcpListener listener;\n    static string mode;\n    static string ShortName = Title + \".lnk\";\n    static string join(string d,string f) { return Path.Combine(d,f); }\n    static DialogResult Ask(string text, MessageBoxButtons buttons) {\n        return MessageBox.Show(text,Title+\"  |  \"+Version,buttons,MessageBoxIcon.Information);\n    }\n    static string Digest(Stream f) {\n        using(SHA256 sha = SHA256.Create()) { return BitConverter.ToString(sha.ComputeHash(f)).Replace(\"-\",\"\").ToLowerInvariant(); }\n    }\n    static void Extract(string apk,string root) {\n        const string prefix = \"assets/web/\";\n        Directory.CreateDirectory(root);\n        string safeRoot=Path.GetFullPath(root)+Path.DirectorySeparatorChar;\n        using(FileStream f=File.OpenRead(apk)) {\n            if(Digest(f)!=Hash) throw new InvalidDataException(\"APK checksum failed. Extract a fresh copy of the complete ZIP.\");\n            f.Position=0;\n            using(ZipArchive z=new ZipArchive(f,ZipArchiveMode.Read)) {\n                foreach(ZipArchiveEntry e in z.Entries) {\n                    if(!e.FullName.StartsWith(prefix,StringComparison.Ordinal) || e.Name.Length==0) continue;\n                    string rel=e.FullName.Substring(prefix.Length);\n                    if(rel.Contains(\"\\\\\") || rel.Contains(\":\") || rel.Contains(\"..\") || Path.IsPathRooted(rel))\n                        throw new InvalidDataException(\"Unexpected packaged path.\");\n                    string dest=Path.GetFullPath(join(root,rel));\n                    if(!dest.StartsWith(safeRoot,StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException(rel);\n                    Directory.CreateDirectory(Path.GetDirectoryName(dest));\n                    using(Stream src=e.Open()) using(FileStream dst=new FileStream(dest,FileMode.CreateNew)) src.CopyTo(dst);\n                }\n            }\n        }\n        CheckFiles(root);\n    }\n    static void CheckFiles(string dir) {\n        if(!File.ReadAllText(join(dir,\"index.html\")).Contains(\"Build 191 \\u00b7 Revision 076\") ||\n            !File.Exists(join(dir,\"rev002.css\")) || !File.Exists(join(dir,\"js/assembly114.js\")))\n            throw new InvalidDataException(\"Revision 076 is incomplete. Run INSTALL_WINDOWS.cmd again.\");\n    }\n    // An optional private runtime. The signed release hashes are published at https://nodejs.org/en/blog/release/v22.24.0/\n    static string Arch() {\n        if (!Environment.Is64BitOperatingSystem) return \"x86\";\n        return String.Equals(Environment.GetEnvironmentVariable(\"PROCESSOR_ARCHITECTURE\"),\"ARM64\",StringComparison.OrdinalIgnoreCase) ? \"arm64\":\"x64\";\n    }\n    static string NodeHash() {\n        if(Arch()==\"arm64\") return \"9f698fb1ce34f5441dda74f36bc1cc3a8ccc0b602117db17fc6c96544d6ed0ac\";\n        if(Arch()==\"x86\") return \"028b5b7034737b404997f65a9f594100d8cd39e0f138e0aaa56f2c991d16909d\";\n        return \"f691be7921d1e32d13307f3ed4ef16958d2ea36b69586c5a51043cbd220ca825\";\n    }\n    static bool VerifiedNode(string exe) {\n        if(!File.Exists(exe)) return false;\n        using(Stream src=File.OpenRead(exe)) return Digest(src)==NodeHash();\n    }\n    static void DownloadNode(string dest) {\n        ServicePointManager.SecurityProtocol=SecurityProtocolType.Tls12;\n        using(WebClient wc=new WebClient()) {\n            wc.DownloadFile(\"https://nodejs.org/dist/v22.24.0/win-\"+Arch()+\"/node.exe\", dest+\".part\");\n        }\n        if(!VerifiedNode(dest+\".part\")) throw new InvalidDataException(\"Node.js checksum failed.\");\n        File.Move(dest+\".part\",dest);\n    }\n    static Process Hidden(string exe,string args,string cwd) {\n        ProcessStartInfo info=new ProcessStartInfo(Path.GetFullPath(exe),args);\n        info.WorkingDirectory=cwd;\n        info.UseShellExecute=false;\n        info.CreateNoWindow=true;\n        info.WindowStyle=ProcessWindowStyle.Hidden;\n        info.EnvironmentVariables.Remove(\"NODE_OPTIONS\");\n        info.EnvironmentVariables.Remove(\"NODE_PATH\");\n        return Process.Start(info);\n    }\n    static bool Suitable(string exe,bool python) {\n        if(!File.Exists(exe)) return false;\n        try {\n            exe=Path.GetFullPath(exe);\n            string test=python ? \"-I -c \\\"import sys,http.server,json,pathlib; sys.exit(sys.version_info<(3,9))\\\"\":\n                \"-e \\\"process.exit(parseInt(process.versions.node)<20?1:0)\\\"\";\n            using(Process p=Hidden(exe,test,Path.GetDirectoryName(exe))) {\n                if(!p.WaitForExit(6000)) { p.Kill(); return false; }\n                return p.ExitCode==0;\n            }\n        } catch {return false;}\n    }\n    static string Runtime(string dir) {\n        string local=join(dir,\"node.exe\");\n        if(VerifiedNode(local) && Suitable(local,false)) return local;\n        string pf=Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles);\n        string user=join(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),\"Programs\");\n        foreach(string p in new string[] {join(pf,\"nodejs/node.exe\"),join(user,\"nodejs/node.exe\")})\n            if(Suitable(p,false)) return p;\n        foreach(string path in new string[] {join(user,\"Python\"),pf}) {\n            if(!Directory.Exists(path)) continue;\n            foreach(string root in Directory.GetDirectories(path,\"Python3*\")) {\n                string exe=join(root,\"python.exe\");\n                if(Suitable(exe,true)) return exe;\n            }\n        }\n        foreach(string root in Directory.GetDirectories(pf,\"FreeCAD*\")) {\n            string exe=join(root,\"bin/python.exe\");\n            if(Suitable(exe,true)) return exe;\n        }\n        return null;\n    }\n    static void Shortcut(string folder,string dest) {\n        Directory.CreateDirectory(folder);\n        dynamic shell=Activator.CreateInstance(Type.GetTypeFromProgID(\"WScript.Shell\"));\n        dynamic link=shell.CreateShortcut(join(folder,ShortName));\n        link.TargetPath=join(dest,ProgramName);\n        link.WorkingDirectory=dest;\n        link.Arguments=\"\";\n        link.Description=Title+\" - \"+Version;\n        link.IconLocation=join(dest,\"Tank.ico\")+\",0\";\n        link.Save();\n    }\n    static void MakeIcon(string dir) {\n        byte[] png=File.ReadAllBytes(join(dir,\"App/web/icon-192.png\"));\n        using(BinaryWriter b=new BinaryWriter(File.Create(join(dir,\"Tank.ico\")))) {\n            b.Write(new byte[] {0,0,1,0,1,0,192,192,0,0,1,0,32,0});\n            b.Write(png.Length); b.Write(22); b.Write(png);\n        }\n    }\n    // Perform disk and network work off the UI thread. Never ask for elevation.\n    static void Work(string msg,Action action) {\n        using(Form w=new Form()) using(BackgroundWorker job=new BackgroundWorker()) {\n            w.Text=Title; w.StartPosition=FormStartPosition.CenterScreen; w.ControlBox=false;\n            w.FormBorderStyle=FormBorderStyle.FixedDialog; w.ClientSize=new Size(480,96);\n            w.Controls.Add(new Label {Text=msg, Left=18,Top=16,Width=446,Height=38});\n            w.Controls.Add(new ProgressBar {Style=ProgressBarStyle.Marquee,Left=18,Top=60,Width=444,Height=16});\n            Exception failure=null;\n            job.DoWork+=delegate { action(); };\n            job.RunWorkerCompleted+=delegate(object s,RunWorkerCompletedEventArgs e){failure=e.Error;w.Close();};\n            w.Shown+=delegate {job.RunWorkerAsync();};\n            w.ShowDialog();\n            if(failure!=null) throw failure;\n        }\n    }\n    static void Install() {\n        string src=Environment.CurrentDirectory;\n        string dir=join(Home,\"Build191-\"+Guid.NewGuid().ToString(\"N\").Substring(0,10));\n        string dest=join(dir,\"App\");\n        if(Ask(\"Step 1 of 4   |   Install for this user?\\n\\n\"+Home+\n            \"\\n\\nThis adds Desktop and Start menu shortcuts. Save open jobs first. If the previous server is running, close it after saving. Your browser data is kept.\",\n            MessageBoxButtons.OKCancel)!=DialogResult.OK) return;\n        string runtime=null;\n        try {\n            Work(\"Step 2 of 4   |   Installing the verified app and offline standards. This may take a minute.\",delegate {\n                Directory.CreateDirectory(join(dest,\"freecad\"));\n                foreach(string file in new string[]{\"desktop-server.py\",\"desktop-server.cjs\",\"study110.py\",\"freecad/__init__.py\",\"freecad/bridge.cjs\",\n                    \"freecad/bridge.py\",\"freecad/geometry.py\",\"freecad/worker.py\",\"FREECAD_SETUP.txt\",\"SOLVER_GUIDE.txt\"}) {\n                    File.Copy(join(join(src,\"App\"),file),join(dest,file));\n                }\n                Extract(join(src,ApkName),join(dest,\"web\"));\n                File.Copy(Application.ExecutablePath,join(dir,ProgramName));\n                MakeIcon(dir);\n            });\n            Work(\"Step 3 of 4   |   Checking local server options...\",delegate {runtime=Runtime(dir);});\n            if(runtime==null && Ask(\"Step 3 of 4   |   Add the local CAD bridge?\\n\\nNo suitable Node.js or Python was found in standard locations. Download a private copy of Node.js 22.24.0 from nodejs.org for this app? Setup checks the SHA-256 digest before use.\\n\\nChoose No to use the built-in offline server. Native FreeCAD and CalculiX require their own installations.\",\n                MessageBoxButtons.YesNo)==DialogResult.Yes) {\n                try {\n                    Work(\"Downloading and verifying Node.js for this user...\",delegate {\n                        DownloadNode(join(dir,\"node.exe\"));\n                        runtime=Runtime(dir);\n                    });\n                } catch(Exception e) {Ask(e.Message+\"\\n\\nContinuing with the offline server.\",MessageBoxButtons.OK);}\n            }\n        } catch {\n            if(Directory.Exists(dir)) try {Directory.Delete(dir,true);}catch{}\n            throw;\n        }\n        Shortcut(Environment.GetFolderPath(Environment.SpecialFolder.Programs),dir);\n        Shortcut(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory),dir);\n        string service=runtime==null ? \"Built-in offline server. External CAD and solver services are unavailable.\" : \"Local server using \"+Path.GetFileName(runtime)+\".\";\n        if(Ask(\"Step 4 of 4   |   Installed\\n\\n\"+service+\"\\n\\nOpen Tank Engineer Pro from Desktop or Start. The tray icon lets you quit the server after saving.\\n\\nOpen now?\",MessageBoxButtons.YesNo)==DialogResult.Yes)\n            Process.Start(new ProcessStartInfo(join(dir,ProgramName)) {WorkingDirectory=dir,UseShellExecute=true});\n    }\n    // This server is only used when Node.js and Python are absent or fail to start.\n    // It exposes the same file types and origin as the local desktop service. No executable endpoint.\n    static Dictionary<string,string> types=new Dictionary<string,string> {\n        {\".html\",\"text/html; charset=utf-8\"},{\".js\",\"application/javascript; charset=utf-8\"},\n        {\".css\",\"text/css; charset=utf-8\"},{\".webmanifest\",\"application/manifest+json\"},\n        {\".wasm\",\"application/wasm\"},{\".gz\",\"application/gzip\"},{\".png\",\"image/png\"},\n        {\".txt\",\"text/plain; charset=utf-8\"},{\".md\",\"text/plain; charset=utf-8\"}\n    };\n    static Dictionary<string,string> files=new Dictionary<string,string>(StringComparer.Ordinal);\n    static void Index(string path) {\n        if((File.GetAttributes(path)&FileAttributes.ReparsePoint)!=0) return;\n        foreach(string sub in Directory.GetDirectories(path)) Index(sub);\n        foreach(string p in Directory.GetFiles(path)) {\n            if(types.ContainsKey(Path.GetExtension(p)) && (File.GetAttributes(p)&FileAttributes.ReparsePoint)==0)\n                files[p.Substring(Web.Length).Replace('\\\\','/')]=p;\n        }\n    }\n    static void Reply(Stream s,string status,string mime,byte[] body,bool head) {\n        string hdr=\"HTTP/1.1 \"+status+\"\\r\\nContent-Type: \"+mime+\"\\r\\nContent-Length: \"+body.Length+\n            \"\\r\\nConnection: close\\r\\nCache-Control: no-store, no-cache, must-revalidate\\r\\nX-Content-Type-Options: nosniff\"+\n            \"\\r\\nReferrer-Policy: no-referrer\\r\\nX-Frame-Options: DENY\\r\\n\\r\\n\";\n        byte[] h=Encoding.ASCII.GetBytes(hdr);\n        s.Write(h,0,h.Length);\n        if(!head) s.Write(body,0,body.Length);\n    }\n    static void Handle(object state) {\n        using(TcpClient c=(TcpClient)state) {\n            try {\n                c.SendTimeout=8000; c.ReceiveTimeout=3000;\n                NetworkStream s=c.GetStream();\n                byte[] b=new byte[16384]; int n=0;\n                var watch=Stopwatch.StartNew();\n                while(n<b.Length && watch.ElapsedMilliseconds<3500) {\n                    int a=s.Read(b,n,b.Length-n);\n                    if(a==0) return;\n                    n+=a;\n                    string hdr=Encoding.ASCII.GetString(b,0,n);\n                    int end=hdr.IndexOf(\"\\r\\n\\r\\n\",StringComparison.Ordinal);\n                    if(end<0) continue;\n                    string[] lines=hdr.Substring(0,end).Split(new string[]{\"\\r\\n\"},StringSplitOptions.None);\n                    string[] first=lines[0].Split(' ');\n                    if(first.Length!=3 || (first[2]!=\"HTTP/1.1\" && first[2]!=\"HTTP/1.0\")) return;\n                    int hosts=0;\n                    for(int i=1;i<lines.Length;i++) {\n                        int colon=lines[i].IndexOf(':');\n                        if(colon<1 || Char.IsWhiteSpace(lines[i][0])) return;\n                        if(String.Equals(lines[i].Substring(0,colon).Trim(),\"Host\",StringComparison.OrdinalIgnoreCase)) {\n                            if(lines[i].Substring(colon+1).Trim()!=Host) {\n                                Reply(s,\"403 Forbidden\",\"text/plain\",new byte[0],true); return;\n                            }\n                            hosts++;\n                        }\n                    }\n                    string target=first[1].Split('?')[0], path;\n                    bool head=first[0]==\"HEAD\";\n                    if(target==\"/\") target=\"/index.html\";\n                    if(hosts!=1) Reply(s,\"403 Forbidden\",\"text/plain\",new byte[0],true);\n                    else if(!head && first[0]!=\"GET\") Reply(s,\"405 Method Not Allowed\",\"text/plain\",new byte[0],true);\n                    else if(target==\"/__tank_engineer_desktop\") Reply(s,\"200 OK\",\"text/plain\",Encoding.UTF8.GetBytes(Marker),head);\n                    else if(files.TryGetValue(target,out path)) Reply(s,\"200 OK\",types[Path.GetExtension(path)],File.ReadAllBytes(path),head);\n                    else Reply(s,\"404 Not Found\",\"text/plain\",new byte[0],true);\n                    return;\n                }\n            } catch(IOException){} catch(SocketException){} catch(UnauthorizedAccessException){}\n        }\n    }\n    static void Offline() {\n        Index(Web);\n        listener=new TcpListener(IPAddress.Loopback,8751);\n        listener.ExclusiveAddressUse=true;\n        listener.Start(24);\n        Thread t=new Thread(new ThreadStart(delegate {\n            try { while(true) ThreadPool.QueueUserWorkItem(Handle,listener.AcceptTcpClient()); }\n            catch(SocketException){} catch(ObjectDisposedException){} catch(InvalidOperationException){}\n        }));\n        t.IsBackground=true; t.Start();\n        mode=\"Offline server - external CAD and solver bridges unavailable\";\n    }\n    static bool Ready() {\n        try {\n            HttpWebRequest req=(HttpWebRequest)WebRequest.Create(Base+\"/__tank_engineer_desktop\");\n            req.Proxy=null; req.Timeout=1200; req.ReadWriteTimeout=1200; req.AllowAutoRedirect=false; req.KeepAlive=false;\n            using(HttpWebResponse res=(HttpWebResponse)req.GetResponse())\n            using(StreamReader r=new StreamReader(res.GetResponseStream())) {\n                if(res.StatusCode!=HttpStatusCode.OK || res.ContentLength!=Marker.Length) return false;\n                return r.ReadToEnd()==Marker;\n            }\n        } catch(WebException) {return false;} catch(IOException) {return false;}\n    }\n    static void Open() {\n        try { Process.Start(new ProcessStartInfo(Url) {UseShellExecute=true}); }\n        catch { Ask(\"Open this address in your browser:\\n\"+Url,MessageBoxButtons.OK); }\n    }\n    static void StopChild() {\n        if(child==null) return;\n        try {if(!child.HasExited) {child.Kill();child.WaitForExit(3000);}}\n        catch(InvalidOperationException){} finally {child.Dispose(); child=null;}\n    }\n    static void StartServer() {\n        string rt=Runtime(Here);\n        if(rt!=null) {\n            bool python=String.Equals(Path.GetFileName(rt),\"python.exe\",StringComparison.OrdinalIgnoreCase);\n            string args=python ? \"-B desktop-server.py --no-browser\" : \"desktop-server.cjs --no-browser\";\n            try {\n                child=Hidden(rt,args,AppDir);\n                for(int i=0;i<120 && !child.HasExited;i++) {\n                    if(Ready()) { mode=python ? \"Python local server\":\"Node.js local server\";return; }\n                    Thread.Sleep(100);\n                }\n            } catch(Win32Exception) {}\n            StopChild();\n        }\n        Offline();\n        if(!Ready()) throw new IOException(\"The offline server did not pass its startup check.\");\n    }\n    static void Run() {\n        CheckFiles(Web);\n        if(Ready()) {Open();return;}\n        TcpListener test=new TcpListener(IPAddress.Loopback,8751);\n        test.ExclusiveAddressUse=true;\n        try {test.Start();}\n        catch(SocketException) {\n            if(Ready()) {Open();return;}\n            throw new IOException(\"Port 8751 is occupied by another version or app. Save your work, quit the older server using its tray icon or Ctrl+C in the original window, then reopen Tank Engineer Pro. Your browser data has been kept.\");\n        } finally {test.Stop();}\n        StartServer();\n        using(NotifyIcon tray=new NotifyIcon())\n        using(ContextMenuStrip menu=new ContextMenuStrip())\n        using(System.Windows.Forms.Timer pulse=new System.Windows.Forms.Timer()) {\n            tray.Icon=SystemIcons.Application;\n            try {tray.Icon=new Icon(join(Here,\"Tank.ico\"));}catch{}\n            tray.Text=Title+\" 191\";\n            menu.Items.Add(\"Open Tank Engineer Pro\",null,delegate{Open();});\n            menu.Items.Add(\"Server status\",null,delegate{Ask(mode+\"\\n\"+Url+\"\\n\\nInstalled files\\n\"+Here,MessageBoxButtons.OK);});\n            menu.Items.Add(\"Quit server\",null,delegate{\n                if(Ask(\"Save open jobs and finish any running calculations first. Quit this local server now?\",MessageBoxButtons.YesNo)==DialogResult.Yes)\n                    Application.ExitThread();\n            });\n            tray.DoubleClick+=delegate{Open();};\n            tray.ContextMenuStrip=menu; tray.Visible=true;\n            if(listener!=null) tray.ShowBalloonTip(8000,Title,mode,ToolTipIcon.Info);\n            pulse.Interval=3000;\n            pulse.Tick+=delegate{\n                if(child!=null && child.HasExited) {\n                    pulse.Stop();\n                    Ask(\"The local process stopped. Open Tank Engineer Pro again to restart it.\",MessageBoxButtons.OK);\n                    Application.ExitThread();\n                }\n            };\n            pulse.Start();\n            Open();\n            Application.Run();\n            tray.Visible=false;\n        }\n    }\n    [STAThread]\n    public static int Main(string[] args) {\n        Application.EnableVisualStyles();\n        try {\n            if(args.Length==1 && args[0]==\"--install\") Install();\n            else {\n                // Serialise cold starts. A second click may open a browser without creating a second service.\n                using(Mutex m=new Mutex(false,@\"Local\\TankEngineerPro191\")) {\n                    bool owned=false;\n                    try { owned=m.WaitOne(0); } catch(AbandonedMutexException) {owned=true;}\n                    if(!owned) {\n                        for(int i=0;i<191;i++){if(Ready()){Open();return 0;} Thread.Sleep(100);}\n                        throw new IOException(\"Another launch is pending. Check the Tank Engineer Pro tray icon.\");\n                    }\n                    try {Run();}finally{m.ReleaseMutex();}\n                }\n            }\n            return 0;\n        } catch(Exception e) {\n            MessageBox.Show(e.Message,Title+\"  |  \"+Version,MessageBoxButtons.OK,MessageBoxIcon.Error);\n            return 1;\n        } finally {\n            StopChild();\n            if(listener!=null) listener.Stop();\n        }\n    }\n}\n"
+  },
+  "winsrc191/build.sh": {
+   "after": "79da0dce16f48dedb9132fd905941a701e2659c6dd88decf09d91396b437a4ff",
+   "new": "#!/bin/bash\n# Prepare these two files for the consolidated archive. No Windows binary or private key is needed on the build machine.\nset -eu\ntest $# = 1\npython3 - \"$1\" <<'PY'\nfrom pathlib import Path\nimport sys,hashlib\nout=Path(\"win191\");out.mkdir(exist_ok=True)\nh=hashlib.sha256(Path(sys.argv[1]).read_bytes()).hexdigest()\nfor name in ['INSTALL_WINDOWS.cmd','WindowsSetup.cs']:\n    body=(Path(\"winsrc191\")/name).read_text().replace('@SHA@',h)\n    (out/name).write_bytes(body.replace('\\n','\\r\\n').encode('ascii'))\nPY\n"
+  },
+  "winsrc191/test-windows.cmd": {
+   "after": "df84717db957046ef2ed60a738544b077e926b59c24850cef7bf49469c908772",
+   "new": "@echo off\nrem Run from the extracted package root while port 8751 is free.\nsetlocal\nif not exist WindowsSetup.cs exit /b 1\nif not exist Tank_Engineer_Pro_REV_076_ANDROID.apk exit /b 1\nset \"CSC=%SystemRoot%\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe\"\nif not exist \"%CSC%\" set \"CSC=%SystemRoot%\\Microsoft.NET\\Framework\\v4.0.30319\\csc.exe\"\nset \"WORK=%TEMP%\\TankChecks-%RANDOM%-%RANDOM%\"\nmkdir \"%WORK%\" || exit /b 1\n\"%CSC%\" /nologo /target:exe /main:Probe /platform:anycpu /optimize+ /reference:System.Windows.Forms.dll /reference:System.Drawing.dll /reference:System.IO.Compression.dll /reference:Microsoft.CSharp.dll /out:\"%WORK%\\Probe.exe\" WindowsSetup.cs \"%~dp0WindowsProbe.cs\"\nif errorlevel 1 exit /b 1\n\"%WORK%\\Probe.exe\"\nset \"RESULT=%errorlevel%\"\ndel /q \"%WORK%\\Probe.exe\"\nrmdir \"%WORK%\"\nexit /b %RESULT%\n"
+  },
+  "winsrc191/test_install.py": {
+   "after": "83c7bd6ab1ad3c71876cdc5ee20aba49121b02d158bbefccea13528e3732e875",
+   "new": "\"\"\"Linux packaging check. Does not claim to execute the Windows wizard or native fallback.\"\"\"\nimport hashlib, http.client, pathlib, tempfile, re, sys, zipfile, socket, subprocess, time\nsys.path.insert(0,'.')\nimport pack191\nfrom pathlib import Path\nsrc=Path(\"winsrc191/WindowsSetup.cs\").read_text()\ndef validate(target):\n    assert \"@SHA@\" not in target\n    assert \"127.0.0.1:8751\" in target and \"IPAddress.Loopback\" in target and \"TcpListener(IPAddress.Any\" not in target\n    assert \"Ready()\" in target and \"StopChild()\" in target and \"cmd.exe\" not in target\n    assert \"CreateNoWindow=true\" in target and \"MessageBoxButtons.YesNo\" in target\n    assert \"GetProcessesByName\" not in target and \"Start-Process\" not in target\n    assert len(re.findall(r'[a-f0-9]{64}',target))==4\ndef port():\n    with socket.socket() as s:\n        s.bind(('127.0.0.1',0))\n        return s.getsockname()[1]\ndef run_server(app,cmd,script):\n    p=port()\n    assert p!=8751\n    f=app/script\n    f.write_bytes(f.read_bytes().replace(b'8751',str(p).encode()))\n    child=subprocess.Popen([*cmd,script,'--no-browser'],cwd=app,stdout=subprocess.DEVNULL)\n    def read(path, method=\"GET\",headers={}):\n        c=http.client.HTTPConnection('127.0.0.1',p,timeout=1)\n        c.request(method,path,headers=headers)\n        r=c.getresponse()\n        result=(r.status,r.read(),r.getheader('Content-Length'))\n        c.close()\n        return result\n    try:\n        for _ in range(100):\n            assert child.poll() is None\n            try: marker=read(\"/__tank_engineer_desktop\");break\n            except ConnectionRefusedError: time.sleep(.05)\n        assert marker[0]==200 and marker[1].decode() in src and len(marker[1])==int(marker[2])\n        assert b\"Build 191\" in read(\"/index.html?rev=076\")[1]\n        assert read(\"/index.html\",headers={\"Host\":\"evil.invalid\"})[0]==403\n        assert read(\"/js/\")[0]==404 and read(\"/../study110.py\")[0]==404\n        assert read(\"/js/assembly114.js\",\"HEAD\")[0]==200\n        print(cmd[0],\"marker, homepage, forbidden host, hidden files, no listing and HEAD passed\")\n    finally:\n        child.terminate()\n        child.wait(timeout=3)\nwith tempfile.TemporaryDirectory(prefix='Tank setup with spaces ') as d:\n    root=Path(d)\n    web=pack191.web_snapshot(pack191.WEB)\n    if len(sys.argv)==2: apk=Path(sys.argv[1])\n    else:\n        apk=root/\"Test payload.zip\"\n        with zipfile.ZipFile(apk,\"w\") as z:\n            for name,data in web.items(): z.writestr(\"assets/\"+name,data)\n    h=hashlib.sha256(apk.read_bytes()).hexdigest()\n    target=src.replace('@SHA@',h)\n    validate(target)\n    if len(sys.argv)==2: assert Path('win191/WindowsSetup.cs').read_text()==target\n    app=root/\"Per user\"/\"App\"\n    files=pack191.make_files('WINDOWS_PC',pack191.COMMON,{})\n    for file in re.findall(r'\"([^\"]+)\"',src.split('foreach(string file in new string[]{')[1].split('}')[0]):\n        p=app/file\n        p.parent.mkdir(parents=True,exist_ok=True)\n        p.write_bytes(files[file])\n    with zipfile.ZipFile(apk) as z:\n        paths=set()\n        for entry in z.namelist():\n            if not entry.startswith('assets/web/') or entry.endswith('/'):continue\n            name=entry[len('assets/'):]\n            assert '..' not in name and ':' not in name and '\\\\' not in name\n            assert name.casefold() not in paths and len(name)<145\n            paths.add(name.casefold())\n            assert z.read(entry)==web[name]\n            assert '\"'+Path(name).suffix+'\"' in src\n            p=app/name\n            p.parent.mkdir(parents=True,exist_ok=True)\n            p.write_bytes(z.read(entry))\n        assert len(paths)==len(web)\n    print(\"Checked\",len(paths),\"asset paths, matching web payload, runtime file list, SHA pinning and launcher settings.\")\n    run_server(app,['node'],\"desktop-server.cjs\")\n    run_server(app,[sys.executable,'-B'],\"desktop-server.py\")\n"
+  }
+ }
+}
