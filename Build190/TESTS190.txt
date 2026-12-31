@@ -1,0 +1,48 @@
+TANK ENGINEER PRO   /   BUILD 190   /   REVISION 075
+31 December 2026   •   Private engineering preview
+
+Verification for this package
+• 453 Node tests passed with Chromium enabled, zero skipped. Includes
+  mechanism movement, mesh integrity, replacement constraints, component
+  schedule revisions, hold status and ASCII and binary STL parsing.
+• Chromium using the signed application assets at 1440 and 390 pixels
+  exercised the TK-101 outlet line N2. Selected via Part register and
+  Isolate selected. Exercised split, cut, exploded, X-ray, wireframe,
+  motion, flow, single-part display and proposal controls. Confirmed
+  mismatched OD blocks Apply. Applied a butterfly valve with gearbox,
+  strainer and supports. Checked CP-801, the component schedule and
+  the re-opened job after reload. Desktop also checked library JSON
+  export, deletion, re-import, PNG, OBJ, macro and CSV colour mapping.
+• Design review regression passed at 1440 and 375 pixels. The offline
+  Android web payload test verified six search indexes and 1,731 page
+  previews and detected a deliberately changed test page.
+• FreeCAD command line passed seven worker tests. The gate assembly
+  macro produced 18 mesh objects that were saved and reopened. A sample
+  hollow solid exported to 860 triangles via the CAD helper and loaded
+  into the STL parser. File dialogue behaviour on desktop needs local testing.
+• APK version 190.075, Android package com.tasa.tankengineer. Signature
+  v2/v3 verified. Certificate matched Build 180. Alignment checked.
+  Cross-checked all 1,821 web assets across desktop packages and APK.
+• Mac setup control flow and 11 migration/rollback checks passed on
+  Linux with Apple commands simulated, including a Build 180 upgrade.
+  Windows package checks passed for the asset list, runtime configuration,
+  file digest, and loopback Node and Python server behaviour.
+
+Scope and limits
+Native macOS, Windows and Android devices were not available for install
+or graphics tests. Desktop launchers are unsigned. AI provider responses
+and live gateway credentials were not tested. The offline description
+parser uses a fixed set of templates, not arbitrary geometry generation.
+
+Interchangeable mechanisms are for modelled inlet and outlet connections.
+Other assembly parts retain static inspection. Imported STL is a rigid
+display mesh. The actuator motion and flow tracers illustrate operation.
+CSV colours show supplied per-part results only. They do not calculate
+temperature, stress or flow. Mechanical fit, rating, flange drilling,
+seat contact, clearances, supplier masses and nozzle loads remain review
+items. No new code certification or solver validation is implied.
+
+The accompanying Build 180 study is historical. Mesh dependence and
+post-buckling path divergence remain open. No ultimate load is certified.
+Check OCR against the licensed editions and use a qualified engineer for
+design, fabrication and operational decisions.

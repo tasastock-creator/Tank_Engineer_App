@@ -1,0 +1,31 @@
+"""Tank Engineer Pro 190. Select a solid in FreeCAD, then run this macro."""
+import FreeCAD as App
+import MeshPart
+
+def export_selected(objects, filename):
+    if len(objects)!=1 or not hasattr(objects[0],'Shape') or objects[0].Shape.isNull():
+        raise ValueError('Select one solid object in the model tree.')
+    shape=objects[0].Shape
+    if not shape.Solids:
+        raise ValueError('Select an object containing a solid.')
+    for ratio in (0.0002,0.0005,0.001,0.002,0.005):
+        mesh=MeshPart.meshFromShape(Shape=shape,LinearDeflection=max(0.01,shape.BoundBox.DiagonalLength*ratio),AngularDeflection=0.32,Relative=False)
+        if 0<mesh.CountFacets<=6000:
+            mesh.write(filename)
+            return mesh.CountFacets
+    raise ValueError('Over 6,000 facets. Simplify the part before exporting.')
+
+if App.GuiUp:
+    import FreeCADGui as Gui
+    from PySide import QtGui
+    parent=Gui.getMainWindow()
+    title='Tank Engineer Pro · Component studio'
+    try:
+        objects=Gui.Selection.getSelection()
+        filename=QtGui.QFileDialog.getSaveFileName(parent,title,'Component.stl','STL mesh (*.stl)')[0]
+        if filename:
+            if not filename.lower().endswith('.stl'):filename+='.stl'
+            n=export_selected(objects,filename)
+            QtGui.QMessageBox.information(parent,title,'Exported %d triangles in mm. Check orientation and fit in Library > Import STL.' % n)
+    except Exception as error:
+        QtGui.QMessageBox.warning(parent,title,str(error))
