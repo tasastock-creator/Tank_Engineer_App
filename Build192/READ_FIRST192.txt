@@ -1,0 +1,214 @@
+TANK ENGINEER PRO     /     BUILD 192     /     REVISION 077
+Personal installation • Engineering preview • Component studio
+
+1   Before starting
+Export a backup of saved work. Keep your existing installation until you
+have opened your jobs in this one. Save first, then close all previous Tank Engineer
+tabs. Mac setup asks before stopping a recognised Build 159, 160, 180, 190, 191 or 192
+background service. Enter y and press Return when ready. On Windows,
+quit the previous build from the notification area first. If the old version uses
+a visible server terminal, stop that server with Control+C after saving.
+Keep your browser data. Choose Update on Android and keep the existing app.
+
+2   Extract the ZIP in full
+Keep App, WindowsSetup.cs and the signed APK together until setup finishes.
+Both installers use the verified APK as their offline web and standards
+payload. No previous release is required. Use your usual computer account.
+Choose one installer for your operating system.
+
+Mac
+Use the newly extracted Tank_Engineer_Pro_192 folder. Leave the
+old app in place. Double-click INSTALL_MAC.command and follow the five steps.
+The installer recognises matching launchers from Builds 159, 160, 180, 190, 191 and 192.
+It backs them up before replacement. If the launcher cannot be verified,
+setup leaves it and its shortcut in place and installs Tank Engineer Pro 192
+alongside it. If that name is taken, setup adds a number. Use the new app
+shown at the end of setup. Avoid starting both versions at once. The setup
+Terminal can be closed when installation finishes. Apple may require you
+to confirm the source of this downloaded script. This is a locally built
+launcher, without Apple Developer ID signing or notarization.
+If no compatible Node.js or Python is installed, setup offers a checked
+Node download on macOS 11+ or a signed Python installer on Catalina.
+Complete any requested Python setup before pressing Return.
+On subsequent launches double-click the app shown by setup, in your home
+Applications folder or on the Desktop. The server starts in the background.
+To stop it after saving, open Finder > Go > Go to Folder and paste
+~/Library/Application Support/Tank Engineer Pro/Build192/
+Open Stop Tank Engineer Pro.app there. The service also ends at logout.
+
+Windows 10 or 11
+Run INSTALL_WINDOWS.cmd. The built-in .NET Framework compiler creates
+the setup program and a local Windows app. These are unsigned. Choose
+the installation and runtime options in the wizard, then open the new
+Desktop or Start menu shortcut. The built-in offline server can run
+without Node or Python, with no native CAD or external solver services.
+Right-click the notification-area icon to see status or quit after saving.
+A managed PC may restrict local compilation or shortcut creation.
+
+Android 8 or later
+Copy only Tank_Engineer_Pro_REV_077_ANDROID.apk to your phone, or use
+the separate identical Tank_Engineer_Pro_192.apk download. Tap the file
+and choose Install or Update. Confirm the trusted source if prompted.
+Keep your Android System WebView current. If a signature conflict appears,
+keep the existing app and your data. The APK uses the same signing
+certificate and application ID as Build 191. Open Tank Engineer Pro from
+your app list. Android requires no local server, desktop or extra content pack.
+
+3   Check your installation
+Look for Build 192 and Revision 077. On desktop the shortcut opens the
+local app in the default browser. Open http://127.0.0.1:8751/index.html?rev=077
+in your previous browser profile if your jobs appear missing. Each browser
+profile and device stores its own work. Local jobs and new standards you
+import are not automatically copied to other devices.
+
+Open Calculation Centre > Standards > Verify offline library. The original
+six indexes and 1,731 page previews are stored on the device. Use the
+edition selector, a search phrase or #20 to open a page. Check OCR against
+the licensed original. Imported standards are outside this integrity check.
+Web research and online AI need a connection and any provider credentials.
+The APK has no private service keys. Native FreeCAD and external CalculiX
+are separate desktop programs. Existing project and API libraries stay private.
+
+4   Delete one or more saved sessions
+Open Saved Work. Tick the job names or Select all, then click Delete
+selected. Review the named sessions and choose Delete or Cancel. The
+Delete work button inside a card affects just that card, regardless of
+the other tick boxes. Wait for the success message before leaving.
+This permanently removes selected sessions, design histories and
+job-specific source and measurement links on this device. Dashboard
+assets and downloaded files remain. Close other tabs before deleting.
+If another copy changed, reload and check the list before trying again.
+
+5   Component studio
+Open 3D assembly. Select an outlet or inlet line in the picture or in
+Parts, section plane & CAD checks > Part register. Choose Isolate selected.
+Component studio also opens directly with the outlet as a starting point.
+For a first test, choose PO / Outlet line N2, Split, Front, Play and Flow.
+Drag to rotate, pinch or scroll to zoom. Click the stem or pick its name
+under Inspect and choose Solo part. All parts restores the mechanism.
+Move the cut plane and reverse the side to see through a different face.
+Use Exploded and Cycle assembly to separate and reassemble the parts.
+PNG captures the view. OBJ and FreeCAD export the full local mesh pose,
+including separated parts, without section clipping or result colours.
+The macro creates mesh objects. Inspect them before any CAD reuse.
+
+For a trial choose Replace, enter
+    Blue butterfly valve with gearbox, downstream Y-strainer and supports
+and click Preview description. Compare the saved and proposed mechanisms.
+The local parser supports the listed types. Ask AI uses a configured free
+gateway with confirmation. Check every field, including any omitted terms.
+Dimensions are in mm. DN is a label. Match OD and wall to the nozzle.
+Save to library stores a reusable local copy. Preview item loads it.
+Apply to this job & rebuild changes the design after confirmation.
+Check the component schedule in Metalwork, sheet CP-801 in Drawings and
+the saved job. Duplicate a job first if you want to preserve variants.
+Back to tank discards unapplied edits. Export the library separately as JSON
+to move it between devices. Imported libraries append to personal items.
+
+In FreeCAD, open your STEP, IGES or FCStd model. Select one part, orient
+the connection axis along X with Z up and export STL in mm. You can use
+the included CAD/Export_selected_part.FCMacro in FreeCAD. Library >
+Import STL accepts ASCII or binary mesh files up to 6,000 triangles and
+4 MB. The viewer centres the mesh and adds illustrative connections.
+Imported parts are rigid. Verify orientation and clearances manually.
+Under Inspect, expand Temperature and stress results. Export the CSV
+template and provide both temperature in °C and stress in MPa per part.
+Leave both blank for unknowns. Load results to colour the preview.
+Values are display-only. Reload after changing geometry or closing.
+
+6   Other registered components
+Choose a plate, roof sector, frame, anchor, nozzle, access assembly, instrument
+or other registered part in 3D assembly. Isolate selected opens the same studio.
+Try Split, Front and Lift & refit. For fixed items this animates removal and
+return in the local view. It does not calculate a rigging path. Use Cycle
+assembly for the separation study. A single piece moves as one object.
+
+Under Replace try "Reinforced carbon steel, blue finish at 100%".
+Original, Reinforced, Twin and Scaled use the existing surfaces as the
+starting point. Compare shows both alternatives. Check dimensions in mm.
+Ask AI maps the requested appearance to supported presets. Confirm the
+description before sending it to the configured gateway. Provide other
+geometry via STL. Apply to this job updates the viewer and replacement
+register. Restore original then Apply clears a visual override.
+
+Save to library creates an adaptive preset. Capture shape stores the
+geometry for reuse in another position or on another job. Select a saved
+entry and choose Preview item. Rigid meshes retain their dimensions,
+use the tank XYZ axes and are centred on the selected part. Check clearance,
+orientation, scale and interfaces manually. Shape capture supports up to
+6,000 triangles. Back up the parts and valve libraries separately as JSON.
+
+Apply updates the job, replacement schedule, local calculations and budget.
+Check RP-901 onwards for replacement projections. CP-801 covers connections.
+Enter the original and replacement kg if unknown, and an ex-VAT price per
+assembly when available. Plate estimates use the study shape, thickness
+and density. Reinforcement and twin estimates are approximate. Inspect
+mass changes and holds after any change of dimensions or tags.
+The base arrangement, developed cuts and global structural model retain
+their design inputs. Update Design inputs to change the base design.
+Verify connections, materials, clearances, loads and code checks separately.
+
+7   Cost Center
+Open Cost Center at the top of the project or on Home for your active job.
+Review Final estimate incl. VAT and any missing rates. The two supplier
+links are retail benchmarks. Steel uses an Apex mild-steel plate proxy.
+Electrodes use Pinnacle pricing. Other allowances require local quotations.
+Inventory uses plate mass from the job or estimated area and thickness.
+Check the benchmark panel, grades and quantities. Enter stock on hand,
+waste and supplier rates excluding VAT. Labour uses editable person-hours
+and charge rates. Enter hours already covered under Covered h. Other
+includes civil work, lifting, transport, testing and design. Enter actual
+quotes here. Exclude unwanted lines or add your own lines. Use model
+resets a line quantity. Edit overhead, contingency and VAT at the top.
+Scroll the table sideways for rates and sources on small screens.
+
+Single HTML downloads a standalone presentation with views, schedules,
+drawings and current costs. Print / PDF opens the system print dialog.
+Select Save as PDF. Save budget writes to this job. CSV exports the working estimate.
+Automatic lines follow the model, manual quantities stay fixed while the
+corresponding line exists. Check every rate again after changes. Zero-rate
+items need quotes and are excluded from the priced subtotal. A budget is
+a planning allowance, not a supplier quotation. Stock is project-specific.
+
+8   Design review
+Open a saved design or enter this on AI Home
+    Design a 20 m diameter, 12 m high diesel storage tank.
+From the design page choose Design review. The same button appears on the
+linked Dashboard. The existing Calculation Centre remains available.
+
+• Review — Choose Design new, Verify as supplied or Assess existing.
+  Select Check inputs & run. Expand the estimates, click a source, or
+  correct a field. Red values require confirmation. A required gauge is
+  never proof of the plate you actually have.
+• Courses — Paste a bottom-up schedule separated by tabs or |. Use period
+  decimals. Enter height in metres, nominal mm, grade, allowance mm,
+  measured mm or a hyphen, and seam angle in degrees. Apply the schedule.
+  Edit height here when a custom schedule is active. Previously entered
+  field observations require reconciliation after design changes.
+• Size & cost — Compare four fixed diameters and four fixed heights.
+  Enter steel rate in R/kg, rate date, labour and extras to see budgets.
+  Type 0 for an explicitly zero allowance or expense. Compare and create a
+  separate alternative to preserve the original. Update operating and
+  test levels and verify roof and material assumptions after resizing.
+• Structural & venting — Set the calculation basis first. Enter evidence
+  and choose the relevant worksheet. Each study has its own prerequisites.
+  A different code selected here does not switch the main design standard.
+• Inspection & stability — Enter dated survey and thickness records.
+  Use Calculation Centre > Assembly study for the solver and export the
+  complete path to review it. Do not treat an endpoint as collapse.
+• Report pack — Tick the chapters you want and reorder them. Open the
+  exported HTML on a desktop for the full graphics or print to PDF.
+• Versions & transfer — Duplicate before editing, lock design inputs, or
+  export one design. To import to an empty device first create a temporary
+  design. Open this tab and choose Import one design. Use full device
+  backup to move related inspection attachments and complete history.
+  Exported design files can include private project text. Keep them private.
+• Checks & support — Read the limits, check indexes and export diagnostics.
+• 3D assembly — Select a shell plate, follow it to its sheet or quantities,
+  then click a plate ID to return. The view cube, section and isolation
+  controls change display only.
+
+9   Engineering limits
+Open TESTS_AND_LIMITS.txt and Engineering/Study180.html for the checks,
+numerical results and open issues. This is an engineering preview.
+Do not approve fabrication, loading or continued service from this build.

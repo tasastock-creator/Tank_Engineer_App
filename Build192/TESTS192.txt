@@ -1,0 +1,49 @@
+TANK ENGINEER PRO   /   BUILD 192   /   REVISION 077
+31 December 2026   •   Private engineering preview
+
+Verification
+• 459 Node tests passed with Chromium enabled, none skipped. Included
+  replacement transformations for the non-line register in four roof
+  scenes, mesh integrity, input validation, cost formulae, stock credits,
+  exclusions, design quantity updates and retained price overrides.
+• The signed assets ran in Chromium at 1440 and 390 pixels. TK-101 had
+  291 selectable entries. Tested a shell plate, library capture and
+  reuse on a roof sector, operating valve, register, section, motion,
+  comparisons, proposals, changes and reload. Checked inventory credits,
+  labour edits, added lines, CSV output, budget saving and reopening.
+  Checked RP-901, changed plate mass, the top Cost Center, HTML output
+  and Chromium print rendering with 15 drawing sheets.
+  The tests sampled the UI. They did not exercise every control on every part.
+• Design review passed at 1440 and 375 pixels. Offline Android web
+  payload verified six search indexes and 1,731 page previews. The test
+  detected a deliberately altered page.
+• Seven native FreeCAD worker checks passed. The exported component
+  macro saved and reopened 18 mesh objects using FreeCAD command line.
+• APK com.tasa.tankengineer version 192.077 passed alignment and signature
+  checks for v2/v3. Signing certificate matched Build 191. The desktop
+  and Android packages use the same 1,824 web assets.
+• Corrected old revision guards in all desktop servers. Windows packaging,
+  local Node and Python server checks and simulated Mac installer checks
+  passed after correction. Mac migration tests included Build 191.
+• Tested on Linux. Native device installation, Windows .NET wizard,
+  PowerShell fallback, Apple system commands and online AI provider calls
+  remain unverified. Desktop launchers are unsigned.
+
+Engineering and pricing limits
+Replacement schedules, local properties, drawings and ZAR costs update.
+Nominal cutting drawings, native CAD and global structural checks still
+depend on design inputs. Resolve missing mass, quote and fit information
+and reconcile against the supplier data before use. Generic lift and
+separation illustrate installation. Rigid meshes have no internal joints.
+Motion and flow are illustrative. Imported temperature/stress colours
+show the supplied values only. AI requests map to supported templates.
+
+ZAR prices are editable reference estimates. Source links and assumptions
+are in the budget panel. Confirm VAT, rates, availability, grades, crew
+productivity, transport and scope locally. Obtain quotes for unpriced lines.
+No supplier quotation, procurement commitment or live stock allocation.
+
+The Build 180 numerical studies are historical. Mesh dependence and
+post-buckling path divergence remain open. No ultimate load or complete
+code compliance is certified. Check OCR against the licensed editions and
+use qualified engineering review for design, fabrication and operation.
